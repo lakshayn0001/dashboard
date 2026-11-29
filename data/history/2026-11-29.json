@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-29",
+  "timezone": "Asia/Kolkata",
+  "generated_at": "2026-11-29T03:32:05.758Z",
+  "summary": "Day 72 of 72 (CAT 2026 EXAM DAY! Calm Execution & Victory): Execute your 60–65 net marks game plan with absolute calm. You are an engineer with 70.56% aggregate—secure your IIT / IIM seat!",
+  "urgent_alerts": [
+    {
+      "title": "CAT 2026 Examination Day",
+      "deadline": "2026-11-29T08:30:00+05:30",
+      "action": "National CAT exam: 68 questions in 120 minutes (VARC 24, DILR 22, QA 22). Report 1 hr before allocated slot."
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-dsa",
+      "start": "07:30",
+      "end": "08:15",
+      "title": "DSA Algorithmic Problem Solving (2 Problems)",
+      "stream": "dsa",
+      "details": "Solve 2 curated LeetCode problems (1 Medium + 1 Easy/Review) from the 247-problem DSA Tracker. Focus on algorithmic clarity and edge cases.",
+      "links": [
+        "dsa_master_tracker.html"
+      ],
+      "priority": 1,
+      "notify_before_min": 10,
+      "verify": false
+    },
+    {
+      "id": "block-job",
+      "start": "08:15",
+      "end": "09:00",
+      "title": "Job Search Recruiter Triage & Screening Replies",
+      "stream": "job",
+      "details": "15–30 min recruiter communications triage: reply to inbound messages, confirm availability, schedule technical screenings, and follow up on pending submissions.",
+      "links": [
+        "profile.html#cold-email",
+        "https://www.instahyre.com"
+      ],
+      "priority": 2,
+      "notify_before_min": 10,
+      "verify": false
+    },
+    {
+      "id": "block-cat-qa-dilr",
+      "start": "10:00",
+      "end": "12:00",
+      "title": "CAT Day 72: QA & DILR Focus",
+      "stream": "cat",
+      "details": "QA: QA Section (40 Mins): Harvest Arithmetic & Algebra gems. Skip lengthy questions instantly. Bank 22–26 marks.. DILR: DILR Section (40 Mins): Pick the 2 cleanest sets. Read clues twice before writing. Bank 20–24 clean marks..",
+      "links": [
+        "cat_2026_syllabus_roadmap.html",
+        "cat_2026_syllabus_roadmap.html#day-72"
+      ],
+      "priority": 1,
+      "notify_before_min": 10,
+      "verify": false
+    },
+    {
+      "id": "block-cat-revision",
+      "start": "14:30",
+      "end": "15:30",
+      "title": "CAT 2026 High-Yield Revision & Error Log",
+      "stream": "cat",
+      "details": "Post-freeze study sprint: Review flagged weak areas, formula shortcuts, and recent mock exam error log entries.",
+      "links": [
+        "cat_2026_syllabus_roadmap.html#timetable"
+      ],
+      "priority": 1,
+      "notify_before_min": 10,
+      "verify": false
+    },
+    {
+      "id": "block-cat-varc",
+      "start": "16:30",
+      "end": "18:00",
+      "title": "CAT Day 72: VARC & Verbal Ability",
+      "stream": "cat",
+      "details": "VARC Section (40 Mins): Stay calm, read active sentences, eliminate extreme trap options, bank 28–32 marks. Maintain error log on Career Launcher MyZone.",
+      "links": [
+        "cat_2026_syllabus_roadmap.html",
+        "cat_2026_syllabus_roadmap.html#day-72"
+      ],
+      "priority": 1,
+      "notify_before_min": 10,
+      "verify": false
+    }
+  ],
+  "totals_by_stream_min": {
+    "dsa": 45,
+    "job": 45,
+    "cat": 270
+  }
+}
