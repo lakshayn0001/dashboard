@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "timezone": "Asia/Kolkata",
-  "generated_at": "2026-11-29T03:32:05.758Z",
-  "summary": "Day 72 of 72 (CAT 2026 EXAM DAY! Calm Execution & Victory): Execute your 60–65 net marks game plan with absolute calm. You are an engineer with 70.56% aggregate—secure your IIT / IIM seat!",
+  "generated_at": "2026-11-30T03:59:09.236Z",
+  "summary": "Triple-track schedule for 2026-11-30: 6.0 hrs focused study (DSA 45m, Job Outreach 45m, CAT QA/DILR 120m, Germany 60m, CAT VARC 90m).",
   "urgent_alerts": [
     {
       "title": "CAT 2026 Examination Day",
@@ -29,9 +29,9 @@
       "id": "block-job",
       "start": "08:15",
       "end": "09:00",
-      "title": "Job Search Recruiter Triage & Screening Replies",
+      "title": "Dedicated Job Outreach Application Batch",
       "stream": "job",
-      "details": "15–30 min recruiter communications triage: reply to inbound messages, confirm availability, schedule technical screenings, and follow up on pending submissions.",
+      "details": "Dedicated morning batch: Submit 8–10 tailored applications on Instahyre and LinkedIn Jobs. Target Series A–C tech and European remote roles highlighting Immediate Joiner status.",
       "links": [
         "profile.html#cold-email",
         "https://www.instahyre.com"
@@ -44,12 +44,11 @@
       "id": "block-cat-qa-dilr",
       "start": "10:00",
       "end": "12:00",
-      "title": "CAT Day 72: QA & DILR Focus",
+      "title": "CAT 2026: QA & DILR Deep Work",
       "stream": "cat",
-      "details": "QA: QA Section (40 Mins): Harvest Arithmetic & Algebra gems. Skip lengthy questions instantly. Bank 22–26 marks.. DILR: DILR Section (40 Mins): Pick the 2 cleanest sets. Read clues twice before writing. Bank 20–24 clean marks..",
+      "details": "Core QA concept drills (Arithmetic/Algebra 15–20 questions) + 2 timed DILR sets (40 min).",
       "links": [
-        "cat_2026_syllabus_roadmap.html",
-        "cat_2026_syllabus_roadmap.html#day-72"
+        "cat_2026_syllabus_roadmap.html"
       ],
       "priority": 1,
       "notify_before_min": 10,
@@ -73,12 +72,11 @@
       "id": "block-cat-varc",
       "start": "16:30",
       "end": "18:00",
-      "title": "CAT Day 72: VARC & Verbal Ability",
+      "title": "CAT 2026: VARC Mastery",
       "stream": "cat",
-      "details": "VARC Section (40 Mins): Stay calm, read active sentences, eliminate extreme trap options, bank 28–32 marks. Maintain error log on Career Launcher MyZone.",
+      "details": "3 Reading Comprehension passages + 8 Verbal Ability questions + error log entry.",
       "links": [
-        "cat_2026_syllabus_roadmap.html",
-        "cat_2026_syllabus_roadmap.html#day-72"
+        "cat_2026_syllabus_roadmap.html"
       ],
       "priority": 1,
       "notify_before_min": 10,
