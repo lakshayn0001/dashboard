@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "timezone": "Asia/Kolkata",
-  "generated_at": "2026-12-01T11:33:11.215Z",
-  "summary": "Triple-track schedule for 2026-12-01: 6.0 hrs focused study (DSA 45m, Job Outreach 45m, CAT QA/DILR 120m, Germany 60m, CAT VARC 90m).",
+  "generated_at": "2026-12-02T18:02:09.731Z",
+  "summary": "Triple-track schedule for 2026-12-02: 6.0 hrs focused study (DSA 45m, Job Outreach 45m, CAT QA/DILR 120m, Germany 60m, CAT VARC 90m).",
   "urgent_alerts": [],
   "blocks": [
     {
@@ -23,9 +23,9 @@
       "id": "block-job",
       "start": "08:15",
       "end": "09:00",
-      "title": "Job Search Recruiter Triage & Screening Replies",
+      "title": "Dedicated Job Outreach Application Batch",
       "stream": "job",
-      "details": "15–30 min recruiter communications triage: reply to inbound messages, confirm availability, schedule technical screenings, and follow up on pending submissions.",
+      "details": "Dedicated morning batch: Submit 8–10 tailored applications on Instahyre and LinkedIn Jobs. Target Series A–C tech and European remote roles highlighting Immediate Joiner status.",
       "links": [
         "profile.html#cold-email",
         "https://www.instahyre.com"

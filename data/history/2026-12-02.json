@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Kolkata",
+  "generated_at": "2026-12-02T18:02:09.731Z",
+  "summary": "Triple-track schedule for 2026-12-02: 6.0 hrs focused study (DSA 45m, Job Outreach 45m, CAT QA/DILR 120m, Germany 60m, CAT VARC 90m).",
+  "urgent_alerts": [],
+  "blocks": [
+    {
+      "id": "block-dsa",
+      "start": "07:30",
+      "end": "08:15",
+      "title": "DSA Algorithmic Problem Solving (2 Problems)",
+      "stream": "dsa",
+      "details": "Solve 2 curated LeetCode problems (1 Medium + 1 Easy/Review) from the 247-problem DSA Tracker. Focus on algorithmic clarity and edge cases.",
+      "links": [
+        "dsa_master_tracker.html"
+      ],
+      "priority": 1,
+      "notify_before_min": 10,
+      "verify": false
+    },
+    {
+      "id": "block-job",
+      "start": "08:15",
+      "end": "09:00",
+      "title": "Dedicated Job Outreach Application Batch",
+      "stream": "job",
+      "details": "Dedicated morning batch: Submit 8–10 tailored applications on Instahyre and LinkedIn Jobs. Target Series A–C tech and European remote roles highlighting Immediate Joiner status.",
+      "links": [
+        "profile.html#cold-email",
+        "https://www.instahyre.com"
+      ],
+      "priority": 2,
+      "notify_before_min": 10,
+      "verify": false
+    },
+    {
+      "id": "block-cat-qa-dilr",
+      "start": "10:00",
+      "end": "12:00",
+      "title": "CAT 2026: QA & DILR Deep Work",
+      "stream": "cat",
+      "details": "Core QA concept drills (Arithmetic/Algebra 15–20 questions) + 2 timed DILR sets (40 min).",
+      "links": [
+        "cat_2026_syllabus_roadmap.html"
+      ],
+      "priority": 1,
+      "notify_before_min": 10,
+      "verify": false
+    },
+    {
+      "id": "block-cat-revision",
+      "start": "14:30",
+      "end": "15:30",
+      "title": "CAT 2026 High-Yield Revision & Error Log",
+      "stream": "cat",
+      "details": "Post-freeze study sprint: Review flagged weak areas, formula shortcuts, and recent mock exam error log entries.",
+      "links": [
+        "cat_2026_syllabus_roadmap.html#timetable"
+      ],
+      "priority": 1,
+      "notify_before_min": 10,
+      "verify": false
+    },
+    {
+      "id": "block-cat-varc",
+      "start": "16:30",
+      "end": "18:00",
+      "title": "CAT 2026: VARC Mastery",
+      "stream": "cat",
+      "details": "3 Reading Comprehension passages + 8 Verbal Ability questions + error log entry.",
+      "links": [
+        "cat_2026_syllabus_roadmap.html"
+      ],
+      "priority": 1,
+      "notify_before_min": 10,
+      "verify": false
+    }
+  ],
+  "totals_by_stream_min": {
+    "dsa": 45,
+    "job": 45,
+    "cat": 270
+  }
+}
