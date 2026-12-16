@@ -10,9 +10,68 @@
       "end": "18:00",
       "details": "Finish 3Blue1Brown Essence of Linear Algebra + Neural Networks, MML Book Ch 2/4/5/6, and vectorized NumPy/Pandas lab.",
       "links": [
-        { "href": "machine_learning_roadmap.html#phases", "label": "Open ML Roadmap" },
-        { "href": "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab", "label": "3Blue1Brown Linear Algebra" },
-        { "href": "https://mml-book.github.io", "label": "MML Book" }
+        {
+          "href": "machine_learning_roadmap.html#phases",
+          "label": "Open ML Roadmap"
+        },
+        {
+          "href": "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
+          "label": "3Blue1Brown Linear Algebra"
+        },
+        {
+          "href": "https://mml-book.github.io",
+          "label": "MML Book"
+        }
+      ]
+    },
+    {
+      "id": "tapmi-mba-2027",
+      "title": "TAPMI Manipal MBA last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹2,500 for up to two programmes. All seven programmes cost ₹5,000.",
+      "details": "TAPMI closes MBA 2027-29 applications for Manipal and Bengaluru today, 31 December 2026. The only official portal is apply.manipal.edu/tapmi. You need 50 percent in Class 10, Class 12 and graduation. Shortlisting uses CAT, XAT, GMAT, and NMAT for selected programmes. The fee is not refundable. Documents: marksheets for Class 10, Class 12 and graduation, a photograph, and the test registration or score. GD and PI run from February to March 2027.",
+      "links": [
+        {
+          "href": "https://apply.manipal.edu/tapmi",
+          "label": "Apply for TAPMI"
+        },
+        {
+          "href": "https://www.tapmi.edu.in/admissions/",
+          "label": "TAPMI admissions"
+        }
+      ]
+    },
+    {
+      "id": "bimtech-pgdm-2027",
+      "title": "BIMTECH PGDM last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹2,250. It is not refundable.",
+      "details": "BIMTECH Greater Noida lists ₹2,250 as the PGDM application fee. This cycle's closing time is 31 December 2026, 11:59 PM. Apply only on the BIMTECH site. You need a bachelor's degree with 50 percent and a CAT 2026, XAT 2027, GMAT, CMAT 2027, or MAT score where the programme allows it. Final-year students must have 50 percent by 31 October 2027. Documents: graduation marksheets, a photograph, identity proof, and the test registration or score. Incomplete forms can be rejected.",
+      "links": [
+        {
+          "href": "https://www.bimtech.ac.in/admissions",
+          "label": "Apply at BIMTECH"
+        }
+      ]
+    },
+    {
+      "id": "uoh-mba-2027",
+      "title": "University of Hyderabad MBA last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "The fee is on the Samarth form. It is not refundable.",
+      "details": "The University of Hyderabad closes the MBA 2027-28 form today, 31 December 2026. Apply online at the Samarth link on acad.uohyd.ac.in. You must have appeared in CAT 2026, MAT September or December 2026, or CMAT 2027, and hold a first-class bachelor's degree with 60 percent. Offline forms are not accepted. Documents: the test registration or score, graduation proof, a photograph, and, if you claim it, an OBC certificate issued on or after 1 April 2024 or an EWS certificate issued on or after 1 April 2026.",
+      "links": [
+        {
+          "href": "https://uohydadm.samarth.edu.in/2027/index.php",
+          "label": "Apply for UoH MBA"
+        },
+        {
+          "href": "https://acad.uohyd.ac.in/MBA27.html",
+          "label": "UoH MBA notice"
+        }
       ]
     }
   ],
@@ -26,9 +85,18 @@
       "end": "18:00",
       "details": "Complete StatQuest core algorithms, CampusX/CS229 lectures, and ship leak-free Scikit-Learn Pipeline + XGBoost notebook from handson-ml3.",
       "links": [
-        { "href": "machine_learning_roadmap.html#phases", "label": "Open ML Roadmap" },
-        { "href": "https://www.youtube.com/@statquest", "label": "StatQuest Channel" },
-        { "href": "https://github.com/ageron/handson-ml3", "label": "handson-ml3 GitHub" }
+        {
+          "href": "machine_learning_roadmap.html#phases",
+          "label": "Open ML Roadmap"
+        },
+        {
+          "href": "https://www.youtube.com/@statquest",
+          "label": "StatQuest Channel"
+        },
+        {
+          "href": "https://github.com/ageron/handson-ml3",
+          "label": "handson-ml3 GitHub"
+        }
       ]
     }
   ],
@@ -42,9 +110,18 @@
       "end": "18:00",
       "details": "Implement micrograd autograd engine, train custom CNN/ResNet classifiers in PyTorch with AdamW + Cosine LR schedules.",
       "links": [
-        { "href": "machine_learning_roadmap.html#phases", "label": "Open ML Roadmap" },
-        { "href": "https://www.youtube.com/watch?v=V_xro1bcAuA", "label": "PyTorch 25h Course" },
-        { "href": "https://github.com/mrdbourke/pytorch-deep-learning", "label": "pytorch-deep-learning" }
+        {
+          "href": "machine_learning_roadmap.html#phases",
+          "label": "Open ML Roadmap"
+        },
+        {
+          "href": "https://www.youtube.com/watch?v=V_xro1bcAuA",
+          "label": "PyTorch 25h Course"
+        },
+        {
+          "href": "https://github.com/mrdbourke/pytorch-deep-learning",
+          "label": "pytorch-deep-learning"
+        }
       ]
     }
   ],
@@ -58,9 +135,18 @@
       "end": "18:00",
       "details": "Build GPT & BPE tokenizer from scratch following Karpathy Zero to Hero & Raschka LLMs-from-scratch; wire hybrid RAG in AI-103.",
       "links": [
-        { "href": "machine_learning_roadmap.html#phases", "label": "Open ML Roadmap" },
-        { "href": "https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ", "label": "Karpathy Zero to Hero" },
-        { "href": "https://github.com/rasbt/LLMs-from-scratch", "label": "LLMs-from-scratch" }
+        {
+          "href": "machine_learning_roadmap.html#phases",
+          "label": "Open ML Roadmap"
+        },
+        {
+          "href": "https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ",
+          "label": "Karpathy Zero to Hero"
+        },
+        {
+          "href": "https://github.com/rasbt/LLMs-from-scratch",
+          "label": "LLMs-from-scratch"
+        }
       ]
     }
   ],
@@ -74,9 +160,18 @@
       "end": "18:00",
       "details": "Set up MLflow tracking, FastAPI/ONNX inference container, PSI/KS drift checks & ML system design studies.",
       "links": [
-        { "href": "machine_learning_roadmap.html#github", "label": "MLOps GitHub Repos" },
-        { "href": "https://github.com/GokuMohandas/Made-With-ML", "label": "Made With ML" },
-        { "href": "https://github.com/DataTalksClub/mlops-zoomcamp", "label": "MLOps Zoomcamp" }
+        {
+          "href": "machine_learning_roadmap.html#github",
+          "label": "MLOps GitHub Repos"
+        },
+        {
+          "href": "https://github.com/GokuMohandas/Made-With-ML",
+          "label": "Made With ML"
+        },
+        {
+          "href": "https://github.com/DataTalksClub/mlops-zoomcamp",
+          "label": "MLOps Zoomcamp"
+        }
       ]
     }
   ],
@@ -90,8 +185,14 @@
       "end": "18:00",
       "details": "Finalize XGBoost+SHAP FastAPI app, PyTorch ONNX Vision Classifier, Mini-GPT LoRA build, and Hybrid RAG eval pipeline on GitHub.",
       "links": [
-        { "href": "machine_learning_roadmap.html#projects", "label": "Portfolio Projects" },
-        { "href": "profile.html", "label": "Update Resume & Bio" }
+        {
+          "href": "machine_learning_roadmap.html#projects",
+          "label": "Portfolio Projects"
+        },
+        {
+          "href": "profile.html",
+          "label": "Update Resume & Bio"
+        }
       ]
     }
   ],
@@ -104,8 +205,14 @@
       "cost": "Fee: ₹100. Women, SC, ST, and PwBD pay ₹0.",
       "details": "The UPSC Annual Calendar 2027 schedules the Civil Services Examination 2027 notification for this day. Read that notice on upsc.gov.in before you apply. The same notice opens the online application. These calendar dates are tentative until the notice is published. The last published Civil Services Preliminary fee, in the Commission's own notice, is ₹100. Female candidates and candidates who are SC, ST, or persons with benchmark disability are exempt. OBC and EWS candidates pay the full ₹100. The 13 January 2027 notice is what sets the fee for this cycle.",
       "links": [
-        { "href": "https://upsconline.nic.in/", "label": "Apply on upsconline.nic.in" },
-        { "href": "https://www.upsc.gov.in/", "label": "UPSC notice on upsc.gov.in" }
+        {
+          "href": "https://upsconline.nic.in/",
+          "label": "Apply on upsconline.nic.in"
+        },
+        {
+          "href": "https://www.upsc.gov.in/",
+          "label": "UPSC notice on upsc.gov.in"
+        }
       ]
     }
   ],
@@ -118,8 +225,14 @@
       "cost": "Fee: ₹100. Women, SC, ST, and PwBD pay ₹0.",
       "details": "The Annual Calendar 2027 gives this as the last date to receive the Civil Services Examination 2027 application. Finish both parts of the form. Pay ₹100 if you are not exempt, then save the confirmation page. The notice, not the calendar, sets the closing clock time. An unpaid fee, where a fee is due, leaves the application incomplete. Female, SC, ST, and persons with benchmark disability candidates are exempt under the last published rule. OBC and EWS candidates pay ₹100.",
       "links": [
-        { "href": "https://upsconline.nic.in/", "label": "Apply on upsconline.nic.in" },
-        { "href": "https://www.upsc.gov.in/", "label": "UPSC notice on upsc.gov.in" }
+        {
+          "href": "https://upsconline.nic.in/",
+          "label": "Apply on upsconline.nic.in"
+        },
+        {
+          "href": "https://www.upsc.gov.in/",
+          "label": "UPSC notice on upsc.gov.in"
+        }
       ]
     }
   ],
@@ -132,8 +245,14 @@
       "cost": "Exam-day fee: ₹0. The ₹100 application fee is paid in January.",
       "details": "Civil Services (Preliminary) Examination, 2027, and the Indian Forest Service (Preliminary) Examination through the same paper, are scheduled for this Sunday. It is one day. Download the e-admit card from upsconline.nic.in. There is no separate fee at the centre. The application fee of ₹100 was due with the January application, unless you are a female, SC, ST, or persons with benchmark disability candidate.",
       "links": [
-        { "href": "https://upsconline.nic.in/", "label": "Admit card on upsconline.nic.in" },
-        { "href": "https://www.upsc.gov.in/", "label": "UPSC notice on upsc.gov.in" }
+        {
+          "href": "https://upsconline.nic.in/",
+          "label": "Admit card on upsconline.nic.in"
+        },
+        {
+          "href": "https://www.upsc.gov.in/",
+          "label": "UPSC notice on upsc.gov.in"
+        }
       ]
     }
   ],
@@ -146,8 +265,666 @@
       "cost": "Mains form fee is set in the 2027 notice. CSE 2026 charged ₹200 after Prelims.",
       "details": "The Annual Calendar 2027 starts the Civil Services (Main) Examination, 2027 on this day and lists it for five days, 20 to 24 August 2027. Only candidates who qualify Prelims submit the detailed application. CSE 2026 charged ₹200 for that form. Female, SC, ST, and persons with benchmark disability candidates were exempt. The 13 January 2027 notice sets the 2027 amount. Nothing is paid at the examination hall on this morning.",
       "links": [
-        { "href": "https://upsconline.nic.in/", "label": "Apply on upsconline.nic.in" },
-        { "href": "https://www.upsc.gov.in/", "label": "UPSC notice on upsc.gov.in" }
+        {
+          "href": "https://upsconline.nic.in/",
+          "label": "Apply on upsconline.nic.in"
+        },
+        {
+          "href": "https://www.upsc.gov.in/",
+          "label": "UPSC notice on upsc.gov.in"
+        }
+      ]
+    },
+    {
+      "id": "tu-darmstadt-gre-winter-exemption",
+      "title": "TU Darmstadt GRE or GATE scores due for the winter exemption",
+      "stream": "germany",
+      "kind": "Exam",
+      "cost": "The GRE fee is $249. This is the score-arrival date, not an exam date.",
+      "details": "For the winter semester, qualifying scores must be at the department by 20 August 2027. GRE: Verbal at least 155, Quantitative at least 165, Analytical Writing at least 3.5. Institution code 2249, department code 0402. GRE Home is not accepted. GATE overall at least 750 is the alternative. The winter application itself closes on 15 July, so this date is only the late arrival of the exemption score.",
+      "links": [
+        {
+          "href": "https://www.informatik.tu-darmstadt.de/studium_fb20/im_studium/studiengaenge_liste/aim_msc.en.jsp",
+          "label": "TU Darmstadt AIM"
+        },
+        {
+          "href": "https://www.informatik.tu-darmstadt.de/studium_fb20/vor_dem_studium/entrance_exam/entrance_examination_mdss.en.jsp",
+          "label": "Entrance exam and GRE rules"
+        }
+      ]
+    }
+  ],
+  "2026-12-20": [
+    {
+      "id": "cmat-2027-last-date",
+      "title": "CMAT 2027 last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹2,500 for General men. ₹1,250 for women, EWS, OBC-NCL, SC, ST, PwD, and third gender.",
+      "details": "NTA closes the regular CMAT 2027 form today, 20 December 2026, at 11:50 PM. Submit it on cmat.nta.nic.in and pay the fee. The fee can still be paid without a late charge until 11:50 PM on 21 December. A late form, with an extra ₹500, is open from 22 to 25 December, until 11:50 PM. The computer-based exam is on 11 February 2027. Bank charges and GST on the payment are extra.",
+      "links": [
+        {
+          "href": "https://cmat.nta.nic.in/",
+          "label": "Apply on cmat.nta.nic.in"
+        },
+        {
+          "href": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
+          "label": "CMAT 2027 information bulletin"
+        }
+      ]
+    },
+    {
+      "id": "fore-pgdm-2027",
+      "title": "FORE School of Management PGDM application",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹1,770 for one programme, including 18% GST. Each extra programme is ₹590.",
+      "details": "The list you shared gives 20 December 2026. The FORE admissions page published 15 December 2026 as the last date. Open admissions.fsm.ac.in and use the date shown there before you pay. One programme is ₹1,500 plus ₹270 GST. You need 50 percent in graduation and a CAT, XAT, or GMAT score. Documents: a photograph, your signature, and marksheets, in the size and format the form shows.",
+      "links": [
+        {
+          "href": "https://admissions.fsm.ac.in/",
+          "label": "Apply at FORE"
+        },
+        {
+          "href": "https://www.fsm.ac.in/pgdm-admissions/",
+          "label": "FORE dates and fee"
+        }
+      ]
+    },
+    {
+      "id": "nirma-mba-2027",
+      "title": "Nirma University MBA last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹1,600 for Indian applicants. NRI and foreign applicants pay ₹4,500.",
+      "details": "The Institute of Management, Nirma University, closes the MBA, MBA (HRM) and MBA (GM) form today, 20 December 2026. A bachelor's degree with 50 percent is required. Regular applicants use CAT. GMAT is for NRI, PIO and foreign applicants. Documents: graduation marksheets, a photograph, and the CAT or GMAT registration. Final-year students can apply if they meet the marks at admission. Pay only on the Nirma portal.",
+      "links": [
+        {
+          "href": "https://management.nirmauni.ac.in/announcement/deadline-for-admission-mba-mba-hrm-and-mba-gm-program-is-20-december-2026/",
+          "label": "Nirma MBA deadline"
+        },
+        {
+          "href": "https://admissions.nirmauni.ac.in/mba.html",
+          "label": "Nirma MBA admissions"
+        }
+      ]
+    }
+  ],
+  "2026-12-21": [
+    {
+      "id": "mat-dec-2026-cbt-last-date",
+      "title": "MAT December CBT last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹2,300 for CBT. PBT and CBT together cost ₹4,000.",
+      "details": "AIMA closes MAT December 2026 computer-based registration today, Monday 21 December 2026. Register at mat.aima.in. The CBT is on Sunday 27 December 2026. The admit card is on the same site from 5:00 PM on 24 December. The paper-based registration closed on 14 December, and that test is on 20 December. One mode is ₹2,300. Adding the other mode costs ₹1,700 more, so both modes are ₹4,000.",
+      "links": [
+        {
+          "href": "https://mat.aima.in",
+          "label": "Apply on mat.aima.in"
+        },
+        {
+          "href": "https://www.aima.in/content/testing-and-assessment/mat/mat",
+          "label": "AIMA MAT dates and fee"
+        }
+      ]
+    }
+  ],
+  "2026-12-22": [
+    {
+      "id": "ibsat-2026-last-date",
+      "title": "IBSAT last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹1,800.",
+      "details": "This is the last date to apply for IBSAT 2026 Tests 7 and 8, on 26 and 27 December. The application costs ₹1,800 and covers the IBS MBA and PGPM campuses. Each test day has slots from 11:00 AM to 1:00 PM and from 3:00 PM to 5:00 PM, taken online from home. The earlier December weekends have their own earlier deadlines.",
+      "links": [
+        {
+          "href": "https://www.admissions.ibsindia.org/ibsat/registration",
+          "label": "Apply for IBSAT"
+        },
+        {
+          "href": "https://ibsindia.org/admissions/",
+          "label": "IBS admissions"
+        }
+      ]
+    }
+  ],
+  "2027-01-22": [
+    {
+      "id": "srcc-gbo-2027-last-date",
+      "title": "SRCC GBO last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹2,500. SC, ST, CW, EWS, and PwBD pay ₹1,500.",
+      "details": "SRCC closes the PGD Global Business Operations 2027–29 application today, 22 January 2027. The 10 December 2026 notification sets the fee at ₹2,500 for General, OBC, foreign national, and DU ward applicants, and ₹1,500 for SC, ST, CW, EWS, and PwBD. Pay online and keep the acknowledgement. The form cannot be edited after submission. The online entrance test is on 27 February 2027, from 3:00 PM to 5:00 PM.",
+      "links": [
+        {
+          "href": "https://cdn3.digialm.com/EForms/configuredHtml/1850/103594/03kpcIc6tJnBqmxbET/Index.html",
+          "label": "Apply for SRCC GBO 2027"
+        },
+        {
+          "href": "https://www.srccgbo.edu.in/",
+          "label": "SRCC GBO official site"
+        }
+      ]
+    }
+  ],
+  "2027-01-30": [
+    {
+      "id": "micat-ii-2027-last-date",
+      "title": "MICAT-II last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹2,500 for one programme. Each extra programme is ₹500 if you are shortlisted.",
+      "details": "MICA closes MICAT-II registration today, 30 January 2027. This round opened on 3 December 2026. One programme costs ₹2,500. Each additional programme from the same school costs ₹500 more, and that extra amount is payable if you are shortlisted for the interview. The FPM fee is ₹2,500 only. PGDM, PGDM-C, and sports management also need a CAT, XAT, or GMAT score. The MICAT-II exam is on 12 February 2027. The admit card is released on 10 February 2027.",
+      "links": [
+        {
+          "href": "https://www.mica.ac.in/admissions/",
+          "label": "MICA admissions"
+        }
+      ]
+    }
+  ],
+  "2027-01-31": [
+    {
+      "id": "amrita-acat-2027-last-date",
+      "title": "Amrita ACAT last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹1,880, including GST. It is not refundable.",
+      "details": "Amrita Vishwa Vidyapeetham closes the Amrita CAT application today, 31 January 2027. Pay ₹1,880, including GST. The computer-based test is on 14 February 2027. You can also apply with a CAT, XAT, MAT, CMAT, GMAT, NMAT, or GRE score, subject to the campus. Amrita asks for 60 percent in Class 10, Class 12, and graduation.",
+      "links": [
+        {
+          "href": "https://applymba.amrita.edu/home",
+          "label": "Apply for Amrita MBA"
+        },
+        {
+          "href": "https://www.amrita.edu/admissions/business/",
+          "label": "Amrita MBA admissions"
+        }
+      ]
+    },
+    {
+      "id": "vgsom-iitkgp-mba-2027",
+      "title": "IIT Kharagpur VGSoM MBA last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹1,600 for General, EWS and OBC. SC, ST and PwD pay ₹800.",
+      "details": "VGSoM lists 31 January 2027 as the last date for the MBA 2027-29 form. The portal opens one day after the CAT 2026 result, so this date is the close, not the opening. A correction window runs on 1 and 2 February 2027. Minimum CAT percentiles are 90 for General and EWS, 81 for OBC, and 60 for SC, ST and PwD. Documents: graduation transcripts, the CAT scorecard, an experience certificate if you claim work after graduation, and a category certificate if you claim one. WAT-PI call letters are due by 15 February 2027.",
+      "links": [
+        {
+          "href": "https://som.iitkgp.ac.in/MBA/impdates.php",
+          "label": "VGSoM important dates"
+        },
+        {
+          "href": "https://som.iitkgp.ac.in/admissions/",
+          "label": "VGSoM admissions"
+        }
+      ]
+    }
+  ],
+  "2026-12-19": [
+    {
+      "id": "imi-delhi-pgdm-2027",
+      "title": "IMI New Delhi PGDM last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "The public Delhi page does not print the fee. Pay the amount the form shows.",
+      "details": "IMI Delhi closes the PGDM, PGDM (HRM) and PGDM (B&FS) form today, 19 December 2026. Apply at admission.imi.edu/delhi. You need a bachelor's degree with 50 percent and a CAT 2026, XAT 2027, or GMAT score taken from January 2022 to January 2027. Interviews are in January 2027. Documents: Class 10, Class 12 and graduation marksheets, a photograph, identity proof, and the test registration or score. Use the upload list on the form.",
+      "links": [
+        {
+          "href": "https://admission.imi.edu/delhi/",
+          "label": "Apply for IMI Delhi"
+        }
+      ]
+    }
+  ],
+  "2027-01-02": [
+    {
+      "id": "great-lakes-gurgaon-pgdm-round-2",
+      "title": "Great Lakes Gurgaon PGDM round 2 last date",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹2,200. It is not refundable.",
+      "details": "Great Lakes closes this PGDM application cycle today, 2 January 2027. One form covers Chennai and Gurgaon, and you set the campus preference inside it. Pay ₹2,200, then complete the form from the email link. The PGDM is for a bachelor's degree with 50 percent and up to 36 months of work experience as on 30 May 2027. It accepts GMAT taken after 1 January 2024, CAT 2025 or 2026, and XAT 2026 or 2027. Documents: academic records, work-experience proof if you have it, a photograph, and the test score.",
+      "links": [
+        {
+          "href": "https://application.greatlakes.edu.in/pgdm",
+          "label": "Apply for Great Lakes PGDM"
+        },
+        {
+          "href": "https://www.greatlakes.edu.in/gurgaon/pgdm/admissions/",
+          "label": "Great Lakes Gurgaon admissions"
+        }
+      ]
+    }
+  ],
+  "2027-01-04": [
+    {
+      "id": "gim-pgdm-2027",
+      "title": "Goa Institute of Management last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹2,750 for one programme, before 18% GST. Two programmes are ₹3,000. Three are ₹3,500.",
+      "details": "GIM closes the 2027-29 PGDM form today, 4 January 2027. Earlier rounds had lower fees. This last-date fee is before 18 percent GST. You need 50 percent in a bachelor's degree, or 45 percent for SC and ST, and CAT 2026, XAT 2027, or a GMAT taken from 1 January 2025 to 15 January 2027. Documents: Class 10, Class 12 and graduation marksheets, a photograph, identity proof, and the test registration or score. Ask GMAC to send a GMAT score by 31 January 2027. The GIM code is 6VN-62-51.",
+      "links": [
+        {
+          "href": "https://admissions.gim.ac.in/",
+          "label": "Apply at GIM"
+        }
+      ]
+    },
+    {
+      "id": "bhu-mba-2027",
+      "title": "BHU MBA and MBA-IB last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹2,000. SC and ST pay ₹1,000.",
+      "details": "Banaras Hindu University closes MBA and MBA-IB registration today, 4 January 2027, at 23:59. Apply on the BHU Samarth portal with your CAT 2026 registration number. The Institute of Management Studies bulletin sets the fee at ₹2,000, and ₹1,000 for SC and ST. You need 50 percent in graduation, or 45 percent for SC and ST. Documents: a passport photograph, your signature, Class 10, Class 12 and graduation marksheets, the CAT registration number, and a category certificate if you claim one. The category cannot be changed after submission.",
+      "links": [
+        {
+          "href": "https://bhumbaadm.samarth.edu.in",
+          "label": "Apply for BHU MBA"
+        },
+        {
+          "href": "https://admission.bhu.ac.in/en",
+          "label": "BHU admission notice"
+        }
+      ]
+    }
+  ],
+  "2027-01-20": [
+    {
+      "id": "kjsim-mba-2027",
+      "title": "KJ Somaiya MBA last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "The admission page does not print the application fee. Pay the amount the form shows.",
+      "details": "K J Somaiya Institute of Management closes MBA, MBA Healthcare, MBA Sports Management and MBA Marketing Communications on 20 January 2027 at 11:59 PM. Apply at applykjsim.somaiya.edu. You need 50 percent in a three-year bachelor's degree. Final-year students must show that proof by 31 August 2027. The flagship, healthcare and marketing-communications forms accept CAT 2026, XAT 2027, GMAT, NMAT and CMAT 2027. Sports Management also accepts MAT, ATMA, PERA-CET and CUET. The admission page lists these documents for admission. You do not need every one of them on the day you submit the form: entrance admit card, entrance scorecard, Class 10 mark sheet and passing certificate, Class 12 or diploma mark sheet and passing certificate, all semester or year-wise degree mark sheets, degree passing certificate, degree or convocation certificate, a CGPA conversion letter if you have one, a statement of purpose for Healthcare and Sports Management, achievement certificates if you have them, work-experience certificates if you have them, transfer certificate, leaving or migration certificate, birth certificate, domicile certificate if it applies, the Vasti Patrak and GLMS affidavit only for Gujarati linguistic minority, a government photo identity proof, and two photographs.",
+      "links": [
+        {
+          "href": "https://applykjsim.somaiya.edu",
+          "label": "Apply for KJ Somaiya"
+        },
+        {
+          "href": "https://kjsim.somaiya.edu/en/admission/mba/",
+          "label": "KJSIM MBA admissions"
+        }
+      ]
+    }
+  ],
+  "2027-01-24": [
+    {
+      "id": "bitsom-mba-round-2",
+      "title": "BITSoM MBA round 2 last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹3,000. It is not refundable.",
+      "details": "BITSoM closes Round 2 of the MBA 2027-29 form today, 24 January 2027. Apply once, at admissions.bitsom.edu.in. You need a graduate degree, and a CAT 2026, GMAT, GMAT Focus, or GRE score. You may submit the form and update the score later. GMAT and GRE scores must be updated by 31 March 2027. Documents: academic records, work-experience proof, a photograph, and the test score when you have it. Round 2 results are on 15 April 2027. Term 0 starts online on 21 May 2027.",
+      "links": [
+        {
+          "href": "https://admissions.bitsom.edu.in/",
+          "label": "Apply for BITSoM"
+        },
+        {
+          "href": "https://www.bitsom.edu.in/faqs/",
+          "label": "BITSoM admissions FAQ"
+        }
+      ]
+    }
+  ],
+  "2027-01-25": [
+    {
+      "id": "iitd-dms-mba-2027",
+      "title": "IIT Delhi DMS MBA last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹1,600 for one programme. Both programmes cost ₹3,200. SC, ST and PwD pay half.",
+      "details": "DMS IIT Delhi closes the MBA and MBA (Telecom) form today, 25 January 2027, at 23:59. Apply through the IIT Delhi portal with DigiLocker. You need CAT 2026 and a bachelor's degree of at least three years with 60 percent or 6.00 CGPA. SC, ST and PwD need 55 percent or 5.50. General, EWS and OBC-NCL pay ₹1,600 for one programme and ₹3,200 for both. SC, ST and PwD pay ₹800 and ₹1,600. Documents: DigiLocker academic certificates, the CAT registration, a photograph, and a category certificate if you claim one. Interviews run from 22 to 26 February 2027.",
+      "links": [
+        {
+          "href": "https://dms.iitd.ac.in/",
+          "label": "IIT Delhi DMS"
+        },
+        {
+          "href": "https://app4.iitd.ac.in/",
+          "label": "IIT Delhi application portal"
+        }
+      ]
+    }
+  ],
+  "2027-02-04": [
+    {
+      "id": "ubs-pu-mba-2027-registration",
+      "title": "UBS Panjab University MBA registration closes",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹3,250. SC, ST and PwD pay ₹1,625.",
+      "details": "University Business School, Panjab University, closes online registration for MBA, MBA (IB), MBA (HR), MBA (EP) and MBA (BDA) today, 4 February 2027. The online fee is due by 9 February. Lock the form by 11 February. Send the printed form and documents by 17 February 2027, 4:00 PM. Documents: the printed form, Class 10, Class 12 and graduation certificates, the CAT scorecard, a photograph, identity proof, and a category certificate if you claim one. Keep the login sent to your email.",
+      "links": [
+        {
+          "href": "https://ubsadmissions.puchd.ac.in/",
+          "label": "UBS admissions"
+        }
+      ]
+    }
+  ],
+  "2027-02-06": [
+    {
+      "id": "lmtsm-mba-2027",
+      "title": "LM Thapar MBA last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "The public pages do not print the application fee. Pay the amount the form shows.",
+      "details": "Your list gives 6 February 2027 as the LM Thapar MBA last date, with a reported extended window to 13 February 2027. Open mba.thapar.edu and use the date and fee shown on the live form before you pay. The school site lists the MBA tuition. That is the programme fee, not the form fee. You need 50 percent in graduation, or 45 percent for SC, ST and PwD. Scores accepted on the school page include CAT, XAT, GMAT, CMAT and TMAT, followed by an interview. Work experience is not mandatory. Documents: use the upload list on the form. Keep Class 10, Class 12 and graduation marksheets, a photograph, identity proof, and the test score if you already have one.",
+      "links": [
+        {
+          "href": "https://mba.thapar.edu/",
+          "label": "Apply for LM Thapar MBA"
+        },
+        {
+          "href": "https://lmtsm.thapar.edu/",
+          "label": "LMTSM site"
+        }
+      ]
+    }
+  ],
+  "2027-03-31": [
+    {
+      "id": "vitmee-2027-last-date",
+      "title": "VITMEE 2027 last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹1,200. It is not refundable.",
+      "details": "VIT closes the VIT Master's Entrance Examination form today, 31 March 2027. This is the M.Tech route for VIT Vellore, including Artificial Intelligence and Machine Learning and Computer Science and Engineering. The same window covers MCA and the M.Sc Data Science and AI and ML programmes. The computer-based test is on 2 May 2027. Documents: a photograph, your signature, and the academic documents the form asks you to upload by this same date. You need a regular full-time degree. Final-year exams must be done by 30 June 2027 and the result declared by 14 August 2027.",
+      "links": [
+        {
+          "href": "https://admissions.vit.ac.in/vitmee-m-tech-2027-applications/login",
+          "label": "Apply for VITMEE M.Tech"
+        },
+        {
+          "href": "https://admissions.vit.ac.in/",
+          "label": "VIT admissions"
+        }
+      ]
+    },
+    {
+      "id": "tum-informatics-visa-recommended",
+      "title": "TUM Informatics recommended file date if you need a visa",
+      "stream": "germany",
+      "kind": "Application",
+      "cost": "TUM lists master's tuition for non-EU students as €4,000 or €6,000 a semester. From winter 2027/28 the bands are €4,600 or €6,800. The Informatics page does not print which band this program uses.",
+      "details": "The school recommends that applicants who need a visa submit the winter Informatics application between 1 February and 31 March 2027. The compulsory close is 31 May 2027. An Indian bachelor's needs the APS certificate, a uni-assist VPD, and a GRE or GATE score in the file. GRE minimums are Quantitative 164 and Analytical Writing 4.0. Verbal is not used. Also upload a statement of reasons of at most two pages, a 1,000-word scientific essay on one of the published topics, the curriculum-analysis form, the degree certificate or transcript, module descriptions, English proof, a passport photo, and a passport copy. You do not have the APS certificate yet.",
+      "links": [
+        {
+          "href": "https://campus.tum.de/tumonline/ee/ui/ca2/app/desktop/#/login",
+          "label": "Apply in TUMonline"
+        },
+        {
+          "href": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-informatics/",
+          "label": "TUM Informatics"
+        }
+      ]
+    }
+  ],
+  "2027-02-20": [
+    {
+      "id": "muj-mtech-aiml-2027",
+      "title": "Manipal University Jaipur M.Tech AI and ML last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "The programme page does not print an application fee. Pay the amount the form shows. Tuition listed there is ₹1,81,000 a year, plus ₹10,000 registration and a ₹15,000 refundable caution deposit. Those are admission charges, not the form fee.",
+      "details": "Manipal University Jaipur lists 20 February 2027 as the last date for Indian and international applications to M.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning). Apply at admissions.jaipur.manipal.edu. The programme page does not name the document uploads. Use the list on the application form, and keep your degree marksheets, a photograph and identity proof ready.",
+      "links": [
+        {
+          "href": "https://admissions.jaipur.manipal.edu/",
+          "label": "Apply at Manipal Jaipur"
+        },
+        {
+          "href": "https://jaipur.manipal.edu/fosta/m-tech-artifitial-intelligence-machine-learning.php",
+          "label": "M.Tech AI and ML page"
+        }
+      ]
+    },
+    {
+      "id": "tu-darmstadt-gre-summer-exemption",
+      "title": "TU Darmstadt GRE or GATE scores due for the summer exemption",
+      "stream": "germany",
+      "kind": "Exam",
+      "cost": "The GRE fee is $249. This is the score-arrival date, not an exam date.",
+      "details": "For the summer semester, qualifying scores must be at the department by 20 February 2027. GRE: Verbal at least 155, Quantitative at least 165, Analytical Writing at least 3.5. Institution code 2249, department code 0402. GRE Home is not accepted. GATE overall at least 750 is the alternative. A shortfall in one score cannot be balanced by another. The department reviews the scores after this date and does not send an individual receipt.",
+      "links": [
+        {
+          "href": "https://www.informatik.tu-darmstadt.de/studium_fb20/im_studium/studiengaenge_liste/aim_msc.en.jsp",
+          "label": "TU Darmstadt AIM"
+        },
+        {
+          "href": "https://www.informatik.tu-darmstadt.de/studium_fb20/vor_dem_studium/entrance_exam/entrance_examination_mdss.en.jsp",
+          "label": "Entrance exam and GRE rules"
+        }
+      ]
+    }
+  ],
+  "2027-04-02": [
+    {
+      "id": "srmjeee-pg-2027-phase-1",
+      "title": "SRMJEEE PG 2027 Phase 1 last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹1,400 for this phase. It is not refundable. Phase 2 is a separate application and another ₹1,400.",
+      "details": "SRM Institute of Science and Technology lists 2 April 2027 as the Phase 1 deadline for the M.Tech SRMJEEE (PG) form, including Artificial Intelligence and Machine Learning. The application page says these dates can change. The Phase 1 exam is on 17 and 18 April 2027. Phase 2 applications close on 4 June 2027, with the exam on 19 and 20 June 2027. Each phase needs its own form. The official FAQ says the uploads are a photograph and your signature. Eligibility for each M.Tech programme is on the engineering admissions page. Apply at applications.srmist.edu.in/m-tech.",
+      "links": [
+        {
+          "href": "https://applications.srmist.edu.in/m-tech",
+          "label": "Apply for SRMJEEE PG"
+        },
+        {
+          "href": "https://www.srmist.edu.in/admission-india/engineering/",
+          "label": "SRM engineering admissions"
+        }
+      ]
+    }
+  ],
+  "2027-06-04": [
+    {
+      "id": "srmjeee-pg-2027-phase-2",
+      "title": "SRMJEEE PG 2027 Phase 2 last date to apply",
+      "stream": "mba",
+      "kind": "Exam",
+      "cost": "Fee: ₹1,400 for this phase. It is not refundable.",
+      "details": "SRM lists 4 June 2027 as the Phase 2 deadline for a new M.Tech SRMJEEE (PG) application. The Phase 2 exam is on 19 and 20 June 2027. The application page says these dates can change. This is a separate form from Phase 1, and the fee is ₹1,400 again. The official FAQ says the uploads are a photograph and your signature. Seat allotment in Phase 2 depends on seats still open.",
+      "links": [
+        {
+          "href": "https://applications.srmist.edu.in/m-tech",
+          "label": "Apply for SRMJEEE PG Phase 2"
+        }
+      ]
+    }
+  ],
+  "2027-01-15": [
+    {
+      "id": "gre-general-book",
+      "title": "Book the GRE General Test. ETS has no single exam date.",
+      "stream": "germany",
+      "kind": "Exam",
+      "cost": "Fee: $249. Rescheduling or changing the centre is $55. An extra score report is $40 per university.",
+      "details": "The GRE General Test has no national exam day in India. You book an open seat at a test centre or at home. Register at ets.org. Bring a government photo ID that matches the registration. Scores stay valid for 5 years. You may retake it every 21 days, up to five times in 12 months. TU Darmstadt does not accept GRE Home. A centre score can exempt its entrance exam only at Verbal 155, Quantitative 165 and Analytical Writing 3.5, sent to institution 2249 and department 0402. A short score in one section cannot be covered by a higher score in another. Those scores must arrive by 20 February 2027 for the summer exemption and by 20 August 2027 for the winter exemption. TUM Informatics requires Quantitative 164 and Analytical Writing 4.0 for an Indian bachelor's degree. Verbal is not used. Send it to institution 7806 and department 5199. The winter file closes on 31 May 2027.",
+      "links": [
+        {
+          "href": "https://www.ets.org/gre/test-takers/general-test/register.html",
+          "label": "Register for the GRE"
+        },
+        {
+          "href": "https://www.ets.org/gre/test-takers/general-test/register/fees.html",
+          "label": "GRE fees"
+        }
+      ]
+    },
+    {
+      "id": "tu-darmstadt-aim-summer-2027",
+      "title": "TU Darmstadt M.Sc. AI and Machine Learning summer application closes",
+      "stream": "germany",
+      "kind": "Application",
+      "cost": "No Baden-Württemberg tuition. The semester contribution is on the university fee page.",
+      "details": "The department's summer window is 1 December 2026 to 15 January 2027. You need a bachelor's of at least 180 credits, with at least 60 credits matching the TU Darmstadt computer-science bachelor, and English at C1. The department lists TOEFL iBT 95 and IELTS 7.0. There is no numerus clausus once the entrance check is passed. If the documents do not prove the competencies, the entrance exam is 90 minutes, usually in the first week of March. A qualifying centre GRE or a GATE score of at least 750 can exempt it. You may apply to only one of AI and Machine Learning, Computer Science, and IT Security in the same period. Documents: the bachelor's certificate or transcript, the diploma supplement or module descriptions, and the English certificate. Use the upload list on the form.",
+      "links": [
+        {
+          "href": "https://www.informatik.tu-darmstadt.de/studium_fb20/im_studium/studiengaenge_liste/aim_msc.en.jsp",
+          "label": "TU Darmstadt AIM"
+        },
+        {
+          "href": "https://www.informatik.tu-darmstadt.de/studium_fb20/vor_dem_studium/entrance_exam/entrance_examination_mdss.en.jsp",
+          "label": "Entrance exam and GRE rules"
+        }
+      ]
+    },
+    {
+      "id": "stuttgart-msc-cs-winter-window",
+      "title": "University of Stuttgart M.Sc. Computer Science winter application closes",
+      "stream": "germany",
+      "kind": "Application",
+      "cost": "Fee: €1,500 a semester for non-EU students, plus a semester fee of €184.",
+      "details": "The Computer Science page lists the winter application period as 15 November to 15 January. The winter semester starts in October, and the page says to apply 9 months in advance. This is the English M.Sc. Computer Science. Autonomous Systems is one major inside it. The separate M.Sc. Autonomous Systems is taught in German. You need a bachelor's of at least six semesters in computer science, software engineering, or a closely related subject, and English at C1. From 2026 a medium-of-instruction letter is not accepted. TOEFL iBT 95 and IELTS Academic 7.0 are accepted, and the certificate must still be valid on this date. Results appear on C@MPUS about 6 to 7 weeks later. Documents: the degree and transcript, the English certificate, and the uploads the application form asks for.",
+      "links": [
+        {
+          "href": "https://www.uni-stuttgart.de/en/study/application/master/",
+          "label": "Apply at Stuttgart"
+        },
+        {
+          "href": "https://www.uni-stuttgart.de/en/study/study-programs/Computer-Science-M.Sc.-00001/",
+          "label": "M.Sc. Computer Science"
+        }
+      ]
+    },
+    {
+      "id": "kit-msc-cs-summer-2027",
+      "title": "KIT M.Sc. Computer Science summer application closes",
+      "stream": "germany",
+      "kind": "Application",
+      "cost": "Fee: €1,500 a semester for non-EU students. With the general fees, KIT lists €1,691.35.",
+      "details": "The English Computer Science master's closes the summer application on 15 January. The winter close is 15 June. Full admission asks for theoretical computer science 15 CP, practical computer science 30 CP, computer engineering 8 CP, and mathematics 25 CP. An interview is possible when three of those four areas are met at a lower level. For 2027 the department says it will check the requirements primarily for applications with very good academic performance. Documents: transcripts that show those credit areas, the degree certificate, and the uploads on the KIT form.",
+      "links": [
+        {
+          "href": "https://www.informatik.kit.edu/english/14346.php",
+          "label": "KIT Computer Science admission"
+        },
+        {
+          "href": "https://www.intl.kit.edu/istudies/3363.php",
+          "label": "KIT fees"
+        }
+      ]
+    }
+  ],
+  "2027-05-31": [
+    {
+      "id": "tum-informatics-winter-2027",
+      "title": "TUM M.Sc. Informatics winter application closes",
+      "stream": "germany",
+      "kind": "Application",
+      "cost": "TUM lists master's tuition for non-EU students as €4,000 or €6,000 a semester. From winter 2027/28 the bands are €4,600 or €6,800. The Informatics page does not print which band this program uses.",
+      "details": "The compulsory winter deadline is 31 May 2027. The application opens on 1 February. Nothing can be added after the deadline. The degree must be a computer-science bachelor's equivalent to TUM's B.Sc. Informatics. Applicants from India must include a GRE General score of Quantitative 164 and Analytical Writing 4.0, or a GATE Computer Science score at that year's qualifying mark, plus the APS certificate and a uni-assist VPD. The VPD alone is not the TUM application. Documents named on the page: statement of reasons, CV, 1,000-word scientific essay, curriculum-analysis PDF from apply.db.in.tum.de, bachelor's certificate or transcript with a sworn translation if it is not in German or English, module descriptions, English proof, passport photo, and passport copy. A second-stage test, if you are called, runs from July to September.",
+      "links": [
+        {
+          "href": "https://campus.tum.de/tumonline/ee/ui/ca2/app/desktop/#/login",
+          "label": "Apply in TUMonline"
+        },
+        {
+          "href": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-informatics/",
+          "label": "TUM Informatics requirements"
+        }
+      ]
+    },
+    {
+      "id": "tu-dresden-msc-cs-winter-2027",
+      "title": "TU Dresden M.Sc. Computer Science winter application closes",
+      "stream": "germany",
+      "kind": "Application",
+      "cost": "No Baden-Württemberg tuition. The semester contribution is on the university fee page. Uni-assist charges its own fee.",
+      "details": "Applicants with a foreign higher-education entrance qualification apply from 1 April to 31 May for the winter semester. The application switch sends a foreign certificate to uni-assist or to the SELMA portal. Admission uses an aptitude assessment before enrolment. Documents: use the list in that portal. An Indian degree needs the APS certificate before uni-assist can finish the review.",
+      "links": [
+        {
+          "href": "https://tu-dresden.de/ing/informatik/studium/studienangebot/master-studiengaenge/m-sc-computer-science/admission?set_language=en",
+          "label": "TU Dresden Computer Science admission"
+        }
+      ]
+    }
+  ],
+  "2027-06-15": [
+    {
+      "id": "kit-msc-cs-winter-2027",
+      "title": "KIT M.Sc. Computer Science winter application closes",
+      "stream": "germany",
+      "kind": "Application",
+      "cost": "Fee: €1,500 a semester for non-EU students. With the general fees, KIT lists €1,691.35.",
+      "details": "The English Computer Science master's closes the winter application on 15 June. The same credit rules apply: theoretical computer science 15 CP, practical computer science 30 CP, computer engineering 8 CP, and mathematics 25 CP. For 2027 the department says it will check the requirements primarily for applications with very good academic performance. Documents: transcripts that show those credit areas, the degree certificate, and the uploads on the KIT form.",
+      "links": [
+        {
+          "href": "https://www.informatik.kit.edu/english/14346.php",
+          "label": "KIT Computer Science admission"
+        },
+        {
+          "href": "https://www.intl.kit.edu/istudies/3363.php",
+          "label": "KIT fees"
+        }
+      ]
+    }
+  ],
+  "2027-07-15": [
+    {
+      "id": "tu-darmstadt-aim-winter-2027",
+      "title": "TU Darmstadt M.Sc. AI and Machine Learning winter application closes",
+      "stream": "germany",
+      "kind": "Application",
+      "cost": "No Baden-Württemberg tuition. The semester contribution is on the university fee page.",
+      "details": "The department's winter window is 1 June to 15 July 2027. The winter start is the one the department recommends. The entrance rules are the same as the summer file: 180 credits, at least 60 credits matching the computer-science bachelor, and English C1. The entrance exam, if needed, is usually in the first week of September. Qualifying GRE or GATE scores for an exemption must arrive by 20 August 2027. Documents: the bachelor's certificate or transcript, the diploma supplement or module descriptions, and the English certificate.",
+      "links": [
+        {
+          "href": "https://www.informatik.tu-darmstadt.de/studium_fb20/im_studium/studiengaenge_liste/aim_msc.en.jsp",
+          "label": "TU Darmstadt AIM"
+        },
+        {
+          "href": "https://www.informatik.tu-darmstadt.de/studium_fb20/vor_dem_studium/entrance_exam/entrance_examination_mdss.en.jsp",
+          "label": "Entrance exam and GRE rules"
+        }
+      ]
+    },
+    {
+      "id": "stuttgart-msc-cs-summer-window",
+      "title": "University of Stuttgart M.Sc. Computer Science summer application closes",
+      "stream": "germany",
+      "kind": "Application",
+      "cost": "Fee: €1,500 a semester for non-EU students, plus a semester fee of €184.",
+      "details": "The Computer Science page lists the summer application period as 15 May to 15 July. The summer semester starts in April, and the page says to apply 9 months in advance. English C1 is required, and the certificate must still be valid on 15 July. A medium-of-instruction letter is not accepted. Autonomous Systems is a major inside this English degree. Documents: the degree and transcript, the English certificate, and the uploads the application form asks for.",
+      "links": [
+        {
+          "href": "https://www.uni-stuttgart.de/en/study/application/master/",
+          "label": "Apply at Stuttgart"
+        },
+        {
+          "href": "https://www.uni-stuttgart.de/en/study/study-programs/Computer-Science-M.Sc.-00001/",
+          "label": "M.Sc. Computer Science"
+        }
+      ]
+    }
+  ],
+  "2027-08-31": [
+    {
+      "id": "tu-berlin-msc-cs-winter-2027",
+      "title": "TU Berlin M.Sc. Computer Science winter application closes",
+      "stream": "germany",
+      "kind": "Application",
+      "cost": "No tuition. The semester contribution is on the university fee page. Uni-assist charges its own VPD fee.",
+      "details": "Computer Science is an open-admission master's. For winter 2027/28 the open-admission window is 1 June to 31 August 2027. A foreign bachelor's needs a VPD from uni-assist before you apply. The degree must include 12 CP of theoretical computer science, 12 CP of computer engineering or information technology, 12 CP of methodological and practical computer science, 18 CP of mathematics, and another 30 CP of computer science excluding the thesis. Theoretical computer science means formal languages, automata, computability, complexity, and logic. Discrete mathematics, algorithms, data structures, and digital logic are not counted in that 12 CP. In recent rounds fewer than 5 percent of applicants met these requirements. English B2 is required. If the bachelor's was not computer science at TU Berlin, upload the Suitability Assessment Form. Documents: the VPD, the suitability form, transcripts and module descriptions that show those credit fields, and the English certificate.",
+      "links": [
+        {
+          "href": "https://www.tu.berlin/en/eecs/academics-teaching/organizing-your-studies/during-your-studies/msc-computer-science-informatik/msc-cs-in-application-admission",
+          "label": "TU Berlin Computer Science admission"
+        },
+        {
+          "href": "https://www.tu.berlin/en/studying/applying-and-enrolling/dates-deadlines",
+          "label": "TU Berlin deadlines"
+        }
       ]
     }
   ]
