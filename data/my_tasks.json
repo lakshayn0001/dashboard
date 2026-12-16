@@ -1,0 +1,59 @@
+{
+  "_note": "Add your own work under a date key such as 2026-12-20. Each item needs title. start, end, details, stream, cost, and links are optional. Tasks you add in the calendar stay in this browser until you copy them here.",
+  "2027-01-13": [
+    {
+      "id": "upsc-cse-2027-notification",
+      "title": "UPSC CSE 2027 notification",
+      "stream": "upsc",
+      "kind": "Exam",
+      "cost": "Fee: ₹100. Women, SC, ST, and PwBD pay ₹0.",
+      "details": "The UPSC Annual Calendar 2027 schedules the Civil Services Examination 2027 notification for this day. Read that notice on upsc.gov.in before you apply. The same notice opens the online application. These calendar dates are tentative until the notice is published. The last published Civil Services Preliminary fee, in the Commission's own notice, is ₹100. Female candidates and candidates who are SC, ST, or persons with benchmark disability are exempt. OBC and EWS candidates pay the full ₹100. The 13 January 2027 notice is what sets the fee for this cycle.",
+      "links": [
+        { "href": "https://upsconline.nic.in/", "label": "Apply on upsconline.nic.in" },
+        { "href": "https://www.upsc.gov.in/", "label": "UPSC notice on upsc.gov.in" }
+      ]
+    }
+  ],
+  "2027-02-02": [
+    {
+      "id": "upsc-cse-2027-last-date",
+      "title": "UPSC CSE 2027 last date to apply",
+      "stream": "upsc",
+      "kind": "Exam",
+      "cost": "Fee: ₹100. Women, SC, ST, and PwBD pay ₹0.",
+      "details": "The Annual Calendar 2027 gives this as the last date to receive the Civil Services Examination 2027 application. Finish both parts of the form. Pay ₹100 if you are not exempt, then save the confirmation page. The notice, not the calendar, sets the closing clock time. An unpaid fee, where a fee is due, leaves the application incomplete. Female, SC, ST, and persons with benchmark disability candidates are exempt under the last published rule. OBC and EWS candidates pay ₹100.",
+      "links": [
+        { "href": "https://upsconline.nic.in/", "label": "Apply on upsconline.nic.in" },
+        { "href": "https://www.upsc.gov.in/", "label": "UPSC notice on upsc.gov.in" }
+      ]
+    }
+  ],
+  "2027-05-23": [
+    {
+      "id": "upsc-cse-2027-prelims",
+      "title": "UPSC CSE 2027 Prelims",
+      "stream": "upsc",
+      "kind": "Exam",
+      "cost": "Exam-day fee: ₹0. The ₹100 application fee is paid in January.",
+      "details": "Civil Services (Preliminary) Examination, 2027, and the Indian Forest Service (Preliminary) Examination through the same paper, are scheduled for this Sunday. It is one day. Download the e-admit card from upsconline.nic.in. There is no separate fee at the centre. The application fee of ₹100 was due with the January application, unless you are a female, SC, ST, or persons with benchmark disability candidate.",
+      "links": [
+        { "href": "https://upsconline.nic.in/", "label": "Admit card on upsconline.nic.in" },
+        { "href": "https://www.upsc.gov.in/", "label": "UPSC notice on upsc.gov.in" }
+      ]
+    }
+  ],
+  "2027-08-20": [
+    {
+      "id": "upsc-cse-2027-mains",
+      "title": "UPSC CSE 2027 Mains begins",
+      "stream": "upsc",
+      "kind": "Exam",
+      "cost": "Mains form fee is set in the 2027 notice. CSE 2026 charged ₹200 after Prelims.",
+      "details": "The Annual Calendar 2027 starts the Civil Services (Main) Examination, 2027 on this day and lists it for five days, 20 to 24 August 2027. Only candidates who qualify Prelims submit the detailed application. CSE 2026 charged ₹200 for that form. Female, SC, ST, and persons with benchmark disability candidates were exempt. The 13 January 2027 notice sets the 2027 amount. Nothing is paid at the examination hall on this morning.",
+      "links": [
+        { "href": "https://upsconline.nic.in/", "label": "Apply on upsconline.nic.in" },
+        { "href": "https://www.upsc.gov.in/", "label": "UPSC notice on upsc.gov.in" }
+      ]
+    }
+  ]
+}

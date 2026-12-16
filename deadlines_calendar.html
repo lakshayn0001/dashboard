@@ -7,6 +7,7 @@
   <meta name="description" content="Official verified deadlines, clash analysis, week-by-week execution roadmap, and time allocation schedule for CAT 2026, German University admissions (Passau M.Sc. CS), dMAT, APS India, English MOI, and Full-Stack SDE job search.">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="assets/css/shell.css">
+  <link rel="stylesheet" href="assets/css/day-calendar.css">
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -245,6 +246,10 @@
           </button>
         </div>
       </div>
+
+      <section id="section-day-calendar" aria-label="Date calendar">
+        <div id="day-calendar"></div>
+      </section>
 
     <!-- ========================================================================= -->
     <!-- HERO SECTION & LIVE COUNTDOWNS                                            -->
@@ -1988,6 +1993,7 @@
       updateChecklistUI();
     });
   </script>
+  <script src="assets/js/day-calendar.js"></script>
   <script src="assets/js/shell.js"></script>
 </body>
 </html>

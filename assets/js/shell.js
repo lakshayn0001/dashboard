@@ -35,12 +35,14 @@
   // Per-Page "On this page" Anchor Definitions
   const SUB_NAV_CONFIG = {
     'index.html': [
+      { label: 'Calendar', href: '#section-calendar', icon: '🗓️' },
       { label: 'The Goal', href: '#section-goal-map', icon: '🎯' },
       { label: "Today's Agenda", href: '#section-daily-plan', icon: '📅' },
       { label: 'All Things To Do', href: '#section-master-todos', icon: '✅' },
       { label: 'Strategic Portals', href: '#section-portals', icon: '🚀' }
     ],
     'deadlines_calendar.html': [
+      { label: 'Date tasks', href: '#section-day-calendar', icon: '🗓️' },
       { label: 'Countdown & Status', href: '#quick-stats', icon: '⚡' },
       { label: 'Official Deadlines', href: '#official-deadlines', icon: '🏛️' },
       { label: 'Prerequisite Tasks', href: '#prerequisite-tasks', icon: '📋' },

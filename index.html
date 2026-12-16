@@ -7,6 +7,7 @@
   <meta name="description" content="Personal daily execution cockpit for Lakshay Nagpal - CAT 2026, German MSc Prep, DSA LeetCode Tracker, and Software Engineering.">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="assets/css/shell.css">
+  <link rel="stylesheet" href="assets/css/day-calendar.css">
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -195,6 +196,10 @@
           </button>
         </div>
       </div>
+
+      <section id="section-calendar" aria-label="Date calendar">
+        <div id="day-calendar"></div>
+      </section>
 
       <!-- ========================================================================= -->
       <!-- 1. URGENT STATUTORY DEADLINES BANNER (Only shows when deadlines <= 7 days) -->
@@ -2183,6 +2188,7 @@
       }
     });
   </script>
+  <script src="assets/js/day-calendar.js"></script>
   <script src="assets/js/shell.js"></script>
 </body>
 </html>
