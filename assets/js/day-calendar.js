@@ -111,6 +111,102 @@
     return taskList(state.fileTasks[date]).length > 0 || taskList(state.userTasks[date]).length > 0;
   }
 
+  function deadlineInstant(date) {
+    const parts = parseISO(date);
+    if (!parts) return 0;
+    // The last moment of that calendar day in India (UTC+5:30, no daylight saving).
+    return Date.UTC(parts.year, parts.month - 1, parts.day + 1) - (5.5 * 60 * 60 * 1000);
+  }
+
+  function isApplyTask(task) {
+    const title = String(task.title || '');
+    if (/checkpoint|milestone|prelims|mains begins|notification|scores due|recommended file|book the gre/i.test(title)) return false;
+    if (task.kind === 'Application') return true;
+    return /apply|application|registration closes|last date/i.test(title);
+  }
+
+  function shortApplyTitle(title) {
+    return String(title)
+      .replace(/\s+(summer |winter )?application closes$/i, '')
+      .replace(/\s+last date to apply$/i, '')
+      .replace(/\s+registration closes$/i, '')
+      .replace(/\s+last date$/i, '')
+      .replace(/\s+application$/i, '');
+  }
+
+  function applyDeadlines() {
+    const rows = [];
+    function take(date, tasks) {
+      if (!parseISO(date)) return;
+      taskList(tasks).forEach(function (task) {
+        if (!isApplyTask(task)) return;
+        rows.push({ date: date, title: task.title, id: task.id || task.title });
+      });
+    }
+    Object.keys(state.fileTasks).forEach(function (date) { take(date, state.fileTasks[date]); });
+    Object.keys(state.userTasks).forEach(function (date) { take(date, state.userTasks[date]); });
+    rows.sort(function (a, b) {
+      if (a.date !== b.date) return a.date < b.date ? -1 : 1;
+      return a.title.localeCompare(b.title);
+    });
+    return rows;
+  }
+
+  function formatLeft(ms) {
+    if (ms <= 0) return 'Closed';
+    const total = Math.floor(ms / 1000);
+    const days = Math.floor(total / 86400);
+    const hours = Math.floor((total % 86400) / 3600);
+    const minutes = Math.floor((total % 3600) / 60);
+    const seconds = total % 60;
+    const two = function (n) { return String(n).padStart(2, '0'); };
+    if (days > 0) return days + 'd ' + two(hours) + 'h ' + two(minutes) + 'm';
+    return two(hours) + 'h ' + two(minutes) + 'm ' + two(seconds) + 's';
+  }
+
+  function soonState(ms) {
+    if (ms <= 0) return 'closed';
+    if (ms < 3 * 86400000) return 'now';
+    if (ms < 14 * 86400000) return 'soon';
+    return 'later';
+  }
+
+  function paintTimers() {
+    const list = document.querySelector('#day-calendar .day-cal-timer-list');
+    if (!list) return;
+    const scroll = list.scrollTop;
+    const open = applyDeadlines().filter(function (row) { return deadlineInstant(row.date) > Date.now(); });
+    if (!open.length) {
+      list.innerHTML = '<p class="day-cal-empty">No open application date is on the calendar.</p>';
+      return;
+    }
+    list.innerHTML = open.map(function (row) {
+      const left = deadlineInstant(row.date) - Date.now();
+      const when = new Intl.DateTimeFormat('en-GB', {
+        day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'
+      }).format(new Date(Date.UTC.apply(null, (function () {
+        const parts = parseISO(row.date);
+        return [parts.year, parts.month - 1, parts.day];
+      })())));
+      const name = shortApplyTitle(row.title);
+      return '<button type="button" class="day-cal-timer" data-date="' + esc(row.date) + '" data-soon="' + soonState(left) + '" title="' + esc(row.title) + '">' +
+        '<span class="day-cal-timer-left" data-deadline="' + esc(row.date) + '">' + esc(formatLeft(left)) + '</span>' +
+        '<span class="day-cal-timer-name">' + esc(name) + '</span>' +
+        '<span class="day-cal-timer-when">' + esc(when) + '</span></button>';
+    }).join('');
+    list.scrollTop = scroll;
+  }
+
+  function tickTimers() {
+    const nodes = document.querySelectorAll('#day-calendar [data-deadline]');
+    nodes.forEach(function (node) {
+      const left = deadlineInstant(node.getAttribute('data-deadline')) - Date.now();
+      node.textContent = formatLeft(left);
+      const card = node.closest('.day-cal-timer');
+      if (card) card.setAttribute('data-soon', soonState(left));
+    });
+  }
+
   async function fetchJSON(url) {
     const response = await fetch(url);
     if (!response.ok) throw new Error(String(response.status));
@@ -306,6 +402,7 @@
     const plan = await planFor(state.selected);
     paintGrid();
     paintPanel(plan, itemsFor(state.selected, plan));
+    paintTimers();
   }
 
   function select(date) {
@@ -328,6 +425,9 @@
       '<strong class="day-cal-month"></strong>' +
       '<button type="button" data-month="1" aria-label="Next month">→</button>' +
       '<button type="button" class="day-cal-today" data-today-jump>Today</button></div></div>' +
+      '<div class="day-cal-timers"><p class="day-cal-kicker">Time left to apply</p>' +
+      '<p class="day-cal-note">Each row counts down to the end of that deadline day, India time. Click a row to open the fee, the link, and the documents.</p>' +
+      '<div class="day-cal-timer-list" aria-live="polite"><p class="day-cal-empty">Loading application dates.</p></div></div>' +
       '<div class="day-cal-layout"><div><div class="day-cal-weekdays">' + WEEKDAYS.map(function (day) { return '<span>' + day + '</span>'; }).join('') + '</div>' +
       '<div class="day-cal-grid"></div></div>' +
       '<div class="day-cal-panel"><div class="day-cal-panel-body"></div>' +
@@ -416,6 +516,7 @@
     root.innerHTML = shell();
     bind(root);
     paintGrid();
+    setInterval(tickTimers, 1000);
     await loadSources();
     await showSelected();
   }
