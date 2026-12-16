@@ -5,7 +5,7 @@
  * Renders into <div id="app-shell">:
  * - 1 Unified Responsive Sidebar (Desktop fixed + Mobile slide-over drawer)
  * - 1 Unified Top Navigation Bar
- * - Canonical navigation: Today, Calendar, CAT, Germany, Career, Learn
+ * - Canonical navigation: Today, Calendar, CAT, Germany, Career, Learn, AI-103
  * - Active-page dynamic sub-navigation ("On this page")
  * - Dynamic profile badges (loaded from data/profile.json if present; hidden otherwise)
  * - Footer with LinkedIn, GitHub, Portfolio
@@ -28,7 +28,8 @@
       key: 'learn',
       icon: '🧠',
       matchPaths: ['learning_hub.html', 'typescript_curriculum.html', 'dsa_master_tracker.html']
-    }
+    },
+    { label: 'AI-103', href: 'ai-103/index.html', key: 'ai103', icon: '🤖' }
   ];
 
   // Per-Page "On this page" Anchor Definitions

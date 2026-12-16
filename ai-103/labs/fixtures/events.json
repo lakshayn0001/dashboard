@@ -1,0 +1,20 @@
+{
+  "purpose": "Synthetic observations for offline labs. No source recordings.",
+  "vision": [
+    {"id":"P17-A","case":"P17","file":"front.png","verified_at":null,"observation":"Lower right dent. Top seam outside view."},
+    {"id":"P17-B","case":"P17","file":"top.png","verified_at":null,"observation":"Tape appears continuous across the top seam."},
+    {"id":"P17-C","case":"P17","file":"obscured.png","verified_at":null,"observation":"Seam obscured."},
+    {"id":"P17-V","case":"P17","from_ms":12400,"to_ms":15900,"observation":"Handoff recorded. Top seam hidden."},
+    {"id":"P18-V","case":"P18","from_ms":300,"to_ms":2000,"observation":"Other case. Deny a P17 request."}
+  ],
+  "speech": [
+    {"type":"partial","text":"Blue bag at Quay"},
+    {"type":"final","revision":1,"text":"Blue bag at Quay Vale"},
+    {"type":"correction","revision":2,"text":"Quay Hill"},
+    {"type":"confirm","revision":1,"expect":"reject"},
+    {"type":"confirm","revision":2,"expect":"accept_once"},
+    {"type":"confirm","revision":2,"expect":"duplicate"}
+  ],
+  "translation": {"locale":"es-ES","source":"Perdí una mochila en el tren quince.","expected":"I lost a backpack on train 15.","mismatch":"I lost a backpack on train 50."},
+  "invoice": {"supplier":"Northway Freight Lines","invoice":"NF-260418","dispatch":"DX-0173","currency":"USD","items":["420.00","30.00"],"order_total":"450.00","files":["invoice.pdf","invoice-mismatch.pdf"]}
+}

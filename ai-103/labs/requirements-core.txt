@@ -1,0 +1,5 @@
+# For the optional Microsoft Foundry project smoke test only.
+# Resolve and freeze approved versions in an isolated environment.
+azure-ai-projects>=2.3,<3
+azure-identity>=1.19,<2
+openai>=2,<3
