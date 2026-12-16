@@ -120,78 +120,143 @@ function buildDeterministicPlan(context, targetDate) {
     });
   }
 
-  // Block 3: CAT QA & DILR (10:00 - 12:00, 120 min)
-  let qaTaskDesc = 'Core QA concept drills (Arithmetic/Algebra 15–20 questions) + 2 timed DILR sets (40 min).';
+  // Block 3: CAT QA & DILR (only during active CAT schedule)
   let linksCAT = ['cat_2026_syllabus_roadmap.html'];
-  if (catDay) {
-    qaTaskDesc = `QA: ${catDay.tasks.quant || 'Core drills'}. DILR: ${catDay.tasks.dilr || '2 timed sets'}.`;
-    linksCAT.push(`cat_2026_syllabus_roadmap.html#${catDay.day_id}`);
-  }
-  blocks.push({
-    id: 'block-cat-qa-dilr',
-    start: '10:00',
-    end: '12:00',
-    title: catDay ? `CAT Day ${catDay.day_index}: QA & DILR Focus` : 'CAT 2026: QA & DILR Deep Work',
-    stream: 'cat',
-    details: qaTaskDesc,
-    links: linksCAT,
-    priority: 1,
-    notify_before_min: 10,
-    verify: false
-  });
-
-  // Block 4: Germany Admin / Revision (14:30 - 15:30, 60 min)
-  const isPastFreeze = targetDate > '2026-11-15';
-  if (isPastFreeze) {
+  if (catDay || targetDate <= '2026-11-29') {
+    let qaTaskDesc = 'Core QA concept drills (Arithmetic/Algebra 15–20 questions) + 2 timed DILR sets (40 min).';
+    if (catDay) {
+      qaTaskDesc = `QA: ${catDay.tasks.quant || 'Core drills'}. DILR: ${catDay.tasks.dilr || '2 timed sets'}.`;
+      linksCAT.push(`cat_2026_syllabus_roadmap.html#${catDay.day_id}`);
+    }
     blocks.push({
-      id: 'block-cat-revision',
-      start: '14:30',
-      end: '15:30',
-      title: 'CAT 2026 High-Yield Revision & Error Log',
+      id: 'block-cat-qa-dilr',
+      start: '10:00',
+      end: '12:00',
+      title: catDay ? `CAT Day ${catDay.day_index}: QA & DILR Focus` : 'CAT 2026: QA & DILR Deep Work',
       stream: 'cat',
-      details: 'Post-freeze study sprint: Review flagged weak areas, formula shortcuts, and recent mock exam error log entries.',
-      links: ['cat_2026_syllabus_roadmap.html#timetable'],
+      details: qaTaskDesc,
+      links: linksCAT,
       priority: 1,
       notify_before_min: 10,
       verify: false
     });
-  } else {
+  }
+
+  // Post-CAT Machine Learning & Engineering Focus (from Dec 2026 onward)
+  if (!catDay && targetDate > '2026-11-29' && context.ml_roadmap && Array.isArray(context.ml_roadmap.phases)) {
+    const ml = context.ml_roadmap;
+    const startMs = new Date(`${ml.start_date || '2026-12-17'}T00:00:00+05:30`).getTime();
+    const daysElapsed = Math.max(0, Math.floor((targetDateObj.getTime() - startMs) / (24 * 60 * 60 * 1000)));
+    const weekNum = ((Math.floor(daysElapsed / 7)) % (ml.duration_weeks || 16)) + 1;
+    const phase = ml.phases.find(p => weekNum >= p.weeks[0] && weekNum <= p.weeks[1]) || ml.phases[0];
+
     blocks.push({
-      id: 'block-germany-admin',
+      id: 'block-ml-theory',
+      start: '10:00',
+      end: '12:00',
+      title: `ML ${phase.code} (Wk ${weekNum}): ${phase.title} — Theory & Lectures`,
+      stream: 'ml',
+      details: `${phase.focus} Watch structured lecture segment, derive core equations cleanly, and check off milestones in the ML Roadmap.`,
+      links: [
+        'machine_learning_roadmap.html#phases',
+        'machine_learning_roadmap.html#videos',
+        phase.youtube,
+        phase.material
+      ],
+      priority: 1,
+      notify_before_min: 10,
+      verify: false
+    });
+
+    blocks.push({
+      id: 'block-germany-ai103',
       start: '14:30',
       end: '15:30',
-      title: 'Germany Academic Admin & Prerequisite Audits',
+      title: 'Germany M.Sc. (Winter 2027/28) & AI-103 Sync',
       stream: 'germany',
-      details: 'Zero-fee audit tasks: Check Anabin H+ status for MDU, audit dMAT status on aps-india.de/dmat, review Passau interactive guide checklist, and email MDU for 100% English MOI letter.',
+      details: 'Advance Passau Winter 2027/28 dossier checks (APS/MOI/credits), practice German A1 drills, or complete 1 module/audio explainer in AI-103.',
       links: [
-        'deadlines_calendar.html#prerequisite-tasks',
-        'https://anabin.kmk.org',
-        'https://aps-india.de/dmat',
-        'https://www.uni-passau.de/en/apply'
+        'german_universities_evaluation.html',
+        'german_learner.html',
+        'ai-103/index.html',
+        'deadlines_calendar.html'
       ],
       priority: 2,
       notify_before_min: 10,
       verify: true
     });
-  }
 
-  // Block 5: CAT VARC (16:30 - 18:00, 90 min)
-  let varcTaskDesc = '3 Reading Comprehension passages + 8 Verbal Ability questions + error log entry.';
-  if (catDay && catDay.tasks.varc) {
-    varcTaskDesc = `${catDay.tasks.varc} Maintain error log on Career Launcher MyZone.`;
+    blocks.push({
+      id: 'block-ml-coding',
+      start: '16:30',
+      end: '18:00',
+      title: `ML ${phase.code}: Hands-On Coding & GitHub Labs`,
+      stream: 'ml',
+      details: `Hands-on coding block: Reproduce notebooks & write clean modules from ${phase.github.replace('https://github.com/', '')}; commit daily experiments and track portfolio milestones.`,
+      links: [
+        'machine_learning_roadmap.html#github',
+        'machine_learning_roadmap.html#projects',
+        phase.github,
+        'ai-103/index.html'
+      ],
+      priority: 1,
+      notify_before_min: 10,
+      verify: false
+    });
+  } else {
+    // Historical CAT / Germany schedule
+    const isPastFreeze = targetDate > '2026-11-15';
+    if (isPastFreeze) {
+      blocks.push({
+        id: 'block-cat-revision',
+        start: '14:30',
+        end: '15:30',
+        title: 'CAT 2026 High-Yield Revision & Error Log',
+        stream: 'cat',
+        details: 'Post-freeze study sprint: Review flagged weak areas, formula shortcuts, and recent mock exam error log entries.',
+        links: ['cat_2026_syllabus_roadmap.html#timetable'],
+        priority: 1,
+        notify_before_min: 10,
+        verify: false
+      });
+    } else {
+      blocks.push({
+        id: 'block-germany-admin',
+        start: '14:30',
+        end: '15:30',
+        title: 'Germany Academic Admin & Prerequisite Audits',
+        stream: 'germany',
+        details: 'Zero-fee audit tasks: Check Anabin H+ status for MDU, audit dMAT status on aps-india.de/dmat, review Passau interactive guide checklist, and email MDU for 100% English MOI letter.',
+        links: [
+          'deadlines_calendar.html#prerequisite-tasks',
+          'https://anabin.kmk.org',
+          'https://aps-india.de/dmat',
+          'https://www.uni-passau.de/en/apply'
+        ],
+        priority: 2,
+        notify_before_min: 10,
+        verify: true
+      });
+    }
+
+    // Block 5: CAT VARC (16:30 - 18:00, 90 min)
+    let varcTaskDesc = '3 Reading Comprehension passages + 8 Verbal Ability questions + error log entry.';
+    if (catDay && catDay.tasks.varc) {
+      varcTaskDesc = `${catDay.tasks.varc} Maintain error log on Career Launcher MyZone.`;
+    }
+    blocks.push({
+      id: 'block-cat-varc',
+      start: '16:30',
+      end: '18:00',
+      title: catDay ? `CAT Day ${catDay.day_index}: VARC & Verbal Ability` : 'CAT 2026: VARC Mastery',
+      stream: 'cat',
+      details: varcTaskDesc,
+      links: linksCAT,
+      priority: 1,
+      notify_before_min: 10,
+      verify: false
+    });
   }
-  blocks.push({
-    id: 'block-cat-varc',
-    start: '16:30',
-    end: '18:00',
-    title: catDay ? `CAT Day ${catDay.day_index}: VARC & Verbal Ability` : 'CAT 2026: VARC Mastery',
-    stream: 'cat',
-    details: varcTaskDesc,
-    links: linksCAT,
-    priority: 1,
-    notify_before_min: 10,
-    verify: false
-  });
 
   // Calculate totals by stream
   const totalsByStream = {};
@@ -201,7 +266,9 @@ function buildDeterministicPlan(context, targetDate) {
   }
 
   // Executive summary
-  let summary = `Triple-track schedule for ${targetDate}: 6.0 hrs focused study (DSA 45m, Job Outreach 45m, CAT QA/DILR 120m, Germany 60m, CAT VARC 90m).`;
+  let summary = !catDay && targetDate > '2026-11-29' && totalsByStream.ml
+    ? `Machine Learning & Engineering Plan for ${targetDate}: 6.0 hrs focused work (ML Theory & Code ${totalsByStream.ml}m, DSA 45m, Job Outreach 45m, Germany/AI-103 60m).`
+    : `Triple-track schedule for ${targetDate}: 6.0 hrs focused study (DSA 45m, Job Outreach 45m, CAT QA/DILR 120m, Germany 60m, CAT VARC 90m).`;
   if (catDay) {
     summary = `Day ${catDay.day_index} of 72 (${catDay.title}): ${catDay.mission}`;
   }
@@ -260,7 +327,7 @@ function validatePlan(plan, context, targetDate) {
       errors.push(`Block ${b.id || i} (${b.start}–${b.end}) falls outside wake/sleep window (${context.wake_sleep_meal_windows?.wake}–${context.wake_sleep_meal_windows?.sleep})`);
     }
 
-    if (['cat', 'germany', 'job', 'dsa'].includes(b.stream)) {
+    if (['cat', 'ml', 'ai-103', 'germany', 'job', 'dsa'].includes(b.stream)) {
       studyWorkMinutes += (endMin - startMin);
     }
 
@@ -319,6 +386,7 @@ ${JSON.stringify({
   germany: context.germany,
   job_search: context.job_search,
   dsa: context.dsa,
+  ml_roadmap: context.ml_roadmap,
   routine_blocks: context.routine_blocks
 }, null, 2)}
 

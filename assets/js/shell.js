@@ -5,7 +5,7 @@
  * Renders into <div id="app-shell">:
  * - 1 Unified Responsive Sidebar (Desktop fixed + Mobile slide-over drawer)
  * - 1 Unified Top Navigation Bar
- * - Canonical navigation: Today, Calendar, CAT, Germany, Career, Learn, AI-103
+ * - Canonical navigation: Today, Calendar, CAT, Germany, Career, Learn, ML Roadmap, AI-103
  * - Active-page dynamic sub-navigation ("On this page")
  * - Dynamic profile badges (loaded from data/profile.json if present; hidden otherwise)
  * - Footer with LinkedIn, GitHub, Portfolio
@@ -29,6 +29,7 @@
       icon: '🧠',
       matchPaths: ['learning_hub.html', 'typescript_curriculum.html', 'dsa_master_tracker.html']
     },
+    { label: 'ML Roadmap', href: 'machine_learning_roadmap.html', key: 'ml', icon: '📈' },
     { label: 'AI-103', href: 'ai-103/index.html', key: 'ai103', icon: '🤖' }
   ];
 
@@ -114,6 +115,14 @@
       { label: 'Company Weight Matrix', href: '#company-matrix', icon: '🏢' },
       { label: 'Pattern Cheat Sheet', href: '#cheat-sheet', icon: '⚡' },
       { label: 'Curated Problem Library', href: '#problems', icon: '📚' }
+    ],
+    'machine_learning_roadmap.html': [
+      { label: 'Overview & Daily Loop', href: '#ml-overview', icon: '🎯' },
+      { label: '6-Phase Roadmap', href: '#phases', icon: '🗺️' },
+      { label: 'YouTube Video Library', href: '#videos', icon: '📺' },
+      { label: 'GitHub Repositories', href: '#github', icon: '💻' },
+      { label: 'Free Books & Courses', href: '#materials', icon: '📚' },
+      { label: 'Portfolio Projects', href: '#projects', icon: '🚀' }
     ]
   };
 

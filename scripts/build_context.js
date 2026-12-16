@@ -112,40 +112,40 @@ const contextData = {
       source: 'deadlines_calendar.html:1851'
     },
     {
-      id: 'block-cat-qa-dilr',
+      id: 'block-ml-theory',
       start: '10:00',
       end: '12:00',
       duration_min: 120,
-      stream: 'cat',
-      title: 'CAT QA & DILR Deep Work',
-      details: 'Core QA concept drills (Arithmetic/Algebra: 15–20 high-yield questions) + 2 timed DILR sets (40 min).',
+      stream: 'ml',
+      title: 'ML Math, Theory & Video Lectures',
+      details: 'Morning ML core theory block: Linear Algebra / Calculus / Stats (3Blue1Brown, StatQuest, CS229, MML Book) and phase milestones.',
       priority: 1,
       notify_before_min: 10,
-      source: 'deadlines_calendar.html:1864'
+      source: 'machine_learning_roadmap.html#phases'
     },
     {
-      id: 'block-germany-admin',
+      id: 'block-germany-ai103',
       start: '14:30',
       end: '15:30',
       duration_min: 60,
       stream: 'germany',
-      title: 'Germany Academic Admin & Prerequisite Audit',
-      details: 'APS & dMAT status check, MDU MOI letter request, credit share calculation, project abstract. (Replaced with CAT revision after 15 Nov freeze).',
+      title: 'Germany M.Sc. (Winter 2027/28) & AI-103 Sync',
+      details: 'APS/dMAT & MDU MOI checks for Winter 2027/28 Passau track, German A1 practice, or 1 module/audio explainer in Azure AI-103.',
       priority: 2,
       notify_before_min: 10,
-      source: 'deadlines_calendar.html:1877'
+      source: 'deadlines_calendar.html'
     },
     {
-      id: 'block-cat-varc',
+      id: 'block-ml-coding',
       start: '16:30',
       end: '18:00',
       duration_min: 90,
-      stream: 'cat',
-      title: 'CAT VARC Mastery & Error Journaling',
-      details: '3 Reading Comprehension passages (Philosophy, Economics, Tech) + 8 Verbal Ability questions + error journaling.',
+      stream: 'ml',
+      title: 'PyTorch Coding & GitHub ML Implementation',
+      details: 'Evening hands-on implementation: Build models from scratch and run notebooks from handson-ml3, pytorch-deep-learning, nn-zero-to-hero, LLMs-from-scratch, and Made-With-ML.',
       priority: 1,
       notify_before_min: 10,
-      source: 'deadlines_calendar.html:1890'
+      source: 'machine_learning_roadmap.html#github'
     }
   ],
   deadlines: [
@@ -334,11 +334,98 @@ const contextData = {
       monday_wednesday_batch: '08:15 – 09:00 AM: 8–10 tailored submissions (15–20/wk total)',
       tue_thu_fri_triage: '08:15 – 09:00 AM: Recruiter triage (replies, availability, interview scheduling)'
     },
-    target_roles: ['Full-Stack Software Engineer', 'Software Integrator'],
+    target_roles: ['ML / AI Software Engineer', 'Full-Stack Software Engineer', 'Software Integrator'],
     primary_platforms: ['Instahyre', 'LinkedIn Jobs', 'Wellfound', 'Naukri', 'Cutshort'],
     candidate_advantage: 'Immediate Joiner (0 Days Notice)',
     weekly_screen_target: 2,
     source: 'deadlines_calendar.html:1858'
+  },
+  ml_roadmap: {
+    start_date: '2026-12-17',
+    duration_weeks: 16,
+    daily_minutes: 210,
+    morning_theory_slot: '10:00 – 12:00 IST (120m)',
+    evening_coding_slot: '16:30 – 18:00 IST (90m)',
+    page: 'machine_learning_roadmap.html',
+    phases: [
+      {
+        code: 'Phase 1',
+        weeks: [1, 2],
+        title: 'Mathematics & Python Scientific Stack',
+        focus: 'Vectors, matrices, eigenvalues, partial derivatives, chain rule, Bayes probability, vectorized NumPy & Pandas ETL.',
+        youtube: 'https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab',
+        github: 'https://github.com/mml-book/mml-book.github.io',
+        material: 'https://mml-book.github.io'
+      },
+      {
+        code: 'Phase 2',
+        weeks: [3, 5],
+        title: 'Classical ML & Scikit-Learn',
+        focus: 'Linear/logistic regression, L1/L2 regularization, decision trees, XGBoost/LightGBM, PCA/K-Means, leak-free pipelines & PR-AUC.',
+        youtube: 'https://www.youtube.com/@statquest',
+        github: 'https://github.com/ageron/handson-ml3',
+        material: 'https://github.com/microsoft/ML-For-Beginners'
+      },
+      {
+        code: 'Phase 3',
+        weeks: [6, 9],
+        title: 'Deep Learning & PyTorch Engineering',
+        focus: 'Autograd from scratch (micrograd), PyTorch Datasets/DataLoaders, CNNs, ResNets, transfer learning, AdamW & LR schedules.',
+        youtube: 'https://www.youtube.com/watch?v=V_xro1bcAuA',
+        github: 'https://github.com/mrdbourke/pytorch-deep-learning',
+        material: 'https://www.learnpytorch.io/'
+      },
+      {
+        code: 'Phase 4',
+        weeks: [10, 12],
+        title: 'Transformers, LLMs & Hybrid RAG',
+        focus: 'Self-attention, NanoGPT & BPE tokenizer from scratch, PEFT/LoRA fine-tuning, embeddings & Azure AI-103 RAG evaluation.',
+        youtube: 'https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ',
+        github: 'https://github.com/rasbt/LLMs-from-scratch',
+        material: 'https://huggingface.co/learn/llm-course'
+      },
+      {
+        code: 'Phase 5',
+        weeks: [13, 14],
+        title: 'MLOps, Serving & ML System Design',
+        focus: 'Experiment tracking (MLflow), FastAPI/Docker/ONNX serving, PSI/KS data drift detection & ML systems design tradeoffs.',
+        youtube: 'https://www.youtube.com/playlist?list=PLoROMvodv4rOmsNzYBMe0gJY2XS8AQg16',
+        github: 'https://github.com/GokuMohandas/Made-With-ML',
+        material: 'https://github.com/DataTalksClub/mlops-zoomcamp'
+      },
+      {
+        code: 'Phase 6',
+        weeks: [15, 16],
+        title: 'End-to-End Portfolio Builds',
+        focus: 'Ship XGBoost+SHAP FastAPI app, PyTorch ONNX vision model, Mini-GPT LoRA model, and Hybrid RAG release-gated pipeline.',
+        youtube: 'https://www.youtube.com/playlist?list=PLKnIA16_RmvgbCswvxtmSnyxW4wB6j6m4',
+        github: 'https://github.com/chiphuyen/machine-learning-systems-design',
+        material: 'https://course.fast.ai'
+      }
+    ],
+    youtube_playlists: [
+      { title: '3Blue1Brown: Essence of Linear Algebra', url: 'https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab' },
+      { title: '3Blue1Brown: Neural Networks & LLMs', url: 'https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi' },
+      { title: 'StatQuest with Josh Starmer', url: 'https://www.youtube.com/@statquest' },
+      { title: 'Stanford CS229 Machine Learning (Andrew Ng)', url: 'https://www.youtube.com/watch?v=jGwO_UgTS7I' },
+      { title: 'CampusX: 100 Days of Machine Learning', url: 'https://www.youtube.com/playlist?list=PLKnIA16_RmvgbCswvxtmSnyxW4wB6j6m4' },
+      { title: 'Krish Naik: Complete Machine Learning', url: 'https://www.youtube.com/playlist?list=PLZoTAELRMXVPBTrWtJkn3wWQxZkmTXGwe' },
+      { title: 'Daniel Bourke: PyTorch Full Course', url: 'https://www.youtube.com/watch?v=V_xro1bcAuA' },
+      { title: 'Andrej Karpathy: Neural Networks Zero to Hero', url: 'https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ' }
+    ],
+    github_repos: [
+      'https://github.com/ageron/handson-ml3',
+      'https://github.com/ageron/handson-mlp',
+      'https://github.com/microsoft/ML-For-Beginners',
+      'https://github.com/mrdbourke/pytorch-deep-learning',
+      'https://github.com/karpathy/nn-zero-to-hero',
+      'https://github.com/rasbt/LLMs-from-scratch',
+      'https://github.com/d2l-ai/d2l-en',
+      'https://github.com/GokuMohandas/Made-With-ML',
+      'https://github.com/DataTalksClub/mlops-zoomcamp',
+      'https://github.com/chiphuyen/machine-learning-systems-design'
+    ],
+    source: 'machine_learning_roadmap.html'
   },
   dsa: {
     daily_problem_target: 2,

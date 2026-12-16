@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-17",
+  "timezone": "Asia/Kolkata",
+  "generated_at": "2026-12-16T18:56:48.147Z",
+  "summary": "Machine Learning & Engineering Plan for 2026-12-17: 6.0 hrs focused work (ML Theory & Code 210m, DSA 45m, Job Outreach 45m, Germany/AI-103 60m).",
+  "urgent_alerts": [],
+  "blocks": [
+    {
+      "id": "block-dsa",
+      "start": "07:30",
+      "end": "08:15",
+      "title": "DSA Algorithmic Problem Solving (2 Problems)",
+      "stream": "dsa",
+      "details": "Solve 2 curated LeetCode problems (1 Medium + 1 Easy/Review) from the 247-problem DSA Tracker. Focus on algorithmic clarity and edge cases.",
+      "links": [
+        "dsa_master_tracker.html"
+      ],
+      "priority": 1,
+      "notify_before_min": 10,
+      "verify": false
+    },
+    {
+      "id": "block-job",
+      "start": "08:15",
+      "end": "09:00",
+      "title": "Job Search Recruiter Triage & Screening Replies",
+      "stream": "job",
+      "details": "15–30 min recruiter communications triage: reply to inbound messages, confirm availability, schedule technical screenings, and follow up on pending submissions.",
+      "links": [
+        "profile.html#cold-email",
+        "https://www.instahyre.com"
+      ],
+      "priority": 2,
+      "notify_before_min": 10,
+      "verify": false
+    },
+    {
+      "id": "block-ml-theory",
+      "start": "10:00",
+      "end": "12:00",
+      "title": "ML Phase 1 (Wk 1): Mathematics & Python Scientific Stack — Theory & Lectures",
+      "stream": "ml",
+      "details": "Vectors, matrices, eigenvalues, partial derivatives, chain rule, Bayes probability, vectorized NumPy & Pandas ETL. Watch structured lecture segment, derive core equations cleanly, and check off milestones in the ML Roadmap.",
+      "links": [
+        "machine_learning_roadmap.html#phases",
+        "machine_learning_roadmap.html#videos",
+        "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
+        "https://mml-book.github.io"
+      ],
+      "priority": 1,
+      "notify_before_min": 10,
+      "verify": false
+    },
+    {
+      "id": "block-germany-ai103",
+      "start": "14:30",
+      "end": "15:30",
+      "title": "Germany M.Sc. (Winter 2027/28) & AI-103 Sync",
+      "stream": "germany",
+      "details": "Advance Passau Winter 2027/28 dossier checks (APS/MOI/credits), practice German A1 drills, or complete 1 module/audio explainer in AI-103.",
+      "links": [
+        "german_universities_evaluation.html",
+        "german_learner.html",
+        "ai-103/index.html",
+        "deadlines_calendar.html"
+      ],
+      "priority": 2,
+      "notify_before_min": 10,
+      "verify": true
+    },
+    {
+      "id": "block-ml-coding",
+      "start": "16:30",
+      "end": "18:00",
+      "title": "ML Phase 1: Hands-On Coding & GitHub Labs",
+      "stream": "ml",
+      "details": "Hands-on coding block: Reproduce notebooks & write clean modules from mml-book/mml-book.github.io; commit daily experiments and track portfolio milestones.",
+      "links": [
+        "machine_learning_roadmap.html#github",
+        "machine_learning_roadmap.html#projects",
+        "https://github.com/mml-book/mml-book.github.io",
+        "ai-103/index.html"
+      ],
+      "priority": 1,
+      "notify_before_min": 10,
+      "verify": false
+    }
+  ],
+  "totals_by_stream_min": {
+    "dsa": 45,
+    "job": 45,
+    "ml": 210,
+    "germany": 60
+  }
+}

@@ -8,7 +8,7 @@
   const USER_KEY = 'dashboard_user_tasks_v1';
   const DONE_KEY = 'dashboard_task_done_v1';
   const WEEKDAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
-  const STREAMS = ['cat', 'dsa', 'job', 'germany', 'health', 'ai-103', 'upsc', 'other'];
+  const STREAMS = ['cat', 'ml', 'dsa', 'job', 'germany', 'health', 'ai-103', 'upsc', 'other'];
 
   const state = {
     today: '',

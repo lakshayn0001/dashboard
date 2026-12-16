@@ -1,5 +1,100 @@
 {
   "_note": "Add your own work under a date key such as 2026-12-20. Each item needs title. start, end, details, stream, cost, and links are optional. Tasks you add in the calendar stay in this browser until you copy them here.",
+  "2026-12-31": [
+    {
+      "id": "ml-phase1-milestone",
+      "title": "ML Phase 1 Checkpoint: Linear Algebra, Calculus, Probability & NumPy",
+      "stream": "ml",
+      "kind": "ML Milestone",
+      "start": "16:30",
+      "end": "18:00",
+      "details": "Finish 3Blue1Brown Essence of Linear Algebra + Neural Networks, MML Book Ch 2/4/5/6, and vectorized NumPy/Pandas lab.",
+      "links": [
+        { "href": "machine_learning_roadmap.html#phases", "label": "Open ML Roadmap" },
+        { "href": "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab", "label": "3Blue1Brown Linear Algebra" },
+        { "href": "https://mml-book.github.io", "label": "MML Book" }
+      ]
+    }
+  ],
+  "2027-01-21": [
+    {
+      "id": "ml-phase2-milestone",
+      "title": "ML Phase 2 Checkpoint: Classical ML, Scikit-Learn & XGBoost",
+      "stream": "ml",
+      "kind": "ML Milestone",
+      "start": "16:30",
+      "end": "18:00",
+      "details": "Complete StatQuest core algorithms, CampusX/CS229 lectures, and ship leak-free Scikit-Learn Pipeline + XGBoost notebook from handson-ml3.",
+      "links": [
+        { "href": "machine_learning_roadmap.html#phases", "label": "Open ML Roadmap" },
+        { "href": "https://www.youtube.com/@statquest", "label": "StatQuest Channel" },
+        { "href": "https://github.com/ageron/handson-ml3", "label": "handson-ml3 GitHub" }
+      ]
+    }
+  ],
+  "2027-02-18": [
+    {
+      "id": "ml-phase3-milestone",
+      "title": "ML Phase 3 Checkpoint: Autograd & Deep Learning with PyTorch",
+      "stream": "ml",
+      "kind": "ML Milestone",
+      "start": "16:30",
+      "end": "18:00",
+      "details": "Implement micrograd autograd engine, train custom CNN/ResNet classifiers in PyTorch with AdamW + Cosine LR schedules.",
+      "links": [
+        { "href": "machine_learning_roadmap.html#phases", "label": "Open ML Roadmap" },
+        { "href": "https://www.youtube.com/watch?v=V_xro1bcAuA", "label": "PyTorch 25h Course" },
+        { "href": "https://github.com/mrdbourke/pytorch-deep-learning", "label": "pytorch-deep-learning" }
+      ]
+    }
+  ],
+  "2027-03-11": [
+    {
+      "id": "ml-phase4-milestone",
+      "title": "ML Phase 4 Checkpoint: Transformers, NanoGPT, LoRA & Hybrid RAG",
+      "stream": "ml",
+      "kind": "ML Milestone",
+      "start": "16:30",
+      "end": "18:00",
+      "details": "Build GPT & BPE tokenizer from scratch following Karpathy Zero to Hero & Raschka LLMs-from-scratch; wire hybrid RAG in AI-103.",
+      "links": [
+        { "href": "machine_learning_roadmap.html#phases", "label": "Open ML Roadmap" },
+        { "href": "https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ", "label": "Karpathy Zero to Hero" },
+        { "href": "https://github.com/rasbt/LLMs-from-scratch", "label": "LLMs-from-scratch" }
+      ]
+    }
+  ],
+  "2027-03-25": [
+    {
+      "id": "ml-phase5-milestone",
+      "title": "ML Phase 5 Checkpoint: MLOps, FastAPI Serving & Drift Monitoring",
+      "stream": "ml",
+      "kind": "ML Milestone",
+      "start": "16:30",
+      "end": "18:00",
+      "details": "Set up MLflow tracking, FastAPI/ONNX inference container, PSI/KS drift checks & ML system design studies.",
+      "links": [
+        { "href": "machine_learning_roadmap.html#github", "label": "MLOps GitHub Repos" },
+        { "href": "https://github.com/GokuMohandas/Made-With-ML", "label": "Made With ML" },
+        { "href": "https://github.com/DataTalksClub/mlops-zoomcamp", "label": "MLOps Zoomcamp" }
+      ]
+    }
+  ],
+  "2027-04-08": [
+    {
+      "id": "ml-phase6-milestone",
+      "title": "ML Phase 6 Capstone: Ship 4 End-to-End Portfolio Repos",
+      "stream": "ml",
+      "kind": "ML Milestone",
+      "start": "16:30",
+      "end": "18:00",
+      "details": "Finalize XGBoost+SHAP FastAPI app, PyTorch ONNX Vision Classifier, Mini-GPT LoRA build, and Hybrid RAG eval pipeline on GitHub.",
+      "links": [
+        { "href": "machine_learning_roadmap.html#projects", "label": "Portfolio Projects" },
+        { "href": "profile.html", "label": "Update Resume & Bio" }
+      ]
+    }
+  ],
   "2027-01-13": [
     {
       "id": "upsc-cse-2027-notification",
