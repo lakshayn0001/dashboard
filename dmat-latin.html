@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latin squares | dMAT</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/shell.css">
+  <link rel="stylesheet" href="assets/css/dmat.css">
+</head>
+<body>
+  <div id="app-shell"></div>
+  <div class="shell-content-wrapper lg:pl-64">
+    <main class="max-w-5xl w-full mx-auto px-4 sm:px-6 py-8 space-y-4">
+      <header>
+        <p class="dmat-kicker">Lesson 3 of 9 · Core · confirmed task</p>
+        <h1 class="text-2xl font-semibold text-stone-900 mt-1">Latin squares</h1>
+        <p class="text-sm text-stone-600 mt-2">The grid is 5 by 5. The letters are A, B, C, D, and E. Each letter appears once in each row and once in each column. You only need the letter in the marked cell. There are no 3×3 boxes. Twenty grids take 25 minutes, about 75 seconds each.</p>
+        <p class="dmat-links"><a href="dmat-equations.html">Previous: equations</a><a href="dmat.html">Course home</a><a href="dmat-gam-maths.html">Next: GAM numbers</a></p>
+      </header>
+
+      <section id="grid" class="dmat-card">
+        <h2>What “once each” gives you</h2>
+        <p>A finished row is a full set A to E in some order. A blank row still tells you the missing letters. The same is true down a column. The marked cell is the crossing of one row and one column. Its letter has to be missing from that row and missing from that column.</p>
+        <p>You do not have to finish the grid. Stop when the mark has only one possible letter. A half-empty grid can already force it.</p>
+        <p>The scan, every time: start at the mark, read its row left to right, read its column top to bottom, then follow the smallest group of leftover letters. Come back to the mark. If you are holding two different full grids in your head, stop. That is guessing. Move to a row or column that is almost full.</p>
+      </section>
+
+      <section id="single" class="dmat-card">
+        <h2>One letter left</h2>
+        <p>This is called a naked single. The cell itself has only one letter left after you cross out the row and the column.</p>
+        <div class="dmat-example">
+          <p><strong>Row only.</strong> The row shows B, D, blank, A, E. The missing letter is C. If that blank is the mark, you are done. You did not need the rest of the grid.</p>
+          <p><strong>Row and column.</strong> The mark’s row is missing B and C. The mark’s column already shows B. C is the only letter left. Place it and stop.</p>
+        </div>
+        <p>After you place a letter, it can finish another line. That is useful only if the new line points back at the mark. Do not complete the grid for its own sake.</p>
+      </section>
+
+      <section id="hidden" class="dmat-card">
+        <h2>The letter that has only one home</h2>
+        <p>This is called a hidden single. You are no longer asking “what can sit in this cell?” You ask “where can this one letter go?”</p>
+        <div class="dmat-example">
+          <p>A row is missing B and D. It has two blanks, so each blank looks open. Now look only for B. One of those blanks is in a column that already contains B. B cannot go there. So B has one home, the other blank. The remaining blank is D. The cell looked like it had two choices. The letter did not.</p>
+        </div>
+        <details>
+          <summary>Try it</summary>
+          <p>Row missing A and E. Two blanks. The left blank’s column already contains A. What is the left blank?</p>
+          <p>Answer: E. A has to use the other blank, because the left column has already spent A.</p>
+        </details>
+      </section>
+
+      <section id="pair" class="dmat-card">
+        <h2>A pair, held lightly</h2>
+        <p>Sometimes two cells share the same two letters. Call them “B or E” and do not pick yet. One extra sighting breaks the pair.</p>
+        <div class="dmat-example">
+          <p>A column is missing B and E. It has two blanks. The top blank’s row already contains E. That blank cannot be E, so it is B. The other blank is E. You did not try both boards. One row removed one letter.</p>
+        </div>
+        <p>If a line already has four letters, it is a strong place to start, but only when its result can reach the mark. A finished corner on the other side of the grid is useless until a chain touches your cell.</p>
+      </section>
+
+      <section id="full" class="dmat-card">
+        <h2>A full grid where the mark needs a neighbour</h2>
+        <p>Dashes are empty. The mark is the question mark. Each row and each column still holds A to E once.</p>
+        <div class="dmat-scroll">
+          <table>
+            <thead>
+              <tr><th></th><th>C1</th><th>C2</th><th>C3</th><th>C4</th><th>C5</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>R1</td><td>A</td><td>?</td><td>—</td><td>D</td><td>E</td></tr>
+              <tr><td>R2</td><td>—</td><td>—</td><td>D</td><td>E</td><td>A</td></tr>
+              <tr><td>R3</td><td>C</td><td>D</td><td>E</td><td>A</td><td>—</td></tr>
+              <tr><td>R4</td><td>D</td><td>E</td><td>A</td><td>—</td><td>C</td></tr>
+              <tr><td>R5</td><td>E</td><td>A</td><td>—</td><td>C</td><td>D</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Row 1 is missing B and C. Column 2, from what you can see, is also still open to B and C. Staring harder at the question mark adds nothing. Move to a neighbour that is more forced.</p>
+        <details>
+          <summary>Walk it once, then cover this and redo it</summary>
+          <p>Column 1 already shows A, C, D, and E. The only gap in that column is row 2, so R2C1 is B. Row 2 now shows B, D, E, and A. It is missing C, and the remaining gap in that row on the way to a full row is C2, so R2C2 is C. Column 2 now shows C, D, E, and A. It is missing B. The question mark is the remaining cell of that column in row 1, so the mark is B.</p>
+          <p>Two placements were enough. You never filled C3 or C5.</p>
+        </details>
+        <p>Pace: if the mark’s pair is still open after about 35 seconds, leave it and find a line with four known letters. Near 65 to 70 seconds, pick the best letter still possible and move. Around item 16 by 20 minutes is the on-pace checkpoint.</p>
+        <label class="dmat-check" data-lesson="latin"><input type="checkbox"> I stop when the mark is forced</label>
+        <p class="dmat-links"><a href="dmat-equations.html">Previous: equations</a><a href="dmat.html">Course home</a><a href="dmat-gam-maths.html">Next: GAM numbers</a></p>
+      </section>
+    </main>
+  </div>
+  <script src="assets/js/dmat-course.js"></script>
+  <script src="assets/js/shell.js"></script>
+</body>
+</html>

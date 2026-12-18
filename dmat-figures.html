@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Figure sequences | dMAT</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/shell.css">
+  <link rel="stylesheet" href="assets/css/dmat.css">
+</head>
+<body>
+  <div id="app-shell"></div>
+  <div class="shell-content-wrapper lg:pl-64">
+    <main class="max-w-5xl w-full mx-auto px-4 sm:px-6 py-8 space-y-4">
+      <header>
+        <p class="dmat-kicker">Lesson 1 of 9 · Core · confirmed task</p>
+        <h1 class="text-2xl font-semibold text-stone-900 mt-1">Figure sequences</h1>
+        <p class="text-sm text-stone-600 mt-2">You see four grids. You choose the fifth and the sixth. Twenty of these take 25 minutes, so the working pace is about 75 seconds for both answers together. No paper. This task does not come from CAT, so treat it as its own skill.</p>
+        <p class="dmat-links"><a href="dmat.html">Course home</a><a href="dmat-equations.html">Next: equations</a></p>
+      </header>
+
+      <section id="task" class="dmat-card">
+        <h2>What is fixed before you look for a rule</h2>
+        <p>The published instructions say a figure stays inside the grid. It does not vanish, and it does not land on top of another figure. A diagonal move stays a diagonal move. It does not turn into a straight move halfway through.</p>
+        <p>The published rule families are position, colour, orientation, steps that can grow, and what happens at the border. “Orientation” means which way a shape points. A square with no mark cannot show a turn, because every side looks the same. Follow a tip, a notch, or a coloured corner.</p>
+        <div class="dmat-example">
+          <p><strong>How to spend the first second.</strong> Glance at the answer choices before you study the four frames. If every choice puts the arrow in the same cell but points it a different way, start with direction. If the arrows agree and the dots sit in different cells, start with the dot. Then use the changes from frame 1 to 2, 2 to 3, and 3 to 4. Predict frame 5. Apply the same rule one more time for frame 6. People lose the second frame because they stop after the first prediction.</p>
+        </div>
+      </section>
+
+      <section id="move" class="dmat-card">
+        <h2>Movement: say the step out loud in your head</h2>
+        <p>Track the centre of one symbol. Ignore its colour on this pass. A move can be left, right, up, down, or diagonal. It can also walk around a small loop inside the grid, such as “inner clockwise.”</p>
+        <div class="dmat-example">
+          <p><strong>Worked example.</strong> A dot sits in a 4×4 grid. Rows and columns are counted from the top left.</p>
+          <p>Frame 1 is (1,1). Frame 2 is (1,2). Frame 3 is (1,3). The step is “right one.” Frame 4 should be (1,4). The next step would leave the grid, so this pattern cannot continue as a plain right-one unless a border rule starts. That is the moment you look for a bounce or a slide, which is the next lesson section. If frame 4 is still inside and is (2,4), the rule was never “right one.”</p>
+        </div>
+        <p>Count the change, not the picture. “Right one, right one, right one” is a rule. “It is near the top” is only a description.</p>
+        <details>
+          <summary>Try it, then open</summary>
+          <p>A dot moves (2,2), (2,3), (3,3), (3,2). Where are the next two cells if it is walking clockwise around those four centre cells?</p>
+          <p>Answer: (2,2), then (2,3). You have returned to the first cell and started the loop again. Direction of an arrow is a separate check. Do not mix the two yet.</p>
+        </details>
+      </section>
+
+      <section id="turn" class="dmat-card">
+        <h2>Turns, mirrors, and colour</h2>
+        <p>A turn spins a shape around itself. The shape can also move to a new cell in the same step. Track one tip. Up, then right, then down, then left, is a quarter-turn clockwise each time. The next two are up, then right.</p>
+        <p><span class="dmat-tag dmat-tag-practice">Practice distinction</span> The published list names rotation. It does not name a mirror flip as its own rule. A bounce off a wall moves the path. A mirror would swap left and right on the shape itself. Imagine turning an arrow that has a barb on its left side. After a real turn, you can still explain the barb by spinning. If the barb could only get there by becoming a mirror image, a turn is the wrong story. Recheck which tip you followed. You may have switched tips between frames.</p>
+        <p>Colour change is a confirmed rule. Read it as its own list. Suppose the fills are black, white, black, white. Frames 1 and 3 match, so a two-colour flip is enough. The next two are black, then white. If the fills are black, white, grey, you do not yet have a repeat. Look at whether the list is a cycle of three or a darkening. Do not invent a colour rule from two frames.</p>
+        <div class="dmat-example">
+          <p><strong>Both rules at once, still one object.</strong> Position: (2,2), (2,3), (3,3), (3,2). That is the clockwise loop, so frame 5 is (2,2) and frame 6 is (2,3). Arrow direction: up, right, down, left. That is a clockwise quarter-turn, so frame 5 points up and frame 6 points right. An option that has the right cell and the wrong arrow is still wrong. An option that has the right arrow and the wrong cell is still wrong.</p>
+        </div>
+        <details>
+          <summary>The choice list for that pair</summary>
+          <p>Frame 5 options include (2,2) pointing left, (2,2) pointing up, and (3,3) pointing up. Frame 6 options include (3,3) pointing right, (2,3) pointing down, and (2,3) pointing right. The pair is frame 5 = (2,2) up, frame 6 = (2,3) right. Position alone cannot choose between the two (2,2) options. The arrow does that job.</p>
+        </details>
+      </section>
+
+      <section id="edge" class="dmat-card">
+        <h2>Steps that grow, and the two ways to meet a wall</h2>
+        <p>A fixed step is “move 1” every time. A growing step adds one to the change. The instructions allow this in movement, colour, or turning. Count the transitions, not the frames. Changes of 1, then 2, then 3 mean the next changes are 4, then 5. If the path turns a corner, keep counting along the path. A corner does not reset the count.</p>
+        <div class="dmat-example">
+          <p><strong>Growing move on one row.</strong> Start at column 1. Then column 2 (moved 1). Then column 4 (moved 2). Then column 7 would be off a small grid, so on a grid of 8 columns the next cell is column 7 (moved 3). The move after that is 4. Say the moves: 1, 2, 3, next 4, then 5.</p>
+        </div>
+        <p>A bounce hits the border and comes back into the grid. Watch the direction just after an earlier hit, and spend any unused steps of that move on the way back. A slide stays on the outer edge and continues along the next side. At a corner, a bounce and a slide can stand on the same cell and still predict different next cells. Ask: did it reverse, or did it follow the wall?</p>
+        <details>
+          <summary>Try a bounce</summary>
+          <p>On a row of 4 cells, a dot moves right by 2 each time and bounces. It is in cell 2, then cell 4. The next move of 2 cannot go to cell 6. It uses 0 steps to reach the wall if it is already on the wall, so think from the arrival. From cell 4, two steps back left land on cell 2. If the pattern of hits is consistent, the following move of 2 goes from cell 2 to cell 4 again. The useful habit is: reach the wall, reverse, and do not throw away the leftover steps.</p>
+        </details>
+      </section>
+
+      <section id="two" class="dmat-card">
+        <h2>Two objects, and when to move on</h2>
+        <p>Position, direction, and colour can change in the same item. Two shapes can follow different rules. Pick the shape that knocks out the most answer choices. Check the survivor against the second shape, then build frame 6. If the second shape fails, you followed the wrong object first. Switch.</p>
+        <p>About 40 seconds with no rule that survives all three changes: switch to the object that looks least like the others. Around 65 to 70 seconds: choose the best-supported pair of frames and move. There is no penalty for a wrong answer, but a random pair of frames is a weak use of the last seconds. A pair that matches at least the cell of one object is better.</p>
+        <p>Checkpoint inside the 25 minutes: around item 10 when the clock shows about 12½ minutes left to go, meaning half the block. If you are slower, your rules are still too wordy. A good rule fits in one short phrase, such as “dot clockwise, arrow quarter-turn clockwise.”</p>
+        <label class="dmat-check" data-lesson="figures"><input type="checkbox"> I can predict both frames from one short phrase</label>
+        <p class="dmat-links"><a href="dmat.html">Course home</a><a href="dmat-equations.html">Next: equations</a></p>
+      </section>
+    </main>
+  </div>
+  <script src="assets/js/dmat-course.js"></script>
+  <script src="assets/js/shell.js"></script>
+</body>
+</html>

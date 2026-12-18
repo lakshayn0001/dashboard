@@ -1,9 +1,8 @@
 .day-cal {
-  background: rgba(255, 255, 255, 0.94);
-  border: 1px solid rgba(135, 160, 122, 0.35);
-  border-radius: 18px;
+  background: #fff;
+  border: 1px solid #e7e5e4;
+  border-radius: 16px;
   padding: 16px;
-  box-shadow: 0 10px 28px -16px rgba(45, 65, 36, 0.35);
 }
 .day-cal-head {
   display: flex;
@@ -65,10 +64,10 @@
 }
 .day-cal-timers {
   margin: 0 0 14px;
-  padding: 10px 12px 12px;
-  border: 1px solid rgba(135, 160, 122, 0.35);
+  padding: 12px;
+  border: 1px solid #e7e5e4;
   border-radius: 14px;
-  background: #f7fee7;
+  background: #fafaf9;
 }
 .day-cal-timers .day-cal-note {
   margin-bottom: 8px;
@@ -81,10 +80,9 @@
   overflow: auto;
 }
 .day-cal-timer {
-  display: grid;
-  grid-template-columns: 9.2rem minmax(0, 1fr) auto;
-  gap: 8px;
+  display: flex;
   align-items: center;
+  gap: 8px;
   width: 100%;
   text-align: left;
   border: 1px solid #d9f99d;
@@ -93,8 +91,29 @@
   border-radius: 10px;
   padding: 8px 10px;
 }
+.day-cal-timer > button {
+  display: grid;
+  grid-template-columns: 9.2rem minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  padding: 0;
+  cursor: pointer;
+}
+.day-cal-timer input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
 .day-cal-timer[data-soon="soon"] { border-color: #fde68a; }
 .day-cal-timer[data-soon="now"] { border-color: #fecaca; background: #fff7f7; }
+.day-cal-timer[data-soon="open"] { border-color: #fecaca; background: #fff7f7; }
 .day-cal-timer[data-soon="closed"] { border-color: #e7e5e4; background: #fafaf9; }
 .day-cal-timer-left {
   font-variant-numeric: tabular-nums;
@@ -104,6 +123,7 @@
 }
 .day-cal-timer[data-soon="soon"] .day-cal-timer-left { color: #b45309; }
 .day-cal-timer[data-soon="now"] .day-cal-timer-left { color: #b91c1c; }
+.day-cal-timer[data-soon="open"] .day-cal-timer-left { color: #b91c1c; }
 .day-cal-timer[data-soon="closed"] .day-cal-timer-left { color: #78716c; }
 .day-cal-timer-name {
   font-size: 13px;
@@ -117,7 +137,7 @@
 }
 .day-cal-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 0.9fr);
   gap: 14px;
 }
 .day-cal-weekdays,
@@ -177,6 +197,7 @@
 .day-cal-dots i[data-kind="plan"] { background: #15803d; }
 .day-cal-dots i[data-kind="due"] { background: #b91c1c; }
 .day-cal-dots i[data-kind="mine"] { background: #b45309; }
+.day-cal-dots i[data-kind="notice"] { background: #1d4ed8; }
 .day-cal-panel {
   border: 1px solid #e7e5e4;
   border-radius: 14px;
@@ -317,6 +338,6 @@
   .day-cal-layout { grid-template-columns: 1fr; }
   .day-cal-cell { min-height: 46px; padding: 4px; }
   .day-cal-dots { margin-top: 4px; }
-  .day-cal-timer { grid-template-columns: 8.2rem minmax(0, 1fr); }
+  .day-cal-timer > button { grid-template-columns: 8.2rem minmax(0, 1fr); }
   .day-cal-timer-when { grid-column: 2; }
 }

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GAM business | dMAT</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/shell.css">
+  <link rel="stylesheet" href="assets/css/dmat.css">
+</head>
+<body>
+  <div id="app-shell"></div>
+  <div class="shell-content-wrapper lg:pl-64">
+    <main class="max-w-5xl w-full mx-auto px-4 sm:px-6 py-8 space-y-4">
+      <header>
+        <p class="dmat-kicker">Lesson 6 of 9 · General Academic Module</p>
+        <h1 class="text-2xl font-semibold text-stone-900 mt-1">Business and economics</h1>
+        <p class="text-sm text-stone-600 mt-2">The official example is an order-quantity model. Annual demand is D, the cost to place one order is S, and the cost to hold one unit for a year is H. The model’s best batch is <span class="dmat-math">Q* = √(2 D S / H)</span>. You do not need to memorise a business course. You need to see what is being chosen, and the unit of each number.</p>
+        <p class="dmat-links"><a href="dmat-gam-science.html">Previous: science</a><a href="dmat.html">Course home</a><a href="dmat-gam-research.html">Next: studies</a></p>
+      </header>
+
+      <section id="goal" class="dmat-card">
+        <h2>First say the decision in one phrase</h2>
+        <p>An optimisation problem chooses something in order to make a result as small or as large as possible. The thing you choose is the decision. The result you care about is the objective. A constraint is a limit you are not allowed to break, such as “no shortages” or “the batch must be a whole number.”</p>
+        <p>Write the phrase before you touch a formula. “Choose the batch size that makes the year’s ordering cost plus holding cost as small as possible.” If the question instead asks for the year’s cost, or for the most profitable price, a correct batch formula is the wrong tool. Many wrong options are right answers to a different question.</p>
+      </section>
+
+      <section id="order" class="dmat-card">
+        <h2>Order size, slowly</h2>
+        <p>A lab uses 1,200 identical sensors a year, at a steady rate. Placing an order costs ₹100, no matter how many sensors are in it. Holding one sensor for a year costs ₹6. Deliveries arrive at once. The lab does not run out. The purchase price of a sensor does not change, so it cannot help you choose the batch. Ignore it until a question asks about it.</p>
+        <p>For a batch of size Q, the lab places 1,200 / Q orders a year. Ordering cost for the year is that number times 100. Stock starts at Q and falls steadily to zero, so the average stock is Q / 2. Holding cost for the year is (Q / 2) × 6. This average is part of the model. It is not true of every warehouse. If the passage says stock does not fall steadily, do not use Q / 2.</p>
+        <div class="dmat-example">
+          <p><strong>Compare the four batches they offer, instead of trusting the formula blindly.</strong></p>
+          <p>Q = 200. Orders = 6. Ordering cost = ₹600. Average stock = 100. Holding cost = ₹600. Total = ₹1,200.</p>
+          <p>Q = 150. Orders = 8. Ordering cost = ₹800. Average stock = 75. Holding cost = ₹450. Total = ₹1,250.</p>
+          <p>Q = 100. Ordering cost alone is 12 × 100 = ₹1,200, before any holding cost. Already no better than 200.</p>
+          <p>Q = 300. Orders = 4, so ₹400. Average stock = 150. Holding cost = ₹900. Total = ₹1,300.</p>
+          <p>Among these four, 200 is the cheapest. The formula agrees: √(2 × 1200 × 100 / 6) = √(240000 / 6) = √40000 = 200.</p>
+        </div>
+        <p>Now change only the holding cost. It becomes 4 times larger, ₹24. Inside the square root, H is in the denominator. Dividing the inside by 4 divides the square root by 2. The best batch halves, from 200 to 100. You can check: √(240000 / 24) = √10000 = 100. Quadrupling H does not quarter the batch, and it does not double it. The square root is why.</p>
+        <p>The trade-off in words: a bigger batch means fewer orders and more stock sitting in the lab. The model is the balance of those two costs.</p>
+      </section>
+
+      <section id="costs" class="dmat-card">
+        <h2>Which cost a sentence is talking about</h2>
+        <p>Fixed cost does not change when you make one more unit. Rent is the usual picture. Variable cost does change with each unit. Total cost is fixed plus variable. Average cost is the total divided by the number of units. Marginal cost is the cost of one more unit, not the average.</p>
+        <p>Revenue is money coming in. Marginal revenue is the money from one more sale. Contribution per unit is price minus variable cost per unit. It is what is left to pay the fixed cost. If the price is below the variable cost, every extra sale increases the loss. Do not look for a break-even in that case.</p>
+        <div class="dmat-example">
+          <p>“₹200 per order” goes into S, the cost of placing an order. “₹200 per unit per year” goes into H, the holding cost. Same digits, different doors of the model. Read the words after the number.</p>
+        </div>
+      </section>
+
+      <section id="even" class="dmat-card">
+        <h2>Break-even</h2>
+        <p>Break-even is the quantity where money in equals total cost. With a constant price p and a constant variable cost v, and fixed cost F, the quantity is <span class="dmat-math">q = F / (p − v)</span>, and only when p is greater than v.</p>
+        <div class="dmat-example">
+          <p>Fixed cost ₹5,000. Price ₹40. Variable cost ₹15. Contribution is ₹25 per unit. q = 5000 / 25 = 200 units. At 200 units, revenue is 200 × 40 = ₹8,000. Total cost is 5,000 + 200 × 15 = ₹8,000. They match.</p>
+          <p>If the division had produced 10.2 and the firm can only make whole units, 10 units do not yet cover the fixed cost. You need 11. The passage has to say that whole units are required before you round up. Rounding a money total to a nice number, without that instruction, is a different and usually wrong move.</p>
+        </div>
+      </section>
+
+      <section id="tables" class="dmat-card">
+        <h2>Read the column heading before the cell</h2>
+        <p>A column might be “per order,” “per unit,” or “per year.” Adding a per-order number to a per-year number is meaningless until you convert one of them. Multiply the per-order cost by the number of orders before you add it to a yearly holding cost. You did that above: ₹100 became ₹600 only after multiplying by 6.</p>
+        <p>Margin and markup use different denominators. Cost ₹80, selling price ₹100, difference ₹20. Margin is 20 / 100 = 20 percent of the price. Markup is 20 / 80 = 25 percent of the cost. An option that says “20 percent markup” has used the price as the base.</p>
+        <p>A change from 20 percent to 25 percent is 5 percentage points, and it is also a 25 percent relative rise on the old 20. The lesson on chance used the same distinction. It appears in tables of rates just as often.</p>
+        <p>A second lab that orders in larger batches and reports fewer stockouts has not proved that the batch size caused the improvement. The model above said shortages do not happen. It also said nothing about the second lab’s demand. “The model cannot establish the cause” is the careful conclusion. “Larger batches caused fewer stockouts” adds a cause the text did not give you.</p>
+        <details>
+          <summary>Try a fresh break-even</summary>
+          <p>Fixed cost ₹2,400. Price ₹30. Variable cost ₹18. Contribution is 30 − 18 = ₹12. Quantity is 2400 / 12 = 200 units. Revenue is 200 × 30 = ₹6,000. Total cost is 2,400 + 200 × 18 = ₹6,000. If the price had been ₹18, contribution would be zero and the division is not allowed. There is no break-even, because each sale adds nothing toward the fixed cost.</p>
+        </details>
+        <label class="dmat-check" data-lesson="business"><input type="checkbox"> I can say the decision, the objective, and the unit of each cost</label>
+        <p class="dmat-links"><a href="dmat-gam-science.html">Previous: science</a><a href="dmat.html">Course home</a><a href="dmat-gam-research.html">Next: studies</a></p>
+      </section>
+    </main>
+  </div>
+  <script src="assets/js/dmat-course.js"></script>
+  <script src="assets/js/shell.js"></script>
+</body>
+</html>

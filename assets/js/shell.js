@@ -18,6 +18,26 @@
   const NAV_ITEMS = [
     { label: 'Today', href: 'index.html', key: 'today', icon: '⚡' },
     { label: 'Calendar', href: 'deadlines_calendar.html', key: 'calendar', icon: '🗓️' },
+    { label: 'IELTS', href: 'ielts.html', key: 'ielts', icon: '📝' },
+    {
+      label: 'dMAT',
+      href: 'dmat.html',
+      key: 'dmat',
+      icon: '🧩',
+      matchPaths: [
+        'dmat.html',
+        'dmat-exams.html',
+        'dmat-figures.html',
+        'dmat-equations.html',
+        'dmat-latin.html',
+        'dmat-gam-maths.html',
+        'dmat-gam-science.html',
+        'dmat-gam-business.html',
+        'dmat-gam-research.html',
+        'dmat-cs.html',
+        'dmat-sit.html'
+      ]
+    },
     { label: 'CAT', href: 'cat_2026_syllabus_roadmap.html', key: 'cat', icon: '🐯' },
     { label: 'Germany', href: 'german_universities_evaluation.html', key: 'germany', icon: '🇩🇪' },
     { label: 'German Learner', href: 'german_learner.html', key: 'german_learner', icon: '🗣️' },
@@ -41,6 +61,83 @@
       { label: "Today's Agenda", href: '#section-daily-plan', icon: '📅' },
       { label: 'All Things To Do', href: '#section-master-todos', icon: '✅' },
       { label: 'Strategic Portals', href: '#section-portals', icon: '🚀' }
+    ],
+    'ielts.html': [
+      { label: 'Study material', href: '#ielts-study', icon: '📚' },
+      { label: 'Your window', href: '#ielts-window', icon: '📅' },
+      { label: 'Book', href: '#ielts-book', icon: '📝' },
+      { label: 'Fee', href: '#ielts-fee', icon: '₹' },
+      { label: 'Practice', href: '#ielts-practice', icon: '✍️' },
+      { label: 'Analyser', href: '#ielts-analyser', icon: '📊' }
+    ],
+    'dmat.html': [
+      { label: 'Practice exams', href: 'dmat-exams.html', icon: '⏱' },
+      { label: 'Lessons', href: '#dmat-lessons', icon: '📚' },
+      { label: 'The test', href: '#dmat-architecture', icon: '🏗️' },
+      { label: 'Scores', href: '#dmat-score', icon: '📊' },
+      { label: 'Before you book', href: '#dmat-admissions', icon: '🎓' }
+    ],
+    'dmat-figures.html': [
+      { label: 'The task', href: '#task', icon: '1' },
+      { label: 'Movement', href: '#move', icon: '2' },
+      { label: 'Turn and colour', href: '#turn', icon: '3' },
+      { label: 'Edges', href: '#edge', icon: '4' },
+      { label: 'Two objects', href: '#two', icon: '5' }
+    ],
+    'dmat-equations.html': [
+      { label: 'The rules', href: '#rules', icon: '1' },
+      { label: 'Undo and swap', href: '#undo', icon: '2' },
+      { label: 'Two lines', href: '#two', icon: '3' },
+      { label: 'Brackets', href: '#signs', icon: '4' },
+      { label: 'Bounds', href: '#bounds', icon: '5' }
+    ],
+    'dmat-latin.html': [
+      { label: 'The grid', href: '#grid', icon: '1' },
+      { label: 'One letter left', href: '#single', icon: '2' },
+      { label: 'Hidden letter', href: '#hidden', icon: '3' },
+      { label: 'A pair', href: '#pair', icon: '4' },
+      { label: 'Full grid', href: '#full', icon: '5' }
+    ],
+    'dmat-gam-maths.html': [
+      { label: 'Vectors', href: '#vectors', icon: '1' },
+      { label: 'Functions', href: '#functions', icon: '2' },
+      { label: 'Logic', href: '#logic', icon: '3' },
+      { label: 'Steps of a program', href: '#trace', icon: '4' },
+      { label: 'Chance', href: '#chance', icon: '5' }
+    ],
+    'dmat-gam-science.html': [
+      { label: 'Pressure', href: '#pressure', icon: '1' },
+      { label: 'Floating', href: '#float', icon: '2' },
+      { label: 'Motion', href: '#motion', icon: '3' },
+      { label: 'Units', href: '#units', icon: '4' },
+      { label: 'Experiments', href: '#lab', icon: '5' }
+    ],
+    'dmat-gam-business.html': [
+      { label: 'The goal', href: '#goal', icon: '1' },
+      { label: 'Order size', href: '#order', icon: '2' },
+      { label: 'Costs', href: '#costs', icon: '3' },
+      { label: 'Break-even', href: '#even', icon: '4' },
+      { label: 'Tables', href: '#tables', icon: '5' }
+    ],
+    'dmat-gam-research.html': [
+      { label: 'The question', href: '#question', icon: '1' },
+      { label: 'Methods', href: '#methods', icon: '2' },
+      { label: 'Cause', href: '#cause', icon: '3' },
+      { label: 'A test result', href: '#test', icon: '4' },
+      { label: 'An argument', href: '#argument', icon: '5' }
+    ],
+    'dmat-cs.html': [
+      { label: 'Only if asked', href: '#only', icon: '1' },
+      { label: 'Memory', href: '#memory', icon: '2' },
+      { label: 'Logic circuits', href: '#logic', icon: '3' },
+      { label: 'Matrices', href: '#matrices', icon: '4' },
+      { label: 'Security', href: '#security', icon: '5' }
+    ],
+    'dmat-sit.html': [
+      { label: 'Pace', href: '#pace', icon: '1' },
+      { label: 'Guessing', href: '#guess', icon: '2' },
+      { label: 'Six weeks', href: '#weeks', icon: '3' },
+      { label: 'Booklets', href: '#books', icon: '4' }
     ],
     'deadlines_calendar.html': [
       { label: 'Date tasks', href: '#section-day-calendar', icon: '🗓️' },
@@ -153,12 +250,31 @@
       }
     }
 
+    // Older WKWebView entries can have a fresh script but stale HTML or CSS.
+    // Refresh only those resources, keeping the port and local progress intact.
+    const desktop = !!nativeAlerts();
+    const version = '20261217-study';
+    if (desktop) {
+      if (currentPage === 'ielts.html' && !document.getElementById('ielts-study') &&
+          !new URLSearchParams(location.search).has('v')) {
+        const url = new URL(location.href);
+        url.searchParams.set('v', version);
+        location.replace(url.href);
+        return;
+      }
+      const stylesheet = document.querySelector('link[href="assets/css/shell.css"]');
+      if (stylesheet) stylesheet.href += '?v=' + version;
+    }
+    const ieltsPage = currentPage === 'ielts.html' ? '' : 'ielts.html?v=' + version;
+
     // Build Navigation HTML
     let navHtml = '';
     NAV_ITEMS.forEach(item => {
       const active = isItemActive(item, currentPage);
+      const href = desktop && item.key === 'ielts'
+        ? (ieltsPage || '#ielts-study') : item.href;
       navHtml += `
-        <a href="${item.href}" class="shell-nav-item ${active ? 'active is-active' : ''}" data-nav-key="${item.key}">
+        <a href="${href}" class="shell-nav-item ${active ? 'active is-active' : ''}" data-nav-key="${item.key}">
           <span class="shell-nav-icon">${item.icon}</span>
           <span class="shell-nav-text">${item.label}</span>
         </a>
@@ -240,28 +356,204 @@
           </div>
         </div>
 
+        ${desktop ? `
+          <nav aria-label="Study shortcuts" class="shell-study-links">
+            <a class="shell-topbar-btn" href="${currentPage === 'dmat-exams.html' ? '#exam' : 'dmat-exams.html'}">dMAT exams</a>
+            <a class="shell-topbar-btn" href="${ieltsPage}#ielts-study">IELTS study</a>
+            <a class="shell-topbar-btn" href="${ieltsPage}#ielts-app">IELTS papers</a>
+          </nav>
+        ` : ''}
+
         <div class="shell-topbar-right">
-          <a href="assets/Lakshay_Nagpal_Resume_Original.pdf" download="Lakshay_Nagpal_Resume_Original.pdf" class="shell-topbar-btn" title="Download Full-Stack Resume PDF">
-            <span>📥</span>
-            <span>Resume</span>
-          </a>
-          <a href="assets/Lakshay_Nagpal_Resume_German.pdf" download="Lakshay_Nagpal_Resume_German.pdf" class="shell-topbar-btn hidden sm:inline-flex" title="Download German CV PDF">
-            <span>🇩🇪</span>
-            <span>German CV</span>
-          </a>
-          <a href="https://lakshayn0001.github.io/Portfolio/" target="_blank" rel="noreferrer" class="shell-topbar-btn" title="Open Portfolio">
-            <span>🌐</span>
-            <span class="hidden md:inline">Portfolio ↗</span>
-          </a>
+          <button type="button" id="btnToggleNotifications" class="shell-alert">Turn on alerts</button>
+          <a href="assets/Lakshay_Nagpal_Resume_Original.pdf" download="Lakshay_Nagpal_Resume_Original.pdf" class="shell-topbar-btn" title="Download resume">Resume</a>
         </div>
       </header>
     `;
 
     // Attempt to load profile badges dynamically from data/profile.json
     loadProfileBadges();
-
-    // Setup drawer listeners
     setupDrawerListeners();
+    tidyPages();
+    bindAlerts();
+    postIeltsPracticeAlerts();
+  }
+
+  function postIeltsPracticeAlerts() {
+    const bridge = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.cockpit;
+    if (!bridge) return;
+    let done = {};
+    try {
+      done = JSON.parse(localStorage.getItem('dashboard_ielts_done_v1') || '{}') || {};
+    } catch (error) {
+      done = {};
+    }
+    fetch('data/ielts/plan.json').then(function (response) {
+      if (!response.ok) throw new Error(String(response.status));
+      return response.json();
+    }).then(function (plan) {
+      const sessions = Array.isArray(plan.sessions) ? plan.sessions : [];
+      bridge.postMessage({
+        type: 'schedule-ielts',
+        sessions: sessions.map(function (session) {
+          return { id: session.id, title: session.title, date: session.date };
+        }),
+        done: Object.keys(done).filter(function (key) { return done[key]; })
+      });
+    }).catch(function () {});
+  }
+
+  function tidyPages() {
+    document.body.classList.add('cockpit-calm');
+    const page = getCurrentPageName();
+    if (page === 'index.html') layoutToday();
+    if (page === 'deadlines_calendar.html') layoutCalendar();
+  }
+
+  function layoutToday() {
+    const plan = document.getElementById('section-daily-plan');
+    const cal = document.getElementById('section-calendar');
+    const strip = document.getElementById('today-strip');
+    if (!plan || !cal || document.querySelector('.today-board')) return;
+    const board = document.createElement('div');
+    board.className = 'today-board';
+    const side = document.createElement('aside');
+    side.className = 'today-side';
+    const alerts = document.createElement('div');
+    alerts.id = 'today-alerts';
+    alerts.className = 'today-alerts';
+    const clock = document.getElementById('liveClockIST');
+    if (clock && clock.parentElement) alerts.appendChild(clock.parentElement);
+    const button = document.getElementById('btnToggleNotifications');
+    if (button) alerts.appendChild(button);
+    plan.parentNode.insertBefore(board, plan);
+    const stale = document.getElementById('stalePlanWarning');
+    if (stale) board.appendChild(stale);
+    board.appendChild(plan);
+    side.appendChild(alerts);
+    side.appendChild(cal);
+    board.appendChild(side);
+    ['section-goal-map', 'section-master-todos', 'section-portals', 'urgentAlertsBanner'].forEach(function (id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.add('today-hide');
+    });
+    if (strip) strip.classList.add('today-hide');
+    const footer = document.querySelector('footer');
+    if (footer) footer.classList.add('today-hide');
+  }
+
+  function layoutCalendar() {
+    const tools = document.getElementById('calendar-tools');
+    if (tools) tools.classList.add('today-hide');
+    const button = document.getElementById('btnToggleNotifications');
+    if (button) button.classList.add('today-hide');
+    const anchor = document.getElementById('section-day-calendar');
+    let node = anchor && anchor.nextElementSibling;
+    while (node) {
+      node.classList.add('today-hide');
+      node = node.nextElementSibling;
+    }
+    const footer = document.querySelector('footer');
+    if (footer) footer.classList.add('today-hide');
+  }
+
+  function foldSection(id, title) {
+    const el = document.getElementById(id);
+    if (!el || el.closest('.cockpit-fold')) return;
+    const details = document.createElement('details');
+    details.className = 'cockpit-fold';
+    const summary = document.createElement('summary');
+    summary.textContent = title;
+    el.parentNode.insertBefore(details, el);
+    details.appendChild(summary);
+    details.appendChild(el);
+  }
+
+  function foldAfter(id, title) {
+    const anchor = document.getElementById(id);
+    if (!anchor || !anchor.parentNode || anchor.parentNode.querySelector(':scope > .cockpit-fold')) return;
+    const rest = [];
+    let node = anchor.nextElementSibling;
+    while (node) {
+      rest.push(node);
+      node = node.nextElementSibling;
+    }
+    if (!rest.length) return;
+    const details = document.createElement('details');
+    details.className = 'cockpit-fold';
+    const summary = document.createElement('summary');
+    summary.textContent = title;
+    anchor.parentNode.insertBefore(details, rest[0]);
+    details.appendChild(summary);
+    rest.forEach(function (el) { details.appendChild(el); });
+  }
+
+  function nativeAlerts() {
+    return window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.cockpit;
+  }
+
+  function paintAlert(status) {
+    const btn = document.getElementById('btnToggleNotifications');
+    if (!btn) return;
+    btn.classList.remove('is-on', 'is-blocked');
+    if (status === 'granted') {
+      btn.textContent = 'Alerts on';
+      btn.classList.add('is-on');
+      btn.title = 'Deadline and study alerts are on';
+    } else if (status === 'denied') {
+      btn.textContent = 'Unblock';
+      btn.classList.add('is-blocked');
+      btn.title = 'Notifications are blocked. Click to open settings and allow Daily Cockpit.';
+    } else if (status === 'unsupported') {
+      btn.textContent = 'Alerts unavailable';
+      btn.title = 'This window cannot show notifications';
+    } else {
+      btn.textContent = 'Turn on alerts';
+      btn.title = 'Allow deadline and study alerts';
+    }
+  }
+
+  function bindAlerts() {
+    window.__cockpitNotificationResult = function (status) {
+      window.__cockpitAlertStatus = status;
+      paintAlert(status);
+    };
+    window.CockpitAlerts = {
+      enable: function () {
+        const bridge = nativeAlerts();
+        if (bridge) {
+          const type = window.__cockpitAlertStatus === 'denied' ? 'unblock-notifications' : 'enable-notifications';
+          bridge.postMessage({ type: type });
+          return;
+        }
+        if (!('Notification' in window)) {
+          paintAlert('unsupported');
+          return;
+        }
+        if (Notification.permission === 'denied') {
+          paintAlert('denied');
+          return;
+        }
+        Notification.requestPermission().then(function (permission) {
+          paintAlert(permission === 'granted' ? 'granted' : permission === 'denied' ? 'denied' : 'default');
+          if (permission === 'granted' && typeof window.startNotificationLoop === 'function') window.startNotificationLoop();
+        });
+      },
+      sync: function () {
+        if (window.__cockpitAlertStatus) {
+          paintAlert(window.__cockpitAlertStatus);
+          return;
+        }
+        if (!nativeAlerts() && 'Notification' in window) {
+          const permission = Notification.permission;
+          paintAlert(permission === 'granted' ? 'granted' : permission === 'denied' ? 'denied' : 'default');
+        }
+      }
+    };
+    window.enableNotifications = window.CockpitAlerts.enable;
+    const btn = document.getElementById('btnToggleNotifications');
+    if (btn) btn.addEventListener('click', function () { window.CockpitAlerts.enable(); });
+    window.CockpitAlerts.sync();
   }
 
   async function loadProfileBadges() {
@@ -316,6 +608,7 @@
     });
 
     // Expose global drawer toggle for backward compatibility if any button calls toggleSidebar
+    window.handleSubNavClick = handleSubNavClick;
     window.toggleShellDrawer = toggleShellDrawer;
     window.toggleSidebar = (open) => toggleShellDrawer(open);
   }

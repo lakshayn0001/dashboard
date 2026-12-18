@@ -73,6 +73,116 @@
           "label": "UoH MBA notice"
         }
       ]
+    },
+    {
+      "id": "ielts-fee-lock-2026",
+      "title": "IELTS current fee last date to pay",
+      "stream": "ielts",
+      "kind": "Application",
+      "cost": "₹19,000 if paid by 31 December 2026. ₹20,900 from 1 January 2027 for IELTS on Computer and on Paper.",
+      "details": "IDP India's booking page says the IELTS test fee rises from ₹19,000 to ₹20,900 on 1 January 2027. Book and pay by 31 December 2026 to keep ₹19,000, even if the test date is in 2027. The same page lists IELTS on Computer and IELTS on Paper at ₹19,000, UKVI at ₹19,250, Life Skills at ₹18,000, and One Skill Retake at ₹12,650. The stated rise is the ₹19,000 fee. Upload a clear, scanned colour copy of your passport, then pay.",
+      "links": [
+        {
+          "href": "https://www.ieltsidpindia.com/registration/registration",
+          "label": "Book IELTS on IDP"
+        },
+        {
+          "href": "https://www.idp.com/india/ielts/book-a-test/",
+          "label": "IDP fee and booking steps"
+        },
+        {
+          "href": "ielts.html",
+          "label": "IELTS tab"
+        }
+      ]
+    },
+    {
+      "id": "ielts-2026-12-31",
+      "title": "IELTS Reading practice 1 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "08:00",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2026-12-31",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-19": [
+    {
+      "id": "ielts-window-start-2027",
+      "title": "IELTS Academic sitting window starts",
+      "stream": "ielts",
+      "kind": "Exam",
+      "details": "Your chosen window to sit IELTS Academic starts today and runs through 25 January 2027. This is not a national exam day. Use a computer or paper slot in this window that is open in your city.",
+      "links": [
+        {
+          "href": "https://www.ieltsidpindia.com/registration/registration",
+          "label": "Book IELTS on IDP"
+        },
+        {
+          "href": "ielts.html",
+          "label": "IELTS tab"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-19",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
     }
   ],
   "2027-01-21": [
@@ -96,6 +206,33 @@
         {
           "href": "https://github.com/ageron/handson-ml3",
           "label": "handson-ml3 GitHub"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-21",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
         }
       ]
     }
@@ -212,6 +349,48 @@
         {
           "href": "https://www.upsc.gov.in/",
           "label": "UPSC notice on upsc.gov.in"
+        }
+      ]
+    },
+    {
+      "id": "ielts-2027-01-13",
+      "title": "IELTS Writing practice 1 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "08:00",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-13",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
         }
       ]
     }
@@ -348,6 +527,48 @@
           "label": "Nirma MBA admissions"
         }
       ]
+    },
+    {
+      "id": "ielts-2026-12-20",
+      "title": "IELTS Writing practice 1",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "08:00",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2026-12-20",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
     }
   ],
   "2026-12-21": [
@@ -366,6 +587,48 @@
         {
           "href": "https://www.aima.in/content/testing-and-assessment/mat/mat",
           "label": "AIMA MAT dates and fee"
+        }
+      ]
+    },
+    {
+      "id": "ielts-2026-12-21",
+      "title": "IELTS Speaking practice 1",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "07:14",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2026-12-21",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
         }
       ]
     }
@@ -388,6 +651,48 @@
           "label": "IBS admissions"
         }
       ]
+    },
+    {
+      "id": "ielts-2026-12-22",
+      "title": "IELTS Listening practice 2",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "07:30",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2026-12-22",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
     }
   ],
   "2027-01-22": [
@@ -408,6 +713,33 @@
           "label": "SRCC GBO official site"
         }
       ]
+    },
+    {
+      "id": "prep-focus-2027-01-22",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
     }
   ],
   "2027-01-30": [
@@ -422,6 +754,33 @@
         {
           "href": "https://www.mica.ac.in/admissions/",
           "label": "MICA admissions"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-30",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
         }
       ]
     }
@@ -462,6 +821,33 @@
           "label": "VGSoM admissions"
         }
       ]
+    },
+    {
+      "id": "prep-focus-2027-01-31",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
     }
   ],
   "2026-12-19": [
@@ -476,6 +862,70 @@
         {
           "href": "https://admission.imi.edu/delhi/",
           "label": "Apply for IMI Delhi"
+        }
+      ]
+    },
+    {
+      "id": "ielts-book-target-2027",
+      "title": "IELTS Academic booking target",
+      "stream": "ielts",
+      "kind": "Application",
+      "cost": "IELTS on Computer and on Paper: ₹19,000 if you pay by 31 December 2026. The booking page says that fee becomes ₹20,900 from 1 January 2027.",
+      "details": "This is your booking target, one month before 19 January. It is not an IDP closing date. Book IELTS Academic for a slot between 19 and 25 January 2027. IDP India has no single national last date. Computer-delivered tests are listed as three times a day, seven days a week, and paper about four times a month. A seat closes when that city and slot fill. Upload a clear, scanned colour copy of your passport, then pay. Book and pay by 31 December 2026 to keep ₹19,000 even for a 2027 test date.",
+      "links": [
+        {
+          "href": "https://www.ieltsidpindia.com/registration/registration",
+          "label": "Book IELTS on IDP"
+        },
+        {
+          "href": "https://www.idp.com/india/ielts/book-a-test/",
+          "label": "IDP fee and booking steps"
+        },
+        {
+          "href": "ielts.html",
+          "label": "IELTS tab"
+        }
+      ]
+    },
+    {
+      "id": "ielts-2026-12-19",
+      "title": "IELTS Reading practice 1",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "08:00",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2026-12-19",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
         }
       ]
     }
@@ -496,6 +946,48 @@
         {
           "href": "https://www.greatlakes.edu.in/gurgaon/pgdm/admissions/",
           "label": "Great Lakes Gurgaon admissions"
+        }
+      ]
+    },
+    {
+      "id": "ielts-2027-01-02",
+      "title": "IELTS Speaking practice 1 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "07:14",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-02",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
         }
       ]
     }
@@ -532,6 +1024,48 @@
           "label": "BHU admission notice"
         }
       ]
+    },
+    {
+      "id": "ielts-2027-01-04",
+      "title": "IELTS Reading practice 2 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "08:00",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-04",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
     }
   ],
   "2027-01-20": [
@@ -550,6 +1084,33 @@
         {
           "href": "https://kjsim.somaiya.edu/en/admission/mba/",
           "label": "KJSIM MBA admissions"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-20",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
         }
       ]
     }
@@ -572,6 +1133,33 @@
           "label": "BITSoM admissions FAQ"
         }
       ]
+    },
+    {
+      "id": "prep-focus-2027-01-24",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
     }
   ],
   "2027-01-25": [
@@ -590,6 +1178,50 @@
         {
           "href": "https://app4.iitd.ac.in/",
           "label": "IIT Delhi application portal"
+        }
+      ]
+    },
+    {
+      "id": "ielts-window-end-2027",
+      "title": "IELTS Academic sitting window ends",
+      "stream": "ielts",
+      "kind": "Exam",
+      "details": "Your chosen window to sit IELTS Academic ends today. It started on 19 January 2027. This is not a national exam day.",
+      "links": [
+        {
+          "href": "https://www.ieltsidpindia.com/registration/registration",
+          "label": "Book IELTS on IDP"
+        },
+        {
+          "href": "ielts.html",
+          "label": "IELTS tab"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-25",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
         }
       ]
     }
@@ -814,6 +1446,48 @@
           "label": "KIT fees"
         }
       ]
+    },
+    {
+      "id": "ielts-2027-01-15",
+      "title": "IELTS Listening practice 2 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "07:30",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-15",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
     }
   ],
   "2027-05-31": [
@@ -924,6 +1598,1192 @@
         {
           "href": "https://www.tu.berlin/en/studying/applying-and-enrolling/dates-deadlines",
           "label": "TU Berlin deadlines"
+        }
+      ]
+    }
+  ],
+  "2026-12-18": [
+    {
+      "id": "ielts-2026-12-18",
+      "title": "IELTS Listening practice 1",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "07:30",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2026-12-18",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2026-12-23": [
+    {
+      "id": "ielts-2026-12-23",
+      "title": "IELTS Reading practice 2",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "08:00",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2026-12-23",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2026-12-24": [
+    {
+      "id": "ielts-2026-12-24",
+      "title": "IELTS Writing practice 2",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "08:00",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2026-12-24",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2026-12-25": [
+    {
+      "id": "ielts-2026-12-25",
+      "title": "IELTS Speaking practice 2",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "07:14",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2026-12-25",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2026-12-26": [
+    {
+      "id": "ielts-2026-12-26",
+      "title": "IELTS Listening practice 1 retake",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "07:30",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2026-12-26",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2026-12-27": [
+    {
+      "id": "ielts-2026-12-27",
+      "title": "IELTS Reading practice 1 retake",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "08:00",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2026-12-27",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2026-12-28": [
+    {
+      "id": "ielts-2026-12-28",
+      "title": "IELTS Writing practice 3",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "08:00",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2026-12-28",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2026-12-29": [
+    {
+      "id": "ielts-2026-12-29",
+      "title": "IELTS Speaking practice 3",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "07:14",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2026-12-29",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2026-12-30": [
+    {
+      "id": "ielts-2026-12-30",
+      "title": "IELTS Listening practice 1 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "07:30",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2026-12-30",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-01": [
+    {
+      "id": "ielts-2027-01-01",
+      "title": "IELTS Writing practice 1 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "08:00",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-01",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-03": [
+    {
+      "id": "ielts-2027-01-03",
+      "title": "IELTS Listening practice 2 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "07:30",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-03",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-05": [
+    {
+      "id": "ielts-2027-01-05",
+      "title": "IELTS Writing practice 2 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "08:00",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-05",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-06": [
+    {
+      "id": "ielts-2027-01-06",
+      "title": "IELTS Speaking practice 2 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "07:14",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-06",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-07": [
+    {
+      "id": "ielts-2027-01-07",
+      "title": "IELTS Listening practice 1 retake again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "07:30",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-07",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-08": [
+    {
+      "id": "ielts-2027-01-08",
+      "title": "IELTS Reading practice 1 retake again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "08:00",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-08",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-09": [
+    {
+      "id": "ielts-2027-01-09",
+      "title": "IELTS Writing practice 3 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "08:00",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-09",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-10": [
+    {
+      "id": "ielts-2027-01-10",
+      "title": "IELTS Speaking practice 3 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "07:14",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-10",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-11": [
+    {
+      "id": "ielts-2027-01-11",
+      "title": "IELTS Listening practice 1 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "07:30",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-11",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-12": [
+    {
+      "id": "ielts-2027-01-12",
+      "title": "IELTS Reading practice 1 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "08:00",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-12",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-14": [
+    {
+      "id": "ielts-2027-01-14",
+      "title": "IELTS Speaking practice 1 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "07:14",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-14",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-16": [
+    {
+      "id": "ielts-2027-01-16",
+      "title": "IELTS Reading practice 2 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "08:00",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-16",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-17": [
+    {
+      "id": "ielts-2027-01-17",
+      "title": "IELTS Writing practice 2 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "08:00",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-17",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-18": [
+    {
+      "id": "ielts-2027-01-18",
+      "title": "IELTS Speaking practice 2 again",
+      "stream": "ielts",
+      "kind": "Practice",
+      "start": "07:00",
+      "end": "07:14",
+      "details": "Band 9 practice on the IELTS tab. A reminder comes at 6 pm the day before and at 7 am on the day. The evening reminder continues while this paper is still open.",
+      "links": [
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "Open IELTS practice"
+        }
+      ]
+    },
+    {
+      "id": "prep-focus-2027-01-18",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2026-12-17": [
+    {
+      "id": "prep-focus-2026-12-17",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-23": [
+    {
+      "id": "prep-focus-2027-01-23",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-26": [
+    {
+      "id": "prep-focus-2027-01-26",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-27": [
+    {
+      "id": "prep-focus-2027-01-27",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-28": [
+    {
+      "id": "prep-focus-2027-01-28",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
+        }
+      ]
+    }
+  ],
+  "2027-01-29": [
+    {
+      "id": "prep-focus-2027-01-29",
+      "title": "Prep block: dMAT, IELTS, AI-103",
+      "stream": "dmat",
+      "kind": "Practice",
+      "start": "07:30",
+      "end": "09:00",
+      "details": "Morning dMAT booklet work, the day's IELTS paper when one is scheduled, an afternoon review of the morning misses, and one AI-103 module from the existing course. Official application cards stay on this date.",
+      "links": [
+        {
+          "href": "dmat.html",
+          "label": "dMAT study"
+        },
+        {
+          "href": "https://www.d-mat.de/en/dmat-in-india/",
+          "label": "dMAT in India"
+        },
+        {
+          "href": "ielts.html#ielts-practice",
+          "label": "IELTS practice"
+        },
+        {
+          "href": "ai-103/index.html",
+          "label": "AI-103 course"
         }
       ]
     }

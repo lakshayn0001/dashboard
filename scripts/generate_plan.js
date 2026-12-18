@@ -42,6 +42,163 @@ function timeToMinutes(t) {
   return h * 60 + m;
 }
 
+const FOCUS_START = '2026-12-17';
+const FOCUS_END = '2027-01-31';
+const STUDY_STREAMS = ['cat', 'ml', 'ai-103', 'germany', 'job', 'dsa', 'dmat', 'ielts'];
+
+const DMAT_ROTATION = [
+  {
+    title: 'dMAT Mathematical Equations',
+    details: 'Booklet task: Mathematical Equations, 20 items in 25 minutes, no notes and no calculator. About 75 seconds each. Mark any item that runs long. dMAT has no negative marking. Blind guesses on equations rarely help.'
+  },
+  {
+    title: 'dMAT Latin Squares',
+    details: 'Booklet task: Latin Squares, 20 items in 25 minutes, no notes and no calculator. Use table elimination. dMAT has no negative marking.'
+  },
+  {
+    title: 'dMAT Figure Sequences',
+    details: 'Booklet task: Figure Sequences, 20 items in 25 minutes, no notes and no calculator. This task does not transfer from CAT, so keep it as its own timed set. Blind guesses rarely help.'
+  },
+  {
+    title: 'dMAT General Academic passages',
+    details: 'Booklet task: one timed passage cluster. The full General Academic Module is about ten passages in 90 minutes. Each item supplies its own text, so there is no fixed syllabus. There is no negative marking, so answer every passage item.'
+  }
+];
+
+const AI103_MODULES = [
+  'Microsoft Foundry Architecture, Resource Provisioning, Security & Networking',
+  'Model Selection, Catalog, Deployment Tiers, Model Router & Cost/Quota Governance',
+  'Observability, Evaluation Pipelines, Continuous Red Teaming & CI/CD (GenAIOps)',
+  'Responsible AI, Azure AI Content Safety & Guardrail Architecture',
+  'Generative AI App Development — Responses API, Structured Outputs & Model Optimization',
+  'Building Knowledge-Enhanced Apps & Agents — RAG & Foundry IQ (Azure AI Search)',
+  'Foundry Agent Service — Prompt Agents, Hosted Agents, Custom Tools & MCP',
+  'Multi-Agent Orchestration — Microsoft Agent Framework & Agent-to-Agent (A2A)',
+  'Image Analysis, OCR & Visual Content Safety (Azure AI Vision & Content Safety)',
+  'Multimodal inspection, reference image editing and asynchronous video',
+  'Natural Language Processing, Translation & Language MCP Tools',
+  'Speech Solutions, Real-Time Voice Live Agents & Speech MCP Tools',
+  'Document Intelligence vs. Azure Content Understanding (Multimodal Extraction)',
+  'Enterprise Search Enrichment Pipelines, Indexers, Custom Skills & Grounding Synthesis',
+  'Capstone — End-to-End Multi-Agent Enterprise Copilot & Exam-Day Decision Matrix'
+];
+
+function inFocusWindow(date) {
+  return date >= FOCUS_START && date <= FOCUS_END;
+}
+
+function dayIndexFrom(start, date) {
+  const a = Date.parse(`${start}T00:00:00+05:30`);
+  const b = Date.parse(`${date}T00:00:00+05:30`);
+  return Math.round((b - a) / 86400000);
+}
+
+function ieltsSessionFor(date) {
+  try {
+    const file = path.join(ROOT_DIR, 'data', 'ielts', 'plan.json');
+    const plan = JSON.parse(fs.readFileSync(file, 'utf8'));
+    return (plan.sessions || []).find((row) => row.date === date) || null;
+  } catch (err) {
+    return null;
+  }
+}
+
+function focusAssignment(targetDate) {
+  const index = dayIndexFrom(FOCUS_START, targetDate);
+  const morning = DMAT_ROTATION[((index % DMAT_ROTATION.length) + DMAT_ROTATION.length) % DMAT_ROTATION.length];
+  const moduleSlot = ((index % AI103_MODULES.length) + AI103_MODULES.length) % AI103_MODULES.length;
+  const session = ieltsSessionFor(targetDate);
+  let ieltsTitle;
+  let ieltsDetails;
+  if (session) {
+    ieltsTitle = `IELTS: ${session.title}`;
+    ieltsDetails = `Sit ${session.title} on the IELTS tab (${session.minutes} minutes), then review every miss inside this block. Listening and Academic Reading band 9 is 39–40 on the usual 40-question table. Writing and Speaking scores here are checklist estimates, not an official examiner score. This is the paper already scheduled for this date.`;
+  } else if (targetDate < '2026-12-18') {
+    ieltsTitle = 'IELTS prep: open the band 9 studio';
+    ieltsDetails = 'The first scheduled paper is Listening practice 1 on 18 December. Today, open the IELTS tab and read the four modules. The sitting window is 19–25 January 2027. The booking target is 19 December 2026, and the fee date is 31 December 2026.';
+  } else {
+    ieltsTitle = 'IELTS review of the lowest band paper';
+    ieltsDetails = 'The scheduled papers run from 18 December 2026 through 18 January 2027. Resit the lowest band attempt already stored in the analyser. Do not invent a new paper. The sitting window remains 19–25 January 2027.';
+  }
+  return {
+    morning,
+    ieltsTitle,
+    ieltsDetails,
+    moduleNumber: moduleSlot + 1,
+    moduleTitle: AI103_MODULES[moduleSlot]
+  };
+}
+
+function buildFocusPlan(context, targetDate, urgentAlerts) {
+  const focus = focusAssignment(targetDate);
+  const blocks = [
+    {
+      id: 'block-dmat',
+      start: '07:30',
+      end: '09:00',
+      title: focus.morning.title,
+      stream: 'dmat',
+      details: focus.morning.details,
+      links: ['dmat.html', 'https://www.d-mat.de/en/dmat-in-india/'],
+      priority: 1,
+      notify_before_min: 10,
+      verify: false
+    },
+    {
+      id: 'block-ielts',
+      start: '10:00',
+      end: '11:30',
+      title: focus.ieltsTitle,
+      stream: 'ielts',
+      details: focus.ieltsDetails,
+      links: ['ielts.html#ielts-practice'],
+      priority: 1,
+      notify_before_min: 10,
+      verify: false
+    },
+    {
+      id: 'block-dmat-review',
+      start: '14:30',
+      end: '15:30',
+      title: `dMAT review: ${focus.morning.title.replace(/^dMAT /, '')}`,
+      stream: 'dmat',
+      details: 'Review every miss from this morning, then one short timed cluster of the same task. Open the dMAT India page only to see whether registration has opened. Notes from 27 October 2026 said it was not open, and no single exam day is published. Planned sittings were mid-January and mid-March 2027.',
+      links: ['dmat.html#dmat-core', 'https://www.d-mat.de/en/dmat-in-india/'],
+      priority: 2,
+      notify_before_min: 10,
+      verify: true
+    },
+    {
+      id: 'block-ai103',
+      start: '16:30',
+      end: '18:00',
+      title: `AI-103 module ${focus.moduleNumber}: ${focus.moduleTitle}`,
+      stream: 'ai-103',
+      details: 'Work this module in the existing course. Use the teach notes and the lab already on that page. Do not add exam objectives that are not in the course, and do not treat any date on this plan as an AI-103 exam day.',
+      links: ['ai-103/index.html'],
+      priority: 1,
+      notify_before_min: 10,
+      verify: false
+    }
+  ];
+
+  const totalsByStream = {};
+  for (const block of blocks) {
+    const dur = timeToMinutes(block.end) - timeToMinutes(block.start);
+    totalsByStream[block.stream] = (totalsByStream[block.stream] || 0) + dur;
+  }
+
+  return {
+    date: targetDate,
+    timezone: context.timezone || 'Asia/Kolkata',
+    generated_at: new Date().toISOString(),
+    summary: `Prep through 31 January 2027 for ${targetDate}: dMAT ${totalsByStream.dmat}m, IELTS ${totalsByStream.ielts}m, AI-103 ${totalsByStream['ai-103']}m. Morning is ${focus.morning.title}.`,
+    urgent_alerts: urgentAlerts,
+    blocks,
+    totals_by_stream_min: totalsByStream
+  };
+}
+
 // Helper: Find deadlines occurring within 7 days of target date
 function getDeadlinesWithin7Days(deadlines, targetDateStr) {
   const targetDate = new Date(`${targetDateStr}T00:00:00+05:30`);
@@ -73,6 +230,10 @@ function buildDeterministicPlan(context, targetDate) {
     deadline: d.datetime_ist.includes('T17:00:00') ? '22 Sep 2026, 5:00 PM IST' : d.datetime_ist,
     action: d.action || `Review and verify ${d.title} on official portal.`
   }));
+
+  if (inFocusWindow(targetDate)) {
+    return buildFocusPlan(context, targetDate, urgentAlerts);
+  }
 
   // Construct blocks
   const blocks = [];
@@ -327,7 +488,7 @@ function validatePlan(plan, context, targetDate) {
       errors.push(`Block ${b.id || i} (${b.start}–${b.end}) falls outside wake/sleep window (${context.wake_sleep_meal_windows?.wake}–${context.wake_sleep_meal_windows?.sleep})`);
     }
 
-    if (['cat', 'ml', 'ai-103', 'germany', 'job', 'dsa'].includes(b.stream)) {
+    if (STUDY_STREAMS.includes(b.stream)) {
       studyWorkMinutes += (endMin - startMin);
     }
 
@@ -373,6 +534,8 @@ async function callGrokAPI(context, systemPrompt, targetDate) {
 
   console.log(`[Plan Generator] Calling xAI API (${model}) for date: ${targetDate}...`);
 
+  const focusActive = inFocusWindow(targetDate);
+  const focus = focusActive ? focusAssignment(targetDate) : null;
   const userPrompt = `
 Generate the daily plan for target date: "${targetDate}".
 Candidate Context Data:
@@ -387,7 +550,17 @@ ${JSON.stringify({
   job_search: context.job_search,
   dsa: context.dsa,
   ml_roadmap: context.ml_roadmap,
-  routine_blocks: context.routine_blocks
+  routine_blocks: focusActive ? [] : context.routine_blocks,
+  focus_window: focusActive ? {
+    active: true,
+    through: FOCUS_END,
+    morning_title: focus.morning.title,
+    morning_details: focus.morning.details,
+    ielts_title: focus.ieltsTitle,
+    ielts_details: focus.ieltsDetails,
+    ai103_title: `AI-103 module ${focus.moduleNumber}: ${focus.moduleTitle}`,
+    instruction: 'Ignore routine_blocks, ml_roadmap, job_search, and dsa. Use only the four focus blocks and these titles. Do not invent a dMAT exam date or an AI-103 exam date.'
+  } : { active: false }
 }, null, 2)}
 
 Produce ONLY valid JSON conforming to daily_plan.schema.json. No markdown fences.
@@ -501,7 +674,11 @@ async function main() {
   console.log(`  Study/Work Minutes: ${Object.values(plan.totals_by_stream_min).reduce((a, b) => a + b, 0)}m`);
 }
 
-main().catch(err => {
-  console.error('[Plan Generator] Fatal Error:', err);
-  process.exit(1);
-});
+if (require.main === module) {
+  main().catch(err => {
+    console.error('[Plan Generator] Fatal Error:', err);
+    process.exit(1);
+  });
+} else {
+  module.exports = { buildDeterministicPlan, validatePlan };
+}

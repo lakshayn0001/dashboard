@@ -1,84 +1,62 @@
 {
   "date": "2026-12-17",
   "timezone": "Asia/Kolkata",
-  "generated_at": "2026-12-17T03:04:02.337Z",
-  "summary": "Machine Learning & Engineering Plan for 2026-12-17: 6.0 hrs focused work (ML Theory & Code 210m, DSA 45m, Job Outreach 45m, Germany/AI-103 60m).",
+  "generated_at": "2026-12-16T20:47:43.947Z",
+  "summary": "Prep through 31 January 2027 for 2026-12-17: dMAT 150m, IELTS 90m, AI-103 90m. Morning is dMAT Mathematical Equations.",
   "urgent_alerts": [],
   "blocks": [
     {
-      "id": "block-dsa",
+      "id": "block-dmat",
       "start": "07:30",
-      "end": "08:15",
-      "title": "DSA Algorithmic Problem Solving (2 Problems)",
-      "stream": "dsa",
-      "details": "Solve 2 curated LeetCode problems (1 Medium + 1 Easy/Review) from the 247-problem DSA Tracker. Focus on algorithmic clarity and edge cases.",
-      "links": [
-        "dsa_master_tracker.html"
-      ],
-      "priority": 1,
-      "notify_before_min": 10,
-      "verify": false
-    },
-    {
-      "id": "block-job",
-      "start": "08:15",
       "end": "09:00",
-      "title": "Job Search Recruiter Triage & Screening Replies",
-      "stream": "job",
-      "details": "15–30 min recruiter communications triage: reply to inbound messages, confirm availability, schedule technical screenings, and follow up on pending submissions.",
+      "title": "dMAT Mathematical Equations",
+      "stream": "dmat",
+      "details": "Booklet task: Mathematical Equations, 20 items in 25 minutes, no notes and no calculator. About 75 seconds each. Mark any item that runs long. dMAT has no negative marking. Blind guesses on equations rarely help.",
       "links": [
-        "profile.html#cold-email",
-        "https://www.instahyre.com"
-      ],
-      "priority": 2,
-      "notify_before_min": 10,
-      "verify": false
-    },
-    {
-      "id": "block-ml-theory",
-      "start": "10:00",
-      "end": "12:00",
-      "title": "ML Phase 1 (Wk 1): Mathematics & Python Scientific Stack — Theory & Lectures",
-      "stream": "ml",
-      "details": "Vectors, matrices, eigenvalues, partial derivatives, chain rule, Bayes probability, vectorized NumPy & Pandas ETL. Watch structured lecture segment, derive core equations cleanly, and check off milestones in the ML Roadmap.",
-      "links": [
-        "machine_learning_roadmap.html#phases",
-        "machine_learning_roadmap.html#videos",
-        "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
-        "https://mml-book.github.io"
+        "dmat.html",
+        "https://www.d-mat.de/en/dmat-in-india/"
       ],
       "priority": 1,
       "notify_before_min": 10,
       "verify": false
     },
     {
-      "id": "block-germany-ai103",
+      "id": "block-ielts",
+      "start": "10:00",
+      "end": "11:30",
+      "title": "IELTS prep: open the band 9 studio",
+      "stream": "ielts",
+      "details": "The first scheduled paper is Listening practice 1 on 18 December. Today, open the IELTS tab and read the four modules. The sitting window is 19–25 January 2027. The booking target is 19 December 2026, and the fee date is 31 December 2026.",
+      "links": [
+        "ielts.html#ielts-practice"
+      ],
+      "priority": 1,
+      "notify_before_min": 10,
+      "verify": false
+    },
+    {
+      "id": "block-dmat-review",
       "start": "14:30",
       "end": "15:30",
-      "title": "Germany M.Sc. (Winter 2027/28) & AI-103 Sync",
-      "stream": "germany",
-      "details": "Advance Passau Winter 2027/28 dossier checks (APS/MOI/credits), practice German A1 drills, or complete 1 module/audio explainer in AI-103.",
+      "title": "dMAT review: Mathematical Equations",
+      "stream": "dmat",
+      "details": "Review every miss from this morning, then one short timed cluster of the same task. Open the dMAT India page only to see whether registration has opened. Notes from 27 October 2026 said it was not open, and no single exam day is published. Planned sittings were mid-January and mid-March 2027.",
       "links": [
-        "german_universities_evaluation.html",
-        "german_learner.html",
-        "ai-103/index.html",
-        "deadlines_calendar.html"
+        "dmat.html#dmat-core",
+        "https://www.d-mat.de/en/dmat-in-india/"
       ],
       "priority": 2,
       "notify_before_min": 10,
       "verify": true
     },
     {
-      "id": "block-ml-coding",
+      "id": "block-ai103",
       "start": "16:30",
       "end": "18:00",
-      "title": "ML Phase 1: Hands-On Coding & GitHub Labs",
-      "stream": "ml",
-      "details": "Hands-on coding block: Reproduce notebooks & write clean modules from mml-book/mml-book.github.io; commit daily experiments and track portfolio milestones.",
+      "title": "AI-103 module 1: Microsoft Foundry Architecture, Resource Provisioning, Security & Networking",
+      "stream": "ai-103",
+      "details": "Work this module in the existing course. Use the teach notes and the lab already on that page. Do not add exam objectives that are not in the course, and do not treat any date on this plan as an AI-103 exam day.",
       "links": [
-        "machine_learning_roadmap.html#github",
-        "machine_learning_roadmap.html#projects",
-        "https://github.com/mml-book/mml-book.github.io",
         "ai-103/index.html"
       ],
       "priority": 1,
@@ -87,9 +65,8 @@
     }
   ],
   "totals_by_stream_min": {
-    "dsa": 45,
-    "job": 45,
-    "ml": 210,
-    "germany": 60
+    "dmat": 150,
+    "ielts": 90,
+    "ai-103": 90
   }
 }

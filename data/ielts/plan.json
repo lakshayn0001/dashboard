@@ -1,0 +1,260 @@
+{
+  "sessions": [
+    {
+      "id": "ielts-2026-12-18",
+      "date": "2026-12-18",
+      "testId": "listening-1",
+      "module": "listening",
+      "minutes": 30,
+      "title": "IELTS Listening practice 1"
+    },
+    {
+      "id": "ielts-2026-12-19",
+      "date": "2026-12-19",
+      "testId": "reading-1",
+      "module": "reading",
+      "minutes": 60,
+      "title": "IELTS Reading practice 1"
+    },
+    {
+      "id": "ielts-2026-12-20",
+      "date": "2026-12-20",
+      "testId": "writing-1",
+      "module": "writing",
+      "minutes": 60,
+      "title": "IELTS Writing practice 1"
+    },
+    {
+      "id": "ielts-2026-12-21",
+      "date": "2026-12-21",
+      "testId": "speaking-1",
+      "module": "speaking",
+      "minutes": 14,
+      "title": "IELTS Speaking practice 1"
+    },
+    {
+      "id": "ielts-2026-12-22",
+      "date": "2026-12-22",
+      "testId": "listening-2",
+      "module": "listening",
+      "minutes": 30,
+      "title": "IELTS Listening practice 2"
+    },
+    {
+      "id": "ielts-2026-12-23",
+      "date": "2026-12-23",
+      "testId": "reading-2",
+      "module": "reading",
+      "minutes": 60,
+      "title": "IELTS Reading practice 2"
+    },
+    {
+      "id": "ielts-2026-12-24",
+      "date": "2026-12-24",
+      "testId": "writing-2",
+      "module": "writing",
+      "minutes": 60,
+      "title": "IELTS Writing practice 2"
+    },
+    {
+      "id": "ielts-2026-12-25",
+      "date": "2026-12-25",
+      "testId": "speaking-2",
+      "module": "speaking",
+      "minutes": 14,
+      "title": "IELTS Speaking practice 2"
+    },
+    {
+      "id": "ielts-2026-12-26",
+      "date": "2026-12-26",
+      "testId": "listening-1",
+      "module": "listening",
+      "minutes": 30,
+      "title": "IELTS Listening practice 1 retake"
+    },
+    {
+      "id": "ielts-2026-12-27",
+      "date": "2026-12-27",
+      "testId": "reading-1",
+      "module": "reading",
+      "minutes": 60,
+      "title": "IELTS Reading practice 1 retake"
+    },
+    {
+      "id": "ielts-2026-12-28",
+      "date": "2026-12-28",
+      "testId": "writing-3",
+      "module": "writing",
+      "minutes": 60,
+      "title": "IELTS Writing practice 3"
+    },
+    {
+      "id": "ielts-2026-12-29",
+      "date": "2026-12-29",
+      "testId": "speaking-3",
+      "module": "speaking",
+      "minutes": 14,
+      "title": "IELTS Speaking practice 3"
+    },
+    {
+      "id": "ielts-2026-12-30",
+      "date": "2026-12-30",
+      "testId": "listening-1",
+      "module": "listening",
+      "minutes": 30,
+      "title": "IELTS Listening practice 1 again"
+    },
+    {
+      "id": "ielts-2026-12-31",
+      "date": "2026-12-31",
+      "testId": "reading-1",
+      "module": "reading",
+      "minutes": 60,
+      "title": "IELTS Reading practice 1 again"
+    },
+    {
+      "id": "ielts-2027-01-01",
+      "date": "2027-01-01",
+      "testId": "writing-1",
+      "module": "writing",
+      "minutes": 60,
+      "title": "IELTS Writing practice 1 again"
+    },
+    {
+      "id": "ielts-2027-01-02",
+      "date": "2027-01-02",
+      "testId": "speaking-1",
+      "module": "speaking",
+      "minutes": 14,
+      "title": "IELTS Speaking practice 1 again"
+    },
+    {
+      "id": "ielts-2027-01-03",
+      "date": "2027-01-03",
+      "testId": "listening-2",
+      "module": "listening",
+      "minutes": 30,
+      "title": "IELTS Listening practice 2 again"
+    },
+    {
+      "id": "ielts-2027-01-04",
+      "date": "2027-01-04",
+      "testId": "reading-2",
+      "module": "reading",
+      "minutes": 60,
+      "title": "IELTS Reading practice 2 again"
+    },
+    {
+      "id": "ielts-2027-01-05",
+      "date": "2027-01-05",
+      "testId": "writing-2",
+      "module": "writing",
+      "minutes": 60,
+      "title": "IELTS Writing practice 2 again"
+    },
+    {
+      "id": "ielts-2027-01-06",
+      "date": "2027-01-06",
+      "testId": "speaking-2",
+      "module": "speaking",
+      "minutes": 14,
+      "title": "IELTS Speaking practice 2 again"
+    },
+    {
+      "id": "ielts-2027-01-07",
+      "date": "2027-01-07",
+      "testId": "listening-1",
+      "module": "listening",
+      "minutes": 30,
+      "title": "IELTS Listening practice 1 retake again"
+    },
+    {
+      "id": "ielts-2027-01-08",
+      "date": "2027-01-08",
+      "testId": "reading-1",
+      "module": "reading",
+      "minutes": 60,
+      "title": "IELTS Reading practice 1 retake again"
+    },
+    {
+      "id": "ielts-2027-01-09",
+      "date": "2027-01-09",
+      "testId": "writing-3",
+      "module": "writing",
+      "minutes": 60,
+      "title": "IELTS Writing practice 3 again"
+    },
+    {
+      "id": "ielts-2027-01-10",
+      "date": "2027-01-10",
+      "testId": "speaking-3",
+      "module": "speaking",
+      "minutes": 14,
+      "title": "IELTS Speaking practice 3 again"
+    },
+    {
+      "id": "ielts-2027-01-11",
+      "date": "2027-01-11",
+      "testId": "listening-1",
+      "module": "listening",
+      "minutes": 30,
+      "title": "IELTS Listening practice 1 again"
+    },
+    {
+      "id": "ielts-2027-01-12",
+      "date": "2027-01-12",
+      "testId": "reading-1",
+      "module": "reading",
+      "minutes": 60,
+      "title": "IELTS Reading practice 1 again"
+    },
+    {
+      "id": "ielts-2027-01-13",
+      "date": "2027-01-13",
+      "testId": "writing-1",
+      "module": "writing",
+      "minutes": 60,
+      "title": "IELTS Writing practice 1 again"
+    },
+    {
+      "id": "ielts-2027-01-14",
+      "date": "2027-01-14",
+      "testId": "speaking-1",
+      "module": "speaking",
+      "minutes": 14,
+      "title": "IELTS Speaking practice 1 again"
+    },
+    {
+      "id": "ielts-2027-01-15",
+      "date": "2027-01-15",
+      "testId": "listening-2",
+      "module": "listening",
+      "minutes": 30,
+      "title": "IELTS Listening practice 2 again"
+    },
+    {
+      "id": "ielts-2027-01-16",
+      "date": "2027-01-16",
+      "testId": "reading-2",
+      "module": "reading",
+      "minutes": 60,
+      "title": "IELTS Reading practice 2 again"
+    },
+    {
+      "id": "ielts-2027-01-17",
+      "date": "2027-01-17",
+      "testId": "writing-2",
+      "module": "writing",
+      "minutes": 60,
+      "title": "IELTS Writing practice 2 again"
+    },
+    {
+      "id": "ielts-2027-01-18",
+      "date": "2027-01-18",
+      "testId": "speaking-2",
+      "module": "speaking",
+      "minutes": 14,
+      "title": "IELTS Speaking practice 2 again"
+    }
+  ]
+}

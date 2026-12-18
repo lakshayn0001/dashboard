@@ -82,7 +82,7 @@
           },
           "stream": {
             "type": "string",
-            "enum": ["cat", "ml", "ai-103", "germany", "job", "dsa", "health", "rest"],
+            "enum": ["cat", "ml", "ai-103", "germany", "job", "dsa", "health", "rest", "dmat", "ielts"],
             "description": "Category stream of this block"
           },
           "details": {

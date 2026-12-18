@@ -226,7 +226,7 @@
     <main class="flex-grow p-4 sm:p-8 space-y-10 max-w-7xl mx-auto w-full relative z-10">
 
       <!-- Sub-header Quick Controls Bar -->
-      <div class="flex flex-wrap items-center justify-between gap-3 p-3.5 rounded-2xl bg-white/80 backdrop-blur-md border border-stone-300/80 shadow-xs">
+      <div id="calendar-tools" class="flex flex-wrap items-center justify-between gap-3 p-3.5 rounded-2xl bg-white/80 backdrop-blur-md border border-stone-300/80 shadow-xs">
         <div class="flex items-center gap-2.5">
           <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-bold text-amber-900 bg-amber-100/90 border border-amber-300/80 shadow-2xs">
             <span class="w-2 h-2 rounded-full bg-amber-600 animate-pulse"></span>
@@ -248,7 +248,7 @@
       </div>
 
       <section id="section-day-calendar" aria-label="Date calendar">
-        <div id="day-calendar"></div>
+        <div id="day-calendar" data-mode="calendar"></div>
       </section>
 
     <!-- ========================================================================= -->

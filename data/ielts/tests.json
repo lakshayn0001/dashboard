@@ -1,0 +1,1892 @@
+{
+  "tests": [
+    {
+      "id": "listening-1",
+      "module": "listening",
+      "title": "Listening practice 1",
+      "minutes": 30,
+      "parts": [
+        {
+          "title": "Section 1 — A workshop booking",
+          "script": "Chris: Good morning, Harbour Arts Centre. This is Chris.\nMaya: Hello. I would like to book a class. My name is Maya Sen. That is S-E-N.\nChris: Which class, Maya?\nMaya: The Saturday wheel class.\nChris: That class starts at 10:15. The fee is 48 pounds, and the clay is included. The next open date is 14 March.\nMaya: My mobile is 07712 640 918.\nChris: The studio is at 18 Lark Street. The postcode is B16 4QT. Please bring an apron. We have tools, but please also bring a towel. The door locks at 10:25, so do not be late.",
+          "questions": [
+            {
+              "n": 1,
+              "type": "gap",
+              "prompt": "The caller's surname is ____.",
+              "accept": [
+                "Sen",
+                "Maya Sen"
+              ],
+              "why": "She spells Sen.",
+              "id": "listening-1-1"
+            },
+            {
+              "n": 2,
+              "type": "gap",
+              "prompt": "She wants the Saturday ____ class.",
+              "accept": [
+                "wheel"
+              ],
+              "why": "She asks for the Saturday wheel class.",
+              "id": "listening-1-2"
+            },
+            {
+              "n": 3,
+              "type": "gap",
+              "prompt": "The class starts at ____.",
+              "accept": [
+                "10:15",
+                "10.15"
+              ],
+              "why": "Chris says it starts at 10:15.",
+              "id": "listening-1-3"
+            },
+            {
+              "n": 4,
+              "type": "gap",
+              "prompt": "The fee is ____ pounds.",
+              "accept": [
+                "48"
+              ],
+              "why": "The fee is 48 pounds.",
+              "id": "listening-1-4"
+            },
+            {
+              "n": 5,
+              "type": "gap",
+              "prompt": "The next open date is ____ March.",
+              "accept": [
+                "14"
+              ],
+              "why": "The next open date is 14 March.",
+              "id": "listening-1-5"
+            },
+            {
+              "n": 6,
+              "type": "gap",
+              "prompt": "Her mobile number is ____.",
+              "accept": [
+                "07712 640 918",
+                "07712640918"
+              ],
+              "why": "She gives 07712 640 918.",
+              "id": "listening-1-6"
+            },
+            {
+              "n": 7,
+              "type": "gap",
+              "prompt": "The studio is at number ____ Lark Street.",
+              "accept": [
+                "18"
+              ],
+              "why": "The studio is at 18 Lark Street.",
+              "id": "listening-1-7"
+            },
+            {
+              "n": 8,
+              "type": "gap",
+              "prompt": "The postcode is ____.",
+              "accept": [
+                "B16 4QT",
+                "B164QT"
+              ],
+              "why": "The postcode is B16 4QT.",
+              "id": "listening-1-8"
+            },
+            {
+              "n": 9,
+              "type": "gap",
+              "prompt": "Learners must bring an ____.",
+              "accept": [
+                "apron"
+              ],
+              "why": "Chris says to bring an apron.",
+              "id": "listening-1-9"
+            },
+            {
+              "n": 10,
+              "type": "gap",
+              "prompt": "The door locks at ____.",
+              "accept": [
+                "10:25",
+                "10.25"
+              ],
+              "why": "The door locks at 10:25.",
+              "id": "listening-1-10"
+            }
+          ]
+        },
+        {
+          "title": "Section 2 — Reedwater Reserve",
+          "script": "Welcome to Reedwater Reserve. The reserve covers 90 hectares, and it opened to the public in 2004. Please stay on the gravel path. The boardwalk is closed today because two planks are loose. The hide on the east bank is open, and it faces the shallow pool. The tower hide takes groups of no more than 8, and you need a ticket from the hut. Tickets are free, but each ticket lasts one hour. Dogs are not allowed past the hut, even on a lead. The best month for migrant birds is September. Last September we counted 64 species in one day. Please do not use bread. Staff feed the ducks with grain at 3 pm.",
+          "questions": [
+            {
+              "n": 11,
+              "type": "gap",
+              "prompt": "The reserve covers ____ hectares.",
+              "accept": [
+                "90"
+              ],
+              "why": "It covers 90 hectares.",
+              "id": "listening-1-11"
+            },
+            {
+              "n": 12,
+              "type": "gap",
+              "prompt": "It opened to the public in ____.",
+              "accept": [
+                "2004"
+              ],
+              "why": "It opened in 2004.",
+              "id": "listening-1-12"
+            },
+            {
+              "n": 13,
+              "type": "choice",
+              "prompt": "What is closed today?",
+              "options": [
+                "The gravel path",
+                "The boardwalk",
+                "The east hide",
+                "The hut"
+              ],
+              "answer": "The boardwalk",
+              "why": "Two planks on the boardwalk are loose.",
+              "id": "listening-1-13"
+            },
+            {
+              "n": 14,
+              "type": "gap",
+              "prompt": "The east hide faces the shallow ____.",
+              "accept": [
+                "pool"
+              ],
+              "why": "It faces the shallow pool.",
+              "id": "listening-1-14"
+            },
+            {
+              "n": 15,
+              "type": "gap",
+              "prompt": "A tower-hide group can have no more than ____ people.",
+              "accept": [
+                "8",
+                "eight"
+              ],
+              "why": "The limit is 8.",
+              "id": "listening-1-15"
+            },
+            {
+              "n": 16,
+              "type": "gap",
+              "prompt": "A free ticket lasts one ____.",
+              "accept": [
+                "hour"
+              ],
+              "why": "Each ticket lasts one hour.",
+              "id": "listening-1-16"
+            },
+            {
+              "n": 17,
+              "type": "tfng",
+              "prompt": "Dogs may pass the hut if they are on a lead.",
+              "answer": "False",
+              "why": "Dogs are not allowed past the hut, even on a lead.",
+              "id": "listening-1-17"
+            },
+            {
+              "n": 18,
+              "type": "gap",
+              "prompt": "The best month for migrant birds is ____.",
+              "accept": [
+                "September"
+              ],
+              "why": "September is named.",
+              "id": "listening-1-18"
+            },
+            {
+              "n": 19,
+              "type": "gap",
+              "prompt": "Last September the count was ____ species in one day.",
+              "accept": [
+                "64"
+              ],
+              "why": "They counted 64 species.",
+              "id": "listening-1-19"
+            },
+            {
+              "n": 20,
+              "type": "gap",
+              "prompt": "Staff feed the ducks at ____ pm.",
+              "accept": [
+                "3",
+                "three"
+              ],
+              "why": "They feed them at 3 pm.",
+              "id": "listening-1-20"
+            }
+          ]
+        },
+        {
+          "title": "Section 3 — The number 12 bus",
+          "script": "Lina: Our field study is the number 12 bus. I counted delays on five weekday mornings.\nOwen: What counts as a delay?\nLina: Anything over 4 minutes. The worst morning was Wednesday, with a mean delay of 9 minutes. Thursday was the best, at 2 minutes, so Thursday is not late under our rule.\nOwen: How many buses did you count?\nLina: Twelve buses each morning, so the plan was 60 observations. I missed one bus on Friday, so the table has 59.\nOwen: What caused the delay?\nLina: The drivers blamed the roadworks on Hill Street, not the new timetable. The timetable changed in January, but the delays started in March, when the roadworks began.\nOwen: What should the poster include?\nLina: Keep the sample size and the Wednesday figure. Leave out the drivers' opinions. Dr Shah said opinions are not data unless we surveyed every driver, and we spoke to only 6.",
+          "questions": [
+            {
+              "n": 21,
+              "type": "gap",
+              "prompt": "The study follows bus number ____.",
+              "accept": [
+                "12"
+              ],
+              "why": "It is the number 12 bus.",
+              "id": "listening-1-21"
+            },
+            {
+              "n": 22,
+              "type": "gap",
+              "prompt": "A delay is anything over ____ minutes.",
+              "accept": [
+                "4",
+                "four"
+              ],
+              "why": "The rule is anything over 4 minutes.",
+              "id": "listening-1-22"
+            },
+            {
+              "n": 23,
+              "type": "gap",
+              "prompt": "The worst morning was ____.",
+              "accept": [
+                "Wednesday"
+              ],
+              "why": "Wednesday had the worst mean.",
+              "id": "listening-1-23"
+            },
+            {
+              "n": 24,
+              "type": "gap",
+              "prompt": "That morning the mean delay was ____ minutes.",
+              "accept": [
+                "9",
+                "nine"
+              ],
+              "why": "The Wednesday mean was 9 minutes.",
+              "id": "listening-1-24"
+            },
+            {
+              "n": 25,
+              "type": "gap",
+              "prompt": "Lina planned to observe ____ buses each morning.",
+              "accept": [
+                "12",
+                "twelve"
+              ],
+              "why": "Twelve buses each morning.",
+              "id": "listening-1-25"
+            },
+            {
+              "n": 26,
+              "type": "gap",
+              "prompt": "The table contains ____ observations.",
+              "accept": [
+                "59"
+              ],
+              "why": "She missed one of the 60, leaving 59.",
+              "id": "listening-1-26"
+            },
+            {
+              "n": 27,
+              "type": "gap",
+              "prompt": "Drivers blamed roadworks on ____ Street.",
+              "accept": [
+                "Hill"
+              ],
+              "why": "They blamed Hill Street.",
+              "id": "listening-1-27"
+            },
+            {
+              "n": 28,
+              "type": "gap",
+              "prompt": "The delays started in ____.",
+              "accept": [
+                "March"
+              ],
+              "why": "Delays started in March, when the roadworks began.",
+              "id": "listening-1-28"
+            },
+            {
+              "n": 29,
+              "type": "gap",
+              "prompt": "The timetable changed in ____.",
+              "accept": [
+                "January"
+              ],
+              "why": "The timetable changed in January.",
+              "id": "listening-1-29"
+            },
+            {
+              "n": 30,
+              "type": "gap",
+              "prompt": "They spoke to ____ drivers.",
+              "accept": [
+                "6",
+                "six"
+              ],
+              "why": "They spoke to only 6 drivers.",
+              "id": "listening-1-30"
+            }
+          ]
+        },
+        {
+          "title": "Section 4 — Mycelium packaging",
+          "script": "Today's lecture is on packaging grown from mycelium, the root network of a fungus. The process uses a strain called N17. The feedstock is chopped hemp, not plastic. Workers mix the hemp with flour and water, then inoculate it. The mix rests for 5 days in a mould. Growth stops when the piece is baked at 80 degrees Celsius for 2 hours. The finished panel weighs 18 percent of a plastic panel of the same size. In a compost trial, the pieces disappeared in 43 days. A rival starch film took 90 days in the same trial. The limit is water. After 24 hours of soaking, the panel loses about a third of its strength. The team lines boxes with a paper coat. They do not add a plastic film. The paper coat adds 4 grams to a standard box.",
+          "questions": [
+            {
+              "n": 31,
+              "type": "gap",
+              "prompt": "The strain is called ____.",
+              "accept": [
+                "N17"
+              ],
+              "why": "The strain is N17.",
+              "id": "listening-1-31"
+            },
+            {
+              "n": 32,
+              "type": "gap",
+              "prompt": "The feedstock is chopped ____.",
+              "accept": [
+                "hemp"
+              ],
+              "why": "The feedstock is chopped hemp.",
+              "id": "listening-1-32"
+            },
+            {
+              "n": 33,
+              "type": "gap",
+              "prompt": "The mix rests for ____ days.",
+              "accept": [
+                "5",
+                "five"
+              ],
+              "why": "It rests for 5 days.",
+              "id": "listening-1-33"
+            },
+            {
+              "n": 34,
+              "type": "gap",
+              "prompt": "The piece is baked at ____ degrees Celsius.",
+              "accept": [
+                "80"
+              ],
+              "why": "It is baked at 80 degrees.",
+              "id": "listening-1-34"
+            },
+            {
+              "n": 35,
+              "type": "gap",
+              "prompt": "Baking lasts ____ hours.",
+              "accept": [
+                "2",
+                "two"
+              ],
+              "why": "Baking lasts 2 hours.",
+              "id": "listening-1-35"
+            },
+            {
+              "n": 36,
+              "type": "gap",
+              "prompt": "The panel weighs ____ percent of a plastic panel.",
+              "accept": [
+                "18"
+              ],
+              "why": "It weighs 18 percent.",
+              "id": "listening-1-36"
+            },
+            {
+              "n": 37,
+              "type": "gap",
+              "prompt": "In compost the pieces disappeared in ____ days.",
+              "accept": [
+                "43"
+              ],
+              "why": "They disappeared in 43 days.",
+              "id": "listening-1-37"
+            },
+            {
+              "n": 38,
+              "type": "gap",
+              "prompt": "The starch film took ____ days.",
+              "accept": [
+                "90"
+              ],
+              "why": "The starch film took 90 days.",
+              "id": "listening-1-38"
+            },
+            {
+              "n": 39,
+              "type": "gap",
+              "prompt": "Soaking lasted ____ hours in the strength test.",
+              "accept": [
+                "24"
+              ],
+              "why": "The soak was 24 hours.",
+              "id": "listening-1-39"
+            },
+            {
+              "n": 40,
+              "type": "gap",
+              "prompt": "The paper coat adds ____ grams.",
+              "accept": [
+                "4",
+                "four"
+              ],
+              "why": "It adds 4 grams.",
+              "id": "listening-1-40"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "module": "listening",
+      "title": "Listening practice 2",
+      "minutes": 30,
+      "parts": [
+        {
+          "title": "Section 1 — A library card",
+          "script": "Librarian: City Library, membership desk.\nPriya: I need a card. My name is Priya Nair.\nLibrarian: The researcher card expires on 30 June. The fee is 15 pounds for the year.\nPriya: Can I reserve a desk?\nLibrarian: Desk 4 on level 2 is free this week. Your locker is number 22, and the pin is 4916.\nPriya: Where is the silent room?\nLibrarian: The silent floor is level 5. Bags must be under 30 centimetres or they stay in the locker. The desk must be cleared by 8 pm.",
+          "questions": [
+            {
+              "n": 1,
+              "type": "gap",
+              "prompt": "The caller's surname is ____.",
+              "accept": [
+                "Nair",
+                "Priya Nair"
+              ],
+              "why": "She gives the name Priya Nair.",
+              "id": "listening-2-1"
+            },
+            {
+              "n": 2,
+              "type": "gap",
+              "prompt": "The researcher card expires on 30 ____.",
+              "accept": [
+                "June"
+              ],
+              "why": "It expires on 30 June.",
+              "id": "listening-2-2"
+            },
+            {
+              "n": 3,
+              "type": "gap",
+              "prompt": "The yearly fee is ____ pounds.",
+              "accept": [
+                "15"
+              ],
+              "why": "The fee is 15 pounds.",
+              "id": "listening-2-3"
+            },
+            {
+              "n": 4,
+              "type": "gap",
+              "prompt": "The free desk is number ____.",
+              "accept": [
+                "4",
+                "four"
+              ],
+              "why": "Desk 4 is free.",
+              "id": "listening-2-4"
+            },
+            {
+              "n": 5,
+              "type": "gap",
+              "prompt": "That desk is on level ____.",
+              "accept": [
+                "2",
+                "two"
+              ],
+              "why": "It is on level 2.",
+              "id": "listening-2-5"
+            },
+            {
+              "n": 6,
+              "type": "gap",
+              "prompt": "The locker number is ____.",
+              "accept": [
+                "22"
+              ],
+              "why": "The locker is number 22.",
+              "id": "listening-2-6"
+            },
+            {
+              "n": 7,
+              "type": "gap",
+              "prompt": "The pin is ____.",
+              "accept": [
+                "4916"
+              ],
+              "why": "The pin is 4916.",
+              "id": "listening-2-7"
+            },
+            {
+              "n": 8,
+              "type": "gap",
+              "prompt": "The silent floor is level ____.",
+              "accept": [
+                "5",
+                "five"
+              ],
+              "why": "Level 5 is the silent floor.",
+              "id": "listening-2-8"
+            },
+            {
+              "n": 9,
+              "type": "gap",
+              "prompt": "Bags must be under ____ centimetres.",
+              "accept": [
+                "30"
+              ],
+              "why": "The limit is 30 centimetres.",
+              "id": "listening-2-9"
+            },
+            {
+              "n": 10,
+              "type": "gap",
+              "prompt": "The desk must be cleared by ____ pm.",
+              "accept": [
+                "8",
+                "eight"
+              ],
+              "why": "It must be cleared by 8 pm.",
+              "id": "listening-2-10"
+            }
+          ]
+        },
+        {
+          "title": "Section 2 — Museum of River Trade",
+          "script": "This is the noon talk at the Museum of River Trade. The guided tour starts at 11:30 and lasts 45 minutes. Please meet at the blue door, not at the ticket hall. Groups are limited to 15 people. We will skip the rope room today because the floor is being repaired. The last stop is the loading dock. You may take photographs, but not with flash. The cafe closes at 4:15. The gift shop takes 10 percent off posters today. The cloakroom is free.",
+          "questions": [
+            {
+              "n": 11,
+              "type": "gap",
+              "prompt": "The tour starts at ____.",
+              "accept": [
+                "11:30",
+                "11.30"
+              ],
+              "why": "It starts at 11:30.",
+              "id": "listening-2-11"
+            },
+            {
+              "n": 12,
+              "type": "gap",
+              "prompt": "The tour lasts ____ minutes.",
+              "accept": [
+                "45"
+              ],
+              "why": "It lasts 45 minutes.",
+              "id": "listening-2-12"
+            },
+            {
+              "n": 13,
+              "type": "gap",
+              "prompt": "Visitors meet at the ____ door.",
+              "accept": [
+                "blue"
+              ],
+              "why": "They meet at the blue door.",
+              "id": "listening-2-13"
+            },
+            {
+              "n": 14,
+              "type": "gap",
+              "prompt": "A group is limited to ____ people.",
+              "accept": [
+                "15"
+              ],
+              "why": "The limit is 15 people.",
+              "id": "listening-2-14"
+            },
+            {
+              "n": 15,
+              "type": "choice",
+              "prompt": "Which room is skipped today?",
+              "options": [
+                "The ticket hall",
+                "The rope room",
+                "The loading dock",
+                "The cafe"
+              ],
+              "answer": "The rope room",
+              "why": "The rope room floor is being repaired.",
+              "id": "listening-2-15"
+            },
+            {
+              "n": 16,
+              "type": "gap",
+              "prompt": "The last stop is the loading ____.",
+              "accept": [
+                "dock"
+              ],
+              "why": "The last stop is the loading dock.",
+              "id": "listening-2-16"
+            },
+            {
+              "n": 17,
+              "type": "tfng",
+              "prompt": "Flash photography is allowed.",
+              "answer": "False",
+              "why": "Photographs are allowed, but not with flash.",
+              "id": "listening-2-17"
+            },
+            {
+              "n": 18,
+              "type": "gap",
+              "prompt": "The cafe closes at ____.",
+              "accept": [
+                "4:15",
+                "4.15"
+              ],
+              "why": "The cafe closes at 4:15.",
+              "id": "listening-2-18"
+            },
+            {
+              "n": 19,
+              "type": "gap",
+              "prompt": "Posters are reduced by ____ percent today.",
+              "accept": [
+                "10",
+                "ten"
+              ],
+              "why": "The discount is 10 percent.",
+              "id": "listening-2-19"
+            },
+            {
+              "n": 20,
+              "type": "tfng",
+              "prompt": "The cloakroom charges a fee.",
+              "answer": "False",
+              "why": "The cloakroom is free.",
+              "id": "listening-2-20"
+            }
+          ]
+        },
+        {
+          "title": "Section 3 — A salinity plot",
+          "script": "Noah: The salinity on our plot rose from 2.1 to 3.4 in one season. I want to sample 8 points.\nAsha: At what depth?\nNoah: 20 centimetres. The control is the north strip, which we did not irrigate.\nAsha: Dr Menon wants the graph in black and white, and the draft by Friday. She also said we must not recommend a crop. We are missing rainfall because the gauge failed in week 3.\nNoah: Then the conclusion can describe the rise, and nothing more.",
+          "questions": [
+            {
+              "n": 21,
+              "type": "gap",
+              "prompt": "Salinity rose from 2.1 to ____.",
+              "accept": [
+                "3.4",
+                "3.4"
+              ],
+              "why": "It rose from 2.1 to 3.4.",
+              "id": "listening-2-21"
+            },
+            {
+              "n": 22,
+              "type": "gap",
+              "prompt": "Noah wants to sample ____ points.",
+              "accept": [
+                "8",
+                "eight"
+              ],
+              "why": "He wants 8 points.",
+              "id": "listening-2-22"
+            },
+            {
+              "n": 23,
+              "type": "gap",
+              "prompt": "The sample depth is ____ centimetres.",
+              "accept": [
+                "20"
+              ],
+              "why": "The depth is 20 centimetres.",
+              "id": "listening-2-23"
+            },
+            {
+              "n": 24,
+              "type": "gap",
+              "prompt": "The control plot is the ____ strip.",
+              "accept": [
+                "north"
+              ],
+              "why": "The control is the north strip.",
+              "id": "listening-2-24"
+            },
+            {
+              "n": 25,
+              "type": "tfng",
+              "prompt": "The control strip was irrigated.",
+              "answer": "False",
+              "why": "They did not irrigate the north strip.",
+              "id": "listening-2-25"
+            },
+            {
+              "n": 26,
+              "type": "choice",
+              "prompt": "How does Dr Menon want the graph?",
+              "options": [
+                "In colour",
+                "In black and white",
+                "As a photograph",
+                "On a poster"
+              ],
+              "answer": "In black and white",
+              "why": "She wants the graph in black and white.",
+              "id": "listening-2-26"
+            },
+            {
+              "n": 27,
+              "type": "gap",
+              "prompt": "The draft is due on ____.",
+              "accept": [
+                "Friday"
+              ],
+              "why": "The draft is due by Friday.",
+              "id": "listening-2-27"
+            },
+            {
+              "n": 28,
+              "type": "tfng",
+              "prompt": "The paper should recommend a crop.",
+              "answer": "False",
+              "why": "Dr Menon said they must not recommend a crop.",
+              "id": "listening-2-28"
+            },
+            {
+              "n": 29,
+              "type": "gap",
+              "prompt": "The rain gauge failed in week ____.",
+              "accept": [
+                "3",
+                "three"
+              ],
+              "why": "It failed in week 3.",
+              "id": "listening-2-29"
+            },
+            {
+              "n": 30,
+              "type": "tfng",
+              "prompt": "The conclusion can recommend a remedy.",
+              "answer": "False",
+              "why": "The conclusion can describe the rise, and nothing more.",
+              "id": "listening-2-30"
+            }
+          ]
+        },
+        {
+          "title": "Section 4 — Circadian office lighting",
+          "script": "This lecture is about circadian office lighting. In the trial the lamps were set to 4000 kelvin in the morning and to 3000 kelvin after 4 pm. The site was a call centre with 120 staff. Night-shift errors fell by 11 percent. Day-shift sick days did not change. Each lamp cost 60 pounds. The trial ran for 10 weeks. Workers were not told the hypothesis. The control was floor 3, which kept the old lamps. The author warns that the result may not transfer to hospitals, where staff already work under bright clinical lights.",
+          "questions": [
+            {
+              "n": 31,
+              "type": "gap",
+              "prompt": "Morning lamps were set to ____ kelvin.",
+              "accept": [
+                "4000"
+              ],
+              "why": "The morning setting was 4000 kelvin.",
+              "id": "listening-2-31"
+            },
+            {
+              "n": 32,
+              "type": "gap",
+              "prompt": "After 4 pm the setting was ____ kelvin.",
+              "accept": [
+                "3000"
+              ],
+              "why": "It changed to 3000 kelvin.",
+              "id": "listening-2-32"
+            },
+            {
+              "n": 33,
+              "type": "gap",
+              "prompt": "The call centre had ____ staff.",
+              "accept": [
+                "120"
+              ],
+              "why": "There were 120 staff.",
+              "id": "listening-2-33"
+            },
+            {
+              "n": 34,
+              "type": "gap",
+              "prompt": "Night-shift errors fell by ____ percent.",
+              "accept": [
+                "11"
+              ],
+              "why": "Errors fell by 11 percent.",
+              "id": "listening-2-34"
+            },
+            {
+              "n": 35,
+              "type": "tfng",
+              "prompt": "Day-shift sick days fell.",
+              "answer": "False",
+              "why": "Day-shift sick days did not change.",
+              "id": "listening-2-35"
+            },
+            {
+              "n": 36,
+              "type": "gap",
+              "prompt": "Each lamp cost ____ pounds.",
+              "accept": [
+                "60"
+              ],
+              "why": "Each lamp cost 60 pounds.",
+              "id": "listening-2-36"
+            },
+            {
+              "n": 37,
+              "type": "gap",
+              "prompt": "The trial lasted ____ weeks.",
+              "accept": [
+                "10",
+                "ten"
+              ],
+              "why": "It ran for 10 weeks.",
+              "id": "listening-2-37"
+            },
+            {
+              "n": 38,
+              "type": "tfng",
+              "prompt": "Workers were told the hypothesis.",
+              "answer": "False",
+              "why": "They were not told the hypothesis.",
+              "id": "listening-2-38"
+            },
+            {
+              "n": 39,
+              "type": "gap",
+              "prompt": "The control was floor ____.",
+              "accept": [
+                "3",
+                "three"
+              ],
+              "why": "Floor 3 kept the old lamps.",
+              "id": "listening-2-39"
+            },
+            {
+              "n": 40,
+              "type": "tfng",
+              "prompt": "The author says the same result should be assumed in hospitals.",
+              "answer": "False",
+              "why": "The author warns that it may not transfer to hospitals.",
+              "id": "listening-2-40"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-1",
+      "module": "reading",
+      "title": "Reading practice 1",
+      "minutes": 60,
+      "parts": [
+        {
+          "title": "Passage 1 — Meadows on the brick roofs",
+          "passage": "In the spring of 2019 the parks department of Alderport spread a soil made from crushed brick and compost across 1.2 hectares of flat municipal roofs. The seed was a local wildflower mix, not a turf blend. Contractors were told to water the roofs for six weeks and then stop. After that the only water was rain. Leena Voss, the parks director, wanted plants that could survive a dry August without a hose.\n\nA survey in June 2023 counted 46 flowering species. Bird's-foot trefoil and yarrow were the two most common. In June 2022 researchers had found 18 bumblebee nests in the roof cavities. The first summer, 2019, had produced only 3 nests. The insects were using gaps under the parapet, which the builders had left open on purpose.\n\nMaintenance is deliberately light. Twice a year, in September and again in late February, a crew cuts the plants to 8 centimetres and takes the clippings away. Voss says the removal is the whole point. Clippings left on a roof rot into a rich mulch, and coarse grasses then push the flowers out. A shopping mall on Harbour Road copied the seed mix in 2020 but left its clippings in place. By 2022 that roof held 11 flowering species, and most of the cover was rye grass.\n\nThe energy office measured heat on one July afternoon in 2022. The meadow surface was 14 degrees Celsius cooler than a bare bitumen roof on the same street. Offices directly under the meadow used 9 percent less electricity for cooling in July 2022 than in July 2018, the last full summer before planting. The office has refused to call that single comparison a climate trend. It has, however, approved funding for a further 4 hectares, to be planted by 2027.\n\nThe trial has one written restriction. After seeds from a Pier Street roof blew into a hospital's ventilation intakes, the hospital removed its meadow and asked for a rule. The city guide now requires a gravel strip 2 metres wide between any meadow and an air intake. Voss added the rule without argument. She does dispute a newspaper claim that the roofs attract rats. Traps checked every month for a year caught mice on two occasions and never caught a rat.",
+          "questions": [
+            {
+              "n": 1,
+              "type": "tfng",
+              "prompt": "Contractors watered the new roofs for six weeks.",
+              "answer": "True",
+              "why": "They were told to water for six weeks and then stop.",
+              "id": "reading-1-1"
+            },
+            {
+              "n": 2,
+              "type": "tfng",
+              "prompt": "The wildflower seed was brought from another country.",
+              "answer": "False",
+              "why": "The seed was a local wildflower mix.",
+              "id": "reading-1-2"
+            },
+            {
+              "n": 3,
+              "type": "gap",
+              "prompt": "A survey in June 2023 counted ____ flowering species.",
+              "accept": [
+                "46"
+              ],
+              "why": "The June 2023 survey counted 46 flowering species.",
+              "id": "reading-1-3"
+            },
+            {
+              "n": 4,
+              "type": "gap",
+              "prompt": "The two most common plants were bird's-foot trefoil and ____.",
+              "accept": [
+                "yarrow"
+              ],
+              "why": "Yarrow is named with bird's-foot trefoil.",
+              "id": "reading-1-4"
+            },
+            {
+              "n": 5,
+              "type": "gap",
+              "prompt": "Researchers found ____ bumblebee nests in June 2022.",
+              "accept": [
+                "18"
+              ],
+              "why": "June 2022 produced 18 nests. The figure 3 belongs to 2019.",
+              "id": "reading-1-5"
+            },
+            {
+              "n": 6,
+              "type": "tfng",
+              "prompt": "The gaps under the parapet were left open on purpose.",
+              "answer": "True",
+              "why": "The builders left the gaps open on purpose.",
+              "id": "reading-1-6"
+            },
+            {
+              "n": 7,
+              "type": "gap",
+              "prompt": "The crew cuts the plants down to ____ centimetres.",
+              "accept": [
+                "8"
+              ],
+              "why": "The cut is to 8 centimetres.",
+              "id": "reading-1-7"
+            },
+            {
+              "n": 8,
+              "type": "tfng",
+              "prompt": "The Harbour Road mall removed its clippings.",
+              "answer": "False",
+              "why": "The mall left the clippings in place.",
+              "id": "reading-1-8"
+            },
+            {
+              "n": 9,
+              "type": "gap",
+              "prompt": "By 2022 the mall roof had ____ flowering species.",
+              "accept": [
+                "11"
+              ],
+              "why": "The mall roof held 11 flowering species.",
+              "id": "reading-1-9"
+            },
+            {
+              "n": 10,
+              "type": "gap",
+              "prompt": "The meadow was ____ degrees cooler than bare bitumen.",
+              "accept": [
+                "14"
+              ],
+              "why": "It was 14 degrees Celsius cooler.",
+              "id": "reading-1-10"
+            },
+            {
+              "n": 11,
+              "type": "tfng",
+              "prompt": "The energy office calls the July comparison a climate trend.",
+              "answer": "False",
+              "why": "It refused to call that single comparison a climate trend.",
+              "id": "reading-1-11"
+            },
+            {
+              "n": 12,
+              "type": "gap",
+              "prompt": "Funding covers a further ____ hectares.",
+              "accept": [
+                "4"
+              ],
+              "why": "A further 4 hectares are to be planted by 2027.",
+              "id": "reading-1-12"
+            },
+            {
+              "n": 13,
+              "type": "tfng",
+              "prompt": "The traps caught rats more often than mice.",
+              "answer": "False",
+              "why": "Mice were caught twice and rats were never caught.",
+              "id": "reading-1-13"
+            }
+          ]
+        },
+        {
+          "title": "Passage 2 — Glass from the beech woods",
+          "passage": "A\nIn the 14th century the glassmakers of the Kolm hills worked in the forest, not in the town. Beech wood was the fuel, and the nearest town, Orlan, taxed charcoal if it crossed the gate. A furnace stayed in one clearing for about five years, until the local beech within a morning's walk was gone. The crew then moved the clay bricks and left the ash.\n\nB\nThe glass itself was a potash glass. Workers soaked beech ash in water, boiled the liquid, and mixed the residue with river sand. The sand came from a bend called White Bar, 3 kilometres downstream. A batch used 2 parts sand to 1 part ash residue. Colour depended on the sand. White Bar sand made a pale green. Sand taken from the mill race, which the crew tried in 1362, made a brown glass they could not sell.\n\nC\nThe main product was flat glass for monastery windows, cut into diamonds about 12 centimetres across. A second, smaller line was bottles for the abbey infirmary. Those bottles were not sold in the market. The account book for 1364 lists 800 window pieces and 40 bottles. Only the window pieces have a price, 3 pence each.\n\nD\nThe move every five years annoyed the abbot, who wanted a permanent workshop inside the monastery. He offered a stone shed and a yearly cart of beech from the abbey's own wood. The glassmakers refused. Their letter, copied into the abbey register, says a town furnace would need mineral coal, and they did not know how to fire it. The letter does not mention wages.\n\nE\nBy 1400 the Kolm furnaces had stopped. A tax note from Orlan says the last crew left in the autumn of 1398. The clearings grew back. A soil study in 2016 found elevated potash in 7 of the 9 clearings named in the register, and none in two clearings that the register only mentions as camps.",
+          "questions": [
+            {
+              "n": 14,
+              "type": "choice",
+              "prompt": "Heading for paragraph A",
+              "options": [
+                "Why the furnace kept moving",
+                "How the glass was mixed",
+                "What the workshop made",
+                "An offer the glassmakers declined",
+                "What remains in the soil",
+                "The price of bottles in the market",
+                "A school for new glassmakers"
+              ],
+              "answer": "Why the furnace kept moving",
+              "why": "The furnace moved when the nearby beech was gone.",
+              "id": "reading-1-14"
+            },
+            {
+              "n": 15,
+              "type": "choice",
+              "prompt": "Heading for paragraph B",
+              "options": [
+                "Why the furnace kept moving",
+                "How the glass was mixed",
+                "What the workshop made",
+                "An offer the glassmakers declined",
+                "What remains in the soil",
+                "The price of bottles in the market",
+                "A school for new glassmakers"
+              ],
+              "answer": "How the glass was mixed",
+              "why": "Paragraph B gives the sand, the ash, and the mix.",
+              "id": "reading-1-15"
+            },
+            {
+              "n": 16,
+              "type": "choice",
+              "prompt": "Heading for paragraph C",
+              "options": [
+                "Why the furnace kept moving",
+                "How the glass was mixed",
+                "What the workshop made",
+                "An offer the glassmakers declined",
+                "What remains in the soil",
+                "The price of bottles in the market",
+                "A school for new glassmakers"
+              ],
+              "answer": "What the workshop made",
+              "why": "It made window pieces and infirmary bottles.",
+              "id": "reading-1-16"
+            },
+            {
+              "n": 17,
+              "type": "choice",
+              "prompt": "Heading for paragraph D",
+              "options": [
+                "Why the furnace kept moving",
+                "How the glass was mixed",
+                "What the workshop made",
+                "An offer the glassmakers declined",
+                "What remains in the soil",
+                "The price of bottles in the market",
+                "A school for new glassmakers"
+              ],
+              "answer": "An offer the glassmakers declined",
+              "why": "The abbot offered a shed and wood. They refused.",
+              "id": "reading-1-17"
+            },
+            {
+              "n": 18,
+              "type": "choice",
+              "prompt": "Heading for paragraph E",
+              "options": [
+                "Why the furnace kept moving",
+                "How the glass was mixed",
+                "What the workshop made",
+                "An offer the glassmakers declined",
+                "What remains in the soil",
+                "The price of bottles in the market",
+                "A school for new glassmakers"
+              ],
+              "answer": "What remains in the soil",
+              "why": "The 2016 study found potash in old clearings.",
+              "id": "reading-1-18"
+            },
+            {
+              "n": 19,
+              "type": "gap",
+              "prompt": "Charcoal was taxed at the gate of ____.",
+              "accept": [
+                "Orlan"
+              ],
+              "why": "Orlan taxed charcoal that crossed the gate.",
+              "id": "reading-1-19"
+            },
+            {
+              "n": 20,
+              "type": "gap",
+              "prompt": "A furnace usually stayed for about ____ years.",
+              "accept": [
+                "5",
+                "five"
+              ],
+              "why": "A furnace stayed for about five years.",
+              "id": "reading-1-20"
+            },
+            {
+              "n": 21,
+              "type": "gap",
+              "prompt": "White Bar is ____ kilometres downstream.",
+              "accept": [
+                "3",
+                "three"
+              ],
+              "why": "White Bar is 3 kilometres downstream.",
+              "id": "reading-1-21"
+            },
+            {
+              "n": 22,
+              "type": "gap",
+              "prompt": "Each batch used 2 parts sand to ____ part ash residue.",
+              "accept": [
+                "1",
+                "one"
+              ],
+              "why": "The mix was 2 parts sand to 1 part ash residue.",
+              "id": "reading-1-22"
+            },
+            {
+              "n": 23,
+              "type": "tfng",
+              "prompt": "Glass made from mill-race sand sold well.",
+              "answer": "False",
+              "why": "That brown glass could not be sold.",
+              "id": "reading-1-23"
+            },
+            {
+              "n": 24,
+              "type": "gap",
+              "prompt": "Window pieces were about ____ centimetres across.",
+              "accept": [
+                "12"
+              ],
+              "why": "They were about 12 centimetres across.",
+              "id": "reading-1-24"
+            },
+            {
+              "n": 25,
+              "type": "gap",
+              "prompt": "The 1364 book lists ____ bottles.",
+              "accept": [
+                "40"
+              ],
+              "why": "It lists 40 bottles and 800 window pieces.",
+              "id": "reading-1-25"
+            },
+            {
+              "n": 26,
+              "type": "tfng",
+              "prompt": "The copied letter discusses wages.",
+              "answer": "False",
+              "why": "The letter does not mention wages.",
+              "id": "reading-1-26"
+            }
+          ]
+        },
+        {
+          "title": "Passage 3 — Rehearsal and the picture test",
+          "passage": "Dr Anil Shah's group at Northbridge University asked 60 students to look at 24 photographs of ordinary objects. The students were split into three groups of 20. Group A slept for 90 minutes after the viewing. Group B stayed awake and played a silent card game. Group C wrote a description of each object before leaving. Everyone returned 48 hours later for a recognition test.\n\nGroup A recognised 19 of the 24 objects on average. Group B recognised 11. Group C recognised 16. Shah expected Group C to score highest, because the students had named the objects. The result went the other way. He suggests the nap protected the memory, and the writing task replaced the picture with a sentence. The paper does not claim that a nap creates the memory. It claims the nap reduced forgetting.\n\nThe recognition test used the original 24 photographs mixed with 24 new ones. A correct response was saying old to an old picture or new to a new one. Students who called everything old could score no higher than 24 out of 48, and none of the published averages are that low. The lowest average, Group B, was 11 old pictures plus, the paper says, correct rejection of 15 new pictures. The paper does not give the false-alarm count for Groups A and C.\n\nSleep was measured with a headband, not a laboratory electroencephalogram. Shah notes this as a limit. Two students in Group A reported that they did not sleep. Their scores were kept in the average. The paper does not say what those two scores were. A follow-up with 120 students is planned for the next winter term, using laboratory equipment. Funding for that follow-up is described as applied for, not awarded.",
+          "questions": [
+            {
+              "n": 27,
+              "type": "gap",
+              "prompt": "The study involved ____ students.",
+              "accept": [
+                "60"
+              ],
+              "why": "The group asked 60 students.",
+              "id": "reading-1-27"
+            },
+            {
+              "n": 28,
+              "type": "gap",
+              "prompt": "Each group contained ____ students.",
+              "accept": [
+                "20"
+              ],
+              "why": "There were three groups of 20.",
+              "id": "reading-1-28"
+            },
+            {
+              "n": 29,
+              "type": "gap",
+              "prompt": "They viewed ____ photographs.",
+              "accept": [
+                "24"
+              ],
+              "why": "They looked at 24 photographs.",
+              "id": "reading-1-29"
+            },
+            {
+              "n": 30,
+              "type": "gap",
+              "prompt": "Group A slept for ____ minutes.",
+              "accept": [
+                "90"
+              ],
+              "why": "Group A slept for 90 minutes.",
+              "id": "reading-1-30"
+            },
+            {
+              "n": 31,
+              "type": "tfng",
+              "prompt": "Group B listened to music during the card game.",
+              "answer": "False",
+              "why": "The card game was silent.",
+              "id": "reading-1-31"
+            },
+            {
+              "n": 32,
+              "type": "gap",
+              "prompt": "The recognition test was ____ hours later.",
+              "accept": [
+                "48"
+              ],
+              "why": "They returned 48 hours later.",
+              "id": "reading-1-32"
+            },
+            {
+              "n": 33,
+              "type": "gap",
+              "prompt": "Group A recognised ____ objects on average.",
+              "accept": [
+                "19"
+              ],
+              "why": "Group A recognised 19.",
+              "id": "reading-1-33"
+            },
+            {
+              "n": 34,
+              "type": "gap",
+              "prompt": "Group B recognised ____ objects on average.",
+              "accept": [
+                "11"
+              ],
+              "why": "Group B recognised 11.",
+              "id": "reading-1-34"
+            },
+            {
+              "n": 35,
+              "type": "gap",
+              "prompt": "Group C recognised ____ objects on average.",
+              "accept": [
+                "16"
+              ],
+              "why": "Group C recognised 16.",
+              "id": "reading-1-35"
+            },
+            {
+              "n": 36,
+              "type": "tfng",
+              "prompt": "Shah expected Group C to score highest.",
+              "answer": "True",
+              "why": "He expected the naming group to score highest.",
+              "id": "reading-1-36"
+            },
+            {
+              "n": 37,
+              "type": "tfng",
+              "prompt": "The paper claims that a nap creates a memory.",
+              "answer": "False",
+              "why": "It claims the nap reduced forgetting.",
+              "id": "reading-1-37"
+            },
+            {
+              "n": 38,
+              "type": "tfng",
+              "prompt": "Group B correctly rejected 15 new pictures.",
+              "answer": "True",
+              "why": "The paper states that figure.",
+              "id": "reading-1-38"
+            },
+            {
+              "n": 39,
+              "type": "tfng",
+              "prompt": "Students who did not sleep were removed from the average.",
+              "answer": "False",
+              "why": "Their scores were kept.",
+              "id": "reading-1-39"
+            },
+            {
+              "n": 40,
+              "type": "tfng",
+              "prompt": "The passage names the photographs the follow-up will use.",
+              "answer": "Not given",
+              "why": "It names the equipment and the number of students, not the photographs.",
+              "id": "reading-1-40"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-2",
+      "module": "reading",
+      "title": "Reading practice 2",
+      "minutes": 60,
+      "parts": [
+        {
+          "title": "Passage 1 — The Kest seed vault",
+          "passage": "The Kest seed vault sits in a hillside above the port of Marea. It opened in 2008 with a target of 250,000 samples. By the end of 2024 the shelves held 186,000 samples from 71 countries. Each sample is about 500 seeds, dried to 5 percent moisture and sealed in a foil packet. The packets are stored at minus 18 degrees Celsius.\n\nDepositors do not give up ownership. A government or a gene bank can ask for its own packet back, and the vault has released material three times. The first release, in 2016, returned 128 packets of wheat to a collection that had lost its cooling plant. The second, in 2019, was 40 packets of barley after a flood. The third, in 2023, was 15 packets of millet requested for a breeding trial. No packet has been released for sale.\n\nThe building has two generators and a third connection to a wind turbine on the ridge. In the storm of March 2021 the turbine stopped for 36 hours. The generators ran, and the temperature in the seed hall rose by only 1 degree. A report published the next year said the hall can stay below minus 10 degrees for 14 days with no power at all, because the rock around it is cold. That figure is a calculation, not a test the staff have run.\n\nStaff reject the idea that the vault is a complete copy of the world's crops. Crops that are planted from tubers, such as potato and cassava, are not stored here. Those collections stay in field gene banks. The vault also refuses samples that arrive above 8 percent moisture. In 2022 it sent back 22 shipments for that reason.",
+          "questions": [
+            {
+              "n": 1,
+              "type": "gap",
+              "prompt": "The opening target was ____ samples.",
+              "accept": [
+                "250000",
+                "250,000"
+              ],
+              "why": "The target was 250,000 samples.",
+              "id": "reading-2-1"
+            },
+            {
+              "n": 2,
+              "type": "gap",
+              "prompt": "At the end of 2024 the vault held ____ samples.",
+              "accept": [
+                "186000",
+                "186,000"
+              ],
+              "why": "It held 186,000 samples.",
+              "id": "reading-2-2"
+            },
+            {
+              "n": 3,
+              "type": "gap",
+              "prompt": "Samples came from ____ countries.",
+              "accept": [
+                "71"
+              ],
+              "why": "They came from 71 countries.",
+              "id": "reading-2-3"
+            },
+            {
+              "n": 4,
+              "type": "gap",
+              "prompt": "Each packet contains about ____ seeds.",
+              "accept": [
+                "500"
+              ],
+              "why": "Each sample is about 500 seeds.",
+              "id": "reading-2-4"
+            },
+            {
+              "n": 5,
+              "type": "gap",
+              "prompt": "Seeds are dried to ____ percent moisture.",
+              "accept": [
+                "5",
+                "five"
+              ],
+              "why": "They are dried to 5 percent moisture.",
+              "id": "reading-2-5"
+            },
+            {
+              "n": 6,
+              "type": "gap",
+              "prompt": "Packets are stored at minus ____ degrees Celsius.",
+              "accept": [
+                "18"
+              ],
+              "why": "The temperature is minus 18.",
+              "id": "reading-2-6"
+            },
+            {
+              "n": 7,
+              "type": "tfng",
+              "prompt": "Depositors give up ownership of a packet.",
+              "answer": "False",
+              "why": "Depositors do not give up ownership.",
+              "id": "reading-2-7"
+            },
+            {
+              "n": 8,
+              "type": "gap",
+              "prompt": "The 2016 release returned ____ packets of wheat.",
+              "accept": [
+                "128"
+              ],
+              "why": "It returned 128 packets.",
+              "id": "reading-2-8"
+            },
+            {
+              "n": 9,
+              "type": "gap",
+              "prompt": "The 2023 release was ____ packets of millet.",
+              "accept": [
+                "15"
+              ],
+              "why": "It was 15 packets of millet.",
+              "id": "reading-2-9"
+            },
+            {
+              "n": 10,
+              "type": "tfng",
+              "prompt": "Packets have been released for sale.",
+              "answer": "False",
+              "why": "No packet has been released for sale.",
+              "id": "reading-2-10"
+            },
+            {
+              "n": 11,
+              "type": "gap",
+              "prompt": "In March 2021 the turbine stopped for ____ hours.",
+              "accept": [
+                "36"
+              ],
+              "why": "It stopped for 36 hours.",
+              "id": "reading-2-11"
+            },
+            {
+              "n": 12,
+              "type": "tfng",
+              "prompt": "Staff switched the power off for 14 days as a test.",
+              "answer": "False",
+              "why": "The 14-day figure is a calculation, not a test they have run.",
+              "id": "reading-2-12"
+            },
+            {
+              "n": 13,
+              "type": "tfng",
+              "prompt": "Potato and cassava are kept in this vault.",
+              "answer": "False",
+              "why": "Tuber crops stay in field gene banks.",
+              "id": "reading-2-13"
+            }
+          ]
+        },
+        {
+          "title": "Passage 2 — Courtyards in Old Qilat",
+          "passage": "A\nThe courtyard houses of Old Qilat were built for a short summer monsoon, not to keep rain out all year. Rain falls in a burst of about six weeks. The rest of the year is dry and bright. A typical house from the 18th century puts the rooms around an open court of roughly 40 square metres.\n\nB\nThe court floor is not flat. It slopes 2 centimetres in each metre towards a stone grate. Under the grate a cistern holds about 12,000 litres. Families drew that water for washing, not for drinking. Drinking water came from a public well at the end of the lane.\n\nC\nAbove the cistern, the walls are thick mud brick, near 70 centimetres. The outer face is limewash, renewed every April before the heat. A municipal order of 1924 told owners to replace mud brick with fired brick. Few did. Fired brick was taxed by the cartload, and the order was withdrawn in 1927.\n\nD\nWind enters through a scoop on the roof called a badgir. In Qilat the scoop faces the sea breeze, which comes from the west. Measured on one afternoon in 2018, air at the base of a working scoop was 6 degrees cooler than air in the lane. A blocked scoop in the next house gave no difference at all.\n\nE\nSince 2015 a repair cooperative has restored 19 houses. The cooperative will not fit air conditioners. Owners who want a machine are asked to leave the program. Three owners did leave, in 2019. The cooperative's annual report does not give the cost of a restoration. It does say that each cistern is cleaned, and that 4 of the 19 cisterns had to be rebuilt rather than repaired.",
+          "questions": [
+            {
+              "n": 14,
+              "type": "choice",
+              "prompt": "Heading for paragraph A",
+              "options": [
+                "A house shaped by a short rainy season",
+                "How rain reaches the cistern",
+                "A building order that did not last",
+                "What the wind scoop changes",
+                "The limits of the repair program",
+                "Why the rooms face the lane",
+                "How families paid the brick tax"
+              ],
+              "answer": "A house shaped by a short rainy season",
+              "why": "Paragraph A describes houses built for a six-week monsoon.",
+              "id": "reading-2-14"
+            },
+            {
+              "n": 15,
+              "type": "choice",
+              "prompt": "Heading for paragraph B",
+              "options": [
+                "A house shaped by a short rainy season",
+                "How rain reaches the cistern",
+                "A building order that did not last",
+                "What the wind scoop changes",
+                "The limits of the repair program",
+                "Why the rooms face the lane",
+                "How families paid the brick tax"
+              ],
+              "answer": "How rain reaches the cistern",
+              "why": "The floor slopes to a grate and a cistern.",
+              "id": "reading-2-15"
+            },
+            {
+              "n": 16,
+              "type": "choice",
+              "prompt": "Heading for paragraph C",
+              "options": [
+                "A house shaped by a short rainy season",
+                "How rain reaches the cistern",
+                "A building order that did not last",
+                "What the wind scoop changes",
+                "The limits of the repair program",
+                "Why the rooms face the lane",
+                "How families paid the brick tax"
+              ],
+              "answer": "A building order that did not last",
+              "why": "The 1924 order was withdrawn in 1927.",
+              "id": "reading-2-16"
+            },
+            {
+              "n": 17,
+              "type": "choice",
+              "prompt": "Heading for paragraph D",
+              "options": [
+                "A house shaped by a short rainy season",
+                "How rain reaches the cistern",
+                "A building order that did not last",
+                "What the wind scoop changes",
+                "The limits of the repair program",
+                "Why the rooms face the lane",
+                "How families paid the brick tax"
+              ],
+              "answer": "What the wind scoop changes",
+              "why": "A working scoop made the air 6 degrees cooler.",
+              "id": "reading-2-17"
+            },
+            {
+              "n": 18,
+              "type": "choice",
+              "prompt": "Heading for paragraph E",
+              "options": [
+                "A house shaped by a short rainy season",
+                "How rain reaches the cistern",
+                "A building order that did not last",
+                "What the wind scoop changes",
+                "The limits of the repair program",
+                "Why the rooms face the lane",
+                "How families paid the brick tax"
+              ],
+              "answer": "The limits of the repair program",
+              "why": "The cooperative refuses air conditioners and does not publish the cost.",
+              "id": "reading-2-18"
+            },
+            {
+              "n": 19,
+              "type": "gap",
+              "prompt": "A typical court is about ____ square metres.",
+              "accept": [
+                "40"
+              ],
+              "why": "The court is roughly 40 square metres.",
+              "id": "reading-2-19"
+            },
+            {
+              "n": 20,
+              "type": "gap",
+              "prompt": "The floor slopes ____ centimetres in each metre.",
+              "accept": [
+                "2",
+                "two"
+              ],
+              "why": "It slopes 2 centimetres in each metre.",
+              "id": "reading-2-20"
+            },
+            {
+              "n": 21,
+              "type": "gap",
+              "prompt": "The cistern holds about ____ litres.",
+              "accept": [
+                "12000",
+                "12,000"
+              ],
+              "why": "It holds about 12,000 litres.",
+              "id": "reading-2-21"
+            },
+            {
+              "n": 22,
+              "type": "tfng",
+              "prompt": "Families drank the water from the cistern.",
+              "answer": "False",
+              "why": "They used it for washing. Drinking water came from a well.",
+              "id": "reading-2-22"
+            },
+            {
+              "n": 23,
+              "type": "gap",
+              "prompt": "The mud-brick walls are about ____ centimetres thick.",
+              "accept": [
+                "70"
+              ],
+              "why": "The walls are near 70 centimetres.",
+              "id": "reading-2-23"
+            },
+            {
+              "n": 24,
+              "type": "tfng",
+              "prompt": "The 1924 brick order is still in force.",
+              "answer": "False",
+              "why": "It was withdrawn in 1927.",
+              "id": "reading-2-24"
+            },
+            {
+              "n": 25,
+              "type": "gap",
+              "prompt": "The sea breeze comes from the ____.",
+              "accept": [
+                "west"
+              ],
+              "why": "The scoop faces the sea breeze from the west.",
+              "id": "reading-2-25"
+            },
+            {
+              "n": 26,
+              "type": "gap",
+              "prompt": "The cooperative has restored ____ houses.",
+              "accept": [
+                "19"
+              ],
+              "why": "It has restored 19 houses since 2015.",
+              "id": "reading-2-26"
+            }
+          ]
+        },
+        {
+          "title": "Passage 3 — Portuguese under cafeteria noise",
+          "passage": "A laboratory in Lisbon compared two groups of adults who had learned Portuguese after the age of 12. Group One, 35 people, used Portuguese at work every day. Group Two, 35 people, used it only on holiday, for about three weeks a year. Both groups took a listening test of 50 short sentences in a noisy cafeteria recording. The sentences were new to everyone.\n\nGroup One scored 42 out of 50. Group Two scored 27. The gap was not explained by age or by years spent in school. Those two figures were similar across the groups. The paper's authors, Marta Leal and Hugo Pires, argue that daily use keeps the sound system available under noise. They do not argue that holiday use is useless. Group Two still beat a third group of 20 beginners, who scored 14.\n\nThe beginners had been studying for one semester. They were included only as a floor, and their scores are not in the main statistical test. That test looked at Group One and Group Two alone. It found the difference reliable. The paper gives no separate score for men and women. Leal and Pires say the sample is too small for that split.\n\nOne limit is the recording. It was made in a single cafeteria at lunch, with plates and voices. A station platform might be harder, and the paper says so. A second test, six months later, was completed by 30 people from Group One and 22 from Group Two. Group One's mean stayed at 42. Group Two rose from 27 to 31. The authors treat that rise as small. They had asked Group Two to take no extra class during the six months, and they report that the instruction was followed.",
+          "questions": [
+            {
+              "n": 27,
+              "type": "gap",
+              "prompt": "Group One contained ____ people.",
+              "accept": [
+                "35"
+              ],
+              "why": "Both main groups had 35 people.",
+              "id": "reading-2-27"
+            },
+            {
+              "n": 28,
+              "type": "gap",
+              "prompt": "Group Two used Portuguese for about ____ weeks a year.",
+              "accept": [
+                "3",
+                "three"
+              ],
+              "why": "Holiday use was about three weeks a year.",
+              "id": "reading-2-28"
+            },
+            {
+              "n": 29,
+              "type": "gap",
+              "prompt": "The listening test had ____ sentences.",
+              "accept": [
+                "50"
+              ],
+              "why": "The test had 50 short sentences.",
+              "id": "reading-2-29"
+            },
+            {
+              "n": 30,
+              "type": "gap",
+              "prompt": "Group One scored ____ out of 50.",
+              "accept": [
+                "42"
+              ],
+              "why": "Group One scored 42.",
+              "id": "reading-2-30"
+            },
+            {
+              "n": 31,
+              "type": "gap",
+              "prompt": "Group Two scored ____ out of 50.",
+              "accept": [
+                "27"
+              ],
+              "why": "Group Two scored 27 on the first test.",
+              "id": "reading-2-31"
+            },
+            {
+              "n": 32,
+              "type": "tfng",
+              "prompt": "Age explained the gap between Group One and Group Two.",
+              "answer": "False",
+              "why": "The gap was not explained by age or years in school.",
+              "id": "reading-2-32"
+            },
+            {
+              "n": 33,
+              "type": "gap",
+              "prompt": "The beginners scored ____.",
+              "accept": [
+                "14"
+              ],
+              "why": "The beginners scored 14.",
+              "id": "reading-2-33"
+            },
+            {
+              "n": 34,
+              "type": "gap",
+              "prompt": "There were ____ beginners.",
+              "accept": [
+                "20"
+              ],
+              "why": "The third group had 20 beginners.",
+              "id": "reading-2-34"
+            },
+            {
+              "n": 35,
+              "type": "tfng",
+              "prompt": "Beginners were included in the main statistical test.",
+              "answer": "False",
+              "why": "Their scores are not in the main test.",
+              "id": "reading-2-35"
+            },
+            {
+              "n": 36,
+              "type": "tfng",
+              "prompt": "The paper gives separate scores for men and women.",
+              "answer": "False",
+              "why": "It gives no separate score and says the sample is too small.",
+              "id": "reading-2-36"
+            },
+            {
+              "n": 37,
+              "type": "tfng",
+              "prompt": "The recording was made in one cafeteria.",
+              "answer": "True",
+              "why": "It was made in a single cafeteria at lunch.",
+              "id": "reading-2-37"
+            },
+            {
+              "n": 38,
+              "type": "gap",
+              "prompt": "The second test included ____ people from Group One.",
+              "accept": [
+                "30"
+              ],
+              "why": "30 people from Group One returned.",
+              "id": "reading-2-38"
+            },
+            {
+              "n": 39,
+              "type": "gap",
+              "prompt": "The second test included ____ people from Group Two.",
+              "accept": [
+                "22"
+              ],
+              "why": "22 people from Group Two returned.",
+              "id": "reading-2-39"
+            },
+            {
+              "n": 40,
+              "type": "gap",
+              "prompt": "Group Two's second mean was ____.",
+              "accept": [
+                "31"
+              ],
+              "why": "Group Two rose from 27 to 31.",
+              "id": "reading-2-40"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing-1",
+      "module": "writing",
+      "title": "Writing practice 1",
+      "minutes": 60,
+      "task1": {
+        "minWords": 150,
+        "prompt": "The table shows metro journeys per weekday, in millions, in two cities. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+        "data": "City | 2015 | 2019 | 2024\nNerol | 1.2 | 1.8 | 2.6\nHalden | 2.4 | 2.2 | 1.9"
+      },
+      "task2": {
+        "minWords": 250,
+        "prompt": "Some people think universities should spend more on vocational courses than on research. To what extent do you agree or disagree? Give reasons and examples. Write at least 250 words."
+      }
+    },
+    {
+      "id": "writing-2",
+      "module": "writing",
+      "title": "Writing practice 2",
+      "minutes": 60,
+      "task1": {
+        "minWords": 150,
+        "prompt": "The diagram describes how a small coastal plant makes drinking water from seawater. Summarise the process. Write at least 150 words.",
+        "data": "1. Seawater enters a screen that removes sand.\n2. A pump raises the water into a heated chamber.\n3. Vapour leaves the salt behind and passes into a cool pipe.\n4. The vapour condenses.\n5. The fresh water is stored. The brine returns to the sea through a separate pipe."
+      },
+      "task2": {
+        "minWords": 250,
+        "prompt": "In many cities, people now work from home for part of the week. Do the advantages of this change outweigh the disadvantages? Write at least 250 words."
+      }
+    },
+    {
+      "id": "writing-3",
+      "module": "writing",
+      "title": "Writing practice 3",
+      "minutes": 60,
+      "task1": {
+        "minWords": 150,
+        "prompt": "The plans show a riverside park in 2010 and the same park now. Summarise the changes. Write at least 150 words.",
+        "data": "2010: a car park beside the gate, one playground in the centre, no cycle path, a kiosk by the river.\nNow: the car park is a garden, the playground has moved to the east corner, a cycle path follows the river, the kiosk has become a cafe."
+      },
+      "task2": {
+        "minWords": 250,
+        "prompt": "Some cities are considering free public transport. Do you think the benefits of making buses and trains free are greater than the costs? Write at least 250 words."
+      }
+    },
+    {
+      "id": "speaking-1",
+      "module": "speaking",
+      "title": "Speaking practice 1",
+      "minutes": 14,
+      "part1": [
+        "Do you prefer mornings or evenings?",
+        "What do you usually do on a free weekday evening?",
+        "Have your evenings changed since you started working or studying?"
+      ],
+      "part2": {
+        "topic": "Describe a skill you learned that took longer than you expected.",
+        "points": [
+          "what the skill was",
+          "how you learned it",
+          "why it took a long time",
+          "and explain how you use it now"
+        ]
+      },
+      "part3": [
+        "Why do adults sometimes avoid learning a difficult skill?",
+        "Should schools give more time to practical skills?",
+        "How has the internet changed the way people learn a skill?"
+      ]
+    },
+    {
+      "id": "speaking-2",
+      "module": "speaking",
+      "title": "Speaking practice 2",
+      "minutes": 14,
+      "part1": [
+        "How do you usually travel around your city?",
+        "Is traffic a problem where you live?",
+        "Would you like to live closer to your work or college?"
+      ],
+      "part2": {
+        "topic": "Describe a journey that did not go as planned.",
+        "points": [
+          "where you were going",
+          "what went wrong",
+          "what you did next",
+          "and explain how you felt about it afterwards"
+        ]
+      },
+      "part3": [
+        "Why do some people prefer trains to planes for long trips?",
+        "Should cities restrict cars in the centre?",
+        "How might travel change in the next twenty years?"
+      ]
+    },
+    {
+      "id": "speaking-3",
+      "module": "speaking",
+      "title": "Speaking practice 3",
+      "minutes": 14,
+      "part1": [
+        "Do you enjoy cooking?",
+        "What did you eat most often as a child?",
+        "Is it easy to buy fresh food near your home?"
+      ],
+      "part2": {
+        "topic": "Describe a meal you remember clearly.",
+        "points": [
+          "what the meal was",
+          "who you shared it with",
+          "why it was memorable",
+          "and explain whether you would like to have it again"
+        ]
+      },
+      "part3": [
+        "Why do food habits change when people move to a new city?",
+        "Should governments try to change what people eat?",
+        "How does advertising affect the food young people choose?"
+      ]
+    }
+  ]
+}

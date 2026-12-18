@@ -6,7 +6,7 @@
   <title>Lakshay's Daily Cockpit | Personal Execution Dashboard</title>
   <meta name="description" content="Personal daily execution cockpit for Lakshay Nagpal - CAT 2026, German MSc Prep, DSA LeetCode Tracker, and Software Engineering.">
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="assets/css/shell.css">
+  <link rel="stylesheet" href="assets/css/shell.css?v=20261217-study">
   <link rel="stylesheet" href="assets/css/day-calendar.css">
   <script>
     tailwind.config = {
@@ -169,23 +169,15 @@
     <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
 
       <!-- Executive Status & Real-time IST Strip -->
-      <div class="flex flex-wrap items-center justify-between gap-3 p-3 rounded-2xl bg-white/75 backdrop-blur-md border border-stone-300/70 shadow-2xs">
+      <div id="today-strip" class="flex flex-wrap items-center justify-between gap-3 p-3 rounded-2xl bg-white/75 backdrop-blur-md border border-stone-300/70 shadow-2xs">
         <div class="flex items-center gap-2">
-          <span class="w-2.5 h-2.5 rounded-full bg-emerald-600 animate-pulse"></span>
-          <span class="text-xs sm:text-sm font-black text-stone-900 tracking-tight">Personal Command Cockpit</span>
+          <span class="text-xs sm:text-sm font-semibold text-stone-900 tracking-tight">Today</span>
         </div>
         <div class="flex items-center gap-2">
-          <!-- Real-Time IST Clock -->
-          <div class="flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-stone-900 text-white font-mono text-xs font-bold shadow-xs">
+          <div class="flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-stone-900 text-white font-mono text-xs font-bold">
             <span class="text-stone-400 text-[10px]">IST</span>
             <span id="liveClockIST">--:--:--</span>
           </div>
-          <!-- Notification Trigger -->
-          <button id="btnToggleNotifications" onclick="enableNotifications()" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-white hover:bg-stone-100 text-stone-800 text-xs font-semibold border border-stone-300 shadow-2xs transition-all cursor-pointer" title="Enable browser notifications">
-            <span id="notifIcon">🔔</span>
-            <span id="notifBtnLabel" class="hidden sm:inline">Alerts</span>
-          </button>
-          <!-- Calendar Export -->
           <button onclick="downloadTodayICS()" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-semibold shadow-2xs transition-all cursor-pointer" title="Download today's .ics with reminders">
             <span>📥</span>
             <span class="hidden sm:inline">.ics</span>
@@ -198,7 +190,7 @@
       </div>
 
       <section id="section-calendar" aria-label="Date calendar">
-        <div id="day-calendar"></div>
+        <div id="day-calendar" data-mode="timing"></div>
       </section>
 
       <!-- ========================================================================= -->
@@ -235,30 +227,38 @@
             <p class="text-[10px] font-bold uppercase tracking-wider text-emerald-800 font-mono">Open this first</p>
             <h2 class="text-lg font-black text-stone-900 tracking-tight">The goal, in one picture</h2>
           </div>
-          <p class="text-xs text-stone-600 max-w-md">Active focus: Machine Learning &amp; AI Engineering + German M.Sc. + Career. One 6-hour daily loop drives every lane.</p>
+          <p class="text-xs text-stone-600 max-w-md">Through 31 January 2027 the day is dMAT, IELTS, and AI-103. Application dates stay on the calendar.</p>
         </div>
 
         <div class="overflow-x-auto rounded-2xl border border-stone-200 bg-white/80 p-3">
-          <svg viewBox="0 0 920 250" role="img" aria-label="Daily loop feeding Machine Learning mastery, German M.Sc., and engineering roles" class="w-full min-w-[680px] h-auto">
-            <title>What has to get done</title>
-            <rect x="16" y="18" width="888" height="54" rx="12" fill="#f5f3ff" stroke="#a78bfa"/>
-            <text x="460" y="40" text-anchor="middle" fill="#4c1d95" font-size="13" font-weight="700">Every day, 6 hours: DSA (45m) + Job Outreach (45m) &rarr; ML Theory &amp; Videos (120m) &rarr; Germany/AI-103 (60m) &rarr; PyTorch &amp; GitHub Code (90m)</text>
-            <text x="460" y="58" text-anchor="middle" fill="#475569" font-size="11">Math, Classical ML, PyTorch, Transformers &amp; MLOps — ship code daily.</text>
-            <line x1="300" y1="72" x2="230" y2="108" stroke="#a8a29e" stroke-width="1.5"/>
-            <line x1="620" y1="72" x2="690" y2="108" stroke="#a8a29e" stroke-width="1.5"/>
-            <a href="machine_learning_roadmap.html">
-              <rect x="40" y="112" width="380" height="118" rx="14" fill="#f5f3ff" stroke="#7c3aed"/>
-              <text x="230" y="138" text-anchor="middle" fill="#5b21b6" font-size="11" font-weight="700">PRIMARY TRACK</text>
-              <text x="230" y="162" text-anchor="middle" fill="#1c1917" font-size="18" font-weight="800">Machine Learning &amp; AI</text>
-              <text x="230" y="184" text-anchor="middle" fill="#44403c" font-size="12">16-Week Roadmap: Math, Sklearn, PyTorch, LLMs, MLOps.</text>
-              <text x="230" y="202" text-anchor="middle" fill="#44403c" font-size="12">YouTube playlists, GitHub repos &amp; Azure AI-103 labs.</text>
+          <svg viewBox="0 0 920 230" role="img" aria-label="Daily prep loop for dMAT, IELTS, and AI-103 through 31 January 2027" class="w-full min-w-[680px] h-auto">
+            <title>Prep through 31 January 2027</title>
+            <rect x="16" y="16" width="888" height="48" rx="12" fill="#f5f3ff" stroke="#a78bfa"/>
+            <text x="460" y="36" text-anchor="middle" fill="#4c1d95" font-size="13" font-weight="700">Through 31 January 2027 · 5.5 hours</text>
+            <text x="460" y="54" text-anchor="middle" fill="#475569" font-size="11">07:30 dMAT 90m → 10:00 IELTS 90m → 14:30 dMAT review 60m → 16:30 AI-103 90m</text>
+            <a href="dmat.html">
+              <rect x="16" y="80" width="286" height="128" rx="14" fill="#fff7ed" stroke="#ea580c"/>
+              <text x="159" y="108" text-anchor="middle" fill="#9a3412" font-size="11" font-weight="700">MORNING AND AFTERNOON</text>
+              <text x="159" y="134" text-anchor="middle" fill="#1c1917" font-size="18" font-weight="800">dMAT</text>
+              <text x="159" y="156" text-anchor="middle" fill="#44403c" font-size="12">Equations, Latin squares,</text>
+              <text x="159" y="174" text-anchor="middle" fill="#44403c" font-size="12">figure sequences, passages.</text>
+              <text x="159" y="192" text-anchor="middle" fill="#44403c" font-size="12">No published exam day.</text>
             </a>
-            <a href="german_universities_evaluation.html">
-              <rect x="500" y="112" width="380" height="118" rx="14" fill="#eff6ff" stroke="#3b82f6"/>
-              <text x="690" y="138" text-anchor="middle" fill="#1e3a8a" font-size="11" font-weight="700">OUTCOME 2</text>
-              <text x="690" y="162" text-anchor="middle" fill="#1c1917" font-size="18" font-weight="800">German MSc + ML/SDE Role</text>
-              <text x="690" y="184" text-anchor="middle" fill="#44403c" font-size="12">Passau Winter 2027/28, APS, transcripts, MOI, A1 German.</text>
-              <text x="690" y="202" text-anchor="middle" fill="#44403c" font-size="12">2 DSA Qs daily + 15 applications/week + 4 ML repos.</text>
+            <a href="ielts.html#ielts-practice">
+              <rect x="317" y="80" width="286" height="128" rx="14" fill="#eff6ff" stroke="#2563eb"/>
+              <text x="460" y="108" text-anchor="middle" fill="#1e3a8a" font-size="11" font-weight="700">LATE MORNING</text>
+              <text x="460" y="134" text-anchor="middle" fill="#1c1917" font-size="18" font-weight="800">IELTS</text>
+              <text x="460" y="156" text-anchor="middle" fill="#44403c" font-size="12">The paper already on the plan.</text>
+              <text x="460" y="174" text-anchor="middle" fill="#44403c" font-size="12">Band 9 target on the studio.</text>
+              <text x="460" y="192" text-anchor="middle" fill="#44403c" font-size="12">Sitting window 19–25 Jan.</text>
+            </a>
+            <a href="ai-103/index.html">
+              <rect x="618" y="80" width="286" height="128" rx="14" fill="#f0f9ff" stroke="#0284c7"/>
+              <text x="761" y="108" text-anchor="middle" fill="#0c4a6e" font-size="11" font-weight="700">EVENING</text>
+              <text x="761" y="134" text-anchor="middle" fill="#1c1917" font-size="18" font-weight="800">AI-103</text>
+              <text x="761" y="156" text-anchor="middle" fill="#44403c" font-size="12">One module from the course.</text>
+              <text x="761" y="174" text-anchor="middle" fill="#44403c" font-size="12">Teach notes and the lab.</text>
+              <text x="761" y="192" text-anchor="middle" fill="#44403c" font-size="12">No invented exam date.</text>
             </a>
           </svg>
         </div>
@@ -266,21 +266,21 @@
         <div>
           <p class="text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-2">Every day, in this order</p>
           <div class="grid grid-cols-2 lg:grid-cols-4 gap-2">
-            <a href="dsa_master_tracker.html" class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
-              <p class="text-[10px] font-mono font-bold text-emerald-800">Morning · 90m</p>
-              <p class="text-xs font-bold text-stone-900 mt-0.5">2 DSA Qs + Job Outreach</p>
+            <a href="dmat.html#dmat-core" class="rounded-xl border border-orange-200 bg-orange-50/70 px-3 py-2.5">
+              <p class="text-[10px] font-mono font-bold text-orange-900">07:30 · 90m</p>
+              <p class="text-xs font-bold text-stone-900 mt-0.5">dMAT booklet set</p>
             </a>
-            <a href="machine_learning_roadmap.html#phases" class="rounded-xl border border-violet-200 bg-violet-50/60 px-3 py-2.5">
-              <p class="text-[10px] font-mono font-bold text-violet-900">Late Morning · 120m</p>
-              <p class="text-xs font-bold text-stone-900 mt-0.5">ML Math, Theory &amp; Videos</p>
+            <a href="ielts.html#ielts-practice" class="rounded-xl border border-blue-200 bg-blue-50/70 px-3 py-2.5">
+              <p class="text-[10px] font-mono font-bold text-blue-900">10:00 · 90m</p>
+              <p class="text-xs font-bold text-stone-900 mt-0.5">IELTS paper or review</p>
             </a>
-            <a href="ai-103/index.html" class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
-              <p class="text-[10px] font-mono font-bold text-blue-800">Afternoon · 60m</p>
-              <p class="text-xs font-bold text-stone-900 mt-0.5">Germany M.Sc. / A1 &amp; AI-103</p>
+            <a href="dmat.html#dmat-core" class="rounded-xl border border-orange-200 bg-white px-3 py-2.5">
+              <p class="text-[10px] font-mono font-bold text-orange-900">14:30 · 60m</p>
+              <p class="text-xs font-bold text-stone-900 mt-0.5">dMAT review of misses</p>
             </a>
-            <a href="machine_learning_roadmap.html#github" class="rounded-xl border border-violet-200 bg-violet-50/60 px-3 py-2.5">
-              <p class="text-[10px] font-mono font-bold text-violet-900">Evening · 90m</p>
-              <p class="text-xs font-bold text-stone-900 mt-0.5">PyTorch Code &amp; GitHub Labs</p>
+            <a href="ai-103/index.html" class="rounded-xl border border-sky-200 bg-sky-50/70 px-3 py-2.5">
+              <p class="text-[10px] font-mono font-bold text-sky-900">16:30 · 90m</p>
+              <p class="text-xs font-bold text-stone-900 mt-0.5">One AI-103 module</p>
             </a>
           </div>
         </div>
@@ -288,13 +288,21 @@
         <div>
           <p class="text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-2">Active lanes</p>
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
+            <a href="dmat.html" class="rounded-xl border border-orange-300 bg-orange-50/70 p-3 hover:border-orange-500 transition-colors">
+              <p class="text-xs font-black text-stone-900">dMAT study tab</p>
+              <p class="text-[11px] text-stone-600 mt-1">Core, GAM, and the conditional CS module. Registration was not open in the 27 Oct 2026 notes.</p>
+            </a>
+            <a href="ielts.html#ielts-practice" class="rounded-xl border border-blue-300 bg-blue-50/70 p-3 hover:border-blue-500 transition-colors">
+              <p class="text-xs font-black text-stone-900">IELTS band 9 studio</p>
+              <p class="text-[11px] text-stone-600 mt-1">One scheduled paper a day from 18 Dec through 18 Jan. Sitting window 19–25 January 2027.</p>
+            </a>
+            <a href="ai-103/index.html" class="rounded-xl border border-sky-300 bg-sky-50/80 p-3 hover:border-sky-500 transition-colors">
+              <p class="text-xs font-black text-stone-900">AI-103 course</p>
+              <p class="text-[11px] text-stone-600 mt-1">One existing module each evening, from the teach notes already in the course.</p>
+            </a>
             <a href="machine_learning_roadmap.html" class="rounded-xl border border-violet-300 bg-violet-50/70 p-3 hover:border-violet-500 transition-colors">
               <p class="text-xs font-black text-stone-900">📈 ML Roadmap (16 Weeks)</p>
               <p class="text-[11px] text-stone-600 mt-1">Math, Classical ML, PyTorch, Transformers, MLOps, YouTube &amp; GitHub.</p>
-            </a>
-            <a href="ai-103/index.html" class="rounded-xl border border-sky-200 bg-sky-50/50 p-3 hover:border-sky-400 transition-colors">
-              <p class="text-xs font-black text-stone-900">🤖 Azure AI-103 Course</p>
-              <p class="text-[11px] text-stone-600 mt-1">15 modules: Foundry, RAG, Agent Orchestration, Audio &amp; Labs.</p>
             </a>
             <a href="dsa_master_tracker.html" class="rounded-xl border border-emerald-200 bg-white p-3 hover:border-emerald-400 transition-colors">
               <p class="text-xs font-black text-stone-900">⚡ DSA, 247 questions</p>
@@ -555,10 +563,10 @@
                 <input type="checkbox" data-todo-id="todo-today-varc" onchange="toggleMasterTodo(this)" class="master-todo-check mt-0.5 w-4 h-4 rounded text-emerald-600 border-stone-300 focus:ring-emerald-500 cursor-pointer">
                 <div class="flex-grow min-w-0">
                   <div class="flex items-center justify-between gap-1">
-                    <span class="todo-title text-xs font-bold text-stone-900 group-hover:text-stone-950 transition-all">Morning ML Math, Theory &amp; Lectures (Phase Session)</span>
-                    <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-violet-100 text-violet-900 flex-shrink-0">120m</span>
+                    <span class="todo-title text-xs font-bold text-stone-900 group-hover:text-stone-950 transition-all">Morning dMAT booklet set</span>
+                    <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-orange-100 text-orange-900 flex-shrink-0">90m</span>
                   </div>
-                  <p class="todo-desc text-[11px] text-stone-500 mt-0.5">Watch 3Blue1Brown / StatQuest / Karpathy lectures &amp; derive core math/model equations cleanly.</p>
+                  <p class="todo-desc text-[11px] text-stone-500 mt-0.5">Equations, Latin squares, figure sequences, or one passage cluster. 07:30–09:00.</p>
                 </div>
               </label>
 
@@ -566,10 +574,10 @@
                 <input type="checkbox" data-todo-id="todo-today-qa" onchange="toggleMasterTodo(this)" class="master-todo-check mt-0.5 w-4 h-4 rounded text-emerald-600 border-stone-300 focus:ring-emerald-500 cursor-pointer">
                 <div class="flex-grow min-w-0">
                   <div class="flex items-center justify-between gap-1">
-                    <span class="todo-title text-xs font-bold text-stone-900 group-hover:text-stone-950 transition-all">Evening Hands-On PyTorch &amp; GitHub ML Coding</span>
-                    <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-violet-100 text-violet-900 flex-shrink-0">90m</span>
+                    <span class="todo-title text-xs font-bold text-stone-900 group-hover:text-stone-950 transition-all">Late morning IELTS paper or review</span>
+                    <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-100 text-blue-900 flex-shrink-0">90m</span>
                   </div>
-                  <p class="todo-desc text-[11px] text-stone-500 mt-0.5">Implement code &amp; notebooks from handson-ml3, pytorch-deep-learning, or nn-zero-to-hero.</p>
+                  <p class="todo-desc text-[11px] text-stone-500 mt-0.5">Sit the paper already scheduled for today, then review the misses. 10:00–11:30.</p>
                 </div>
               </label>
 
@@ -577,10 +585,10 @@
                 <input type="checkbox" data-todo-id="todo-today-dilr" onchange="toggleMasterTodo(this)" class="master-todo-check mt-0.5 w-4 h-4 rounded text-emerald-600 border-stone-300 focus:ring-emerald-500 cursor-pointer">
                 <div class="flex-grow min-w-0">
                   <div class="flex items-center justify-between gap-1">
-                    <span class="todo-title text-xs font-bold text-stone-900 group-hover:text-stone-950 transition-all">Afternoon Germany M.Sc. (Winter) &amp; Azure AI-103</span>
-                    <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-100 text-blue-900 flex-shrink-0">60m</span>
+                    <span class="todo-title text-xs font-bold text-stone-900 group-hover:text-stone-950 transition-all">Afternoon dMAT review</span>
+                    <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-orange-100 text-orange-900 flex-shrink-0">60m</span>
                   </div>
-                  <p class="todo-desc text-[11px] text-stone-500 mt-0.5">Advance APS/MOI/German A1 steps and review 1 interactive module + audio explainer in AI-103.</p>
+                  <p class="todo-desc text-[11px] text-stone-500 mt-0.5">Review this morning’s misses, then one short cluster of the same task. 14:30–15:30.</p>
                 </div>
               </label>
 
@@ -588,10 +596,10 @@
                 <input type="checkbox" data-todo-id="todo-today-dsa" onchange="toggleMasterTodo(this)" class="master-todo-check mt-0.5 w-4 h-4 rounded text-emerald-600 border-stone-300 focus:ring-emerald-500 cursor-pointer">
                 <div class="flex-grow min-w-0">
                   <div class="flex items-center justify-between gap-1">
-                    <span class="todo-title text-xs font-bold text-stone-900 group-hover:text-stone-950 transition-all">Morning LeetCode / DSA + Outreach Batch</span>
-                    <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-purple-100 text-purple-900 flex-shrink-0">90m</span>
+                    <span class="todo-title text-xs font-bold text-stone-900 group-hover:text-stone-950 transition-all">Evening AI-103 module</span>
+                    <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-sky-100 text-sky-900 flex-shrink-0">90m</span>
                   </div>
-                  <p class="todo-desc text-[11px] text-stone-500 mt-0.5">Solve 2 curated DSA questions in Python/TypeScript and run ML/SDE job outreach batch.</p>
+                  <p class="todo-desc text-[11px] text-stone-500 mt-0.5">One module from the existing course, using the teach notes and the lab on that page. 16:30–18:00.</p>
                 </div>
               </label>
 
@@ -1403,6 +1411,8 @@
           cat: { bg: 'bg-amber-100', text: 'text-amber-900', label: '🐯 CAT' },
           ml: { bg: 'bg-violet-100', text: 'text-violet-900', label: '📈 ML' },
           'ai-103': { bg: 'bg-sky-100', text: 'text-sky-900', label: '🤖 AI-103' },
+          dmat: { bg: 'bg-orange-100', text: 'text-orange-900', label: 'dMAT' },
+          ielts: { bg: 'bg-blue-100', text: 'text-blue-900', label: 'IELTS' },
           dsa: { bg: 'bg-emerald-100', text: 'text-emerald-900', label: '⚡ DSA' },
           job: { bg: 'bg-teal-100', text: 'text-teal-900', label: '💼 Job' },
           germany: { bg: 'bg-blue-100', text: 'text-blue-900', label: '🇩🇪 Germany' },
@@ -1441,6 +1451,8 @@
         cat: 'bg-amber-100 text-amber-900 border-amber-300',
         ml: 'bg-violet-100 text-violet-900 border-violet-300',
         'ai-103': 'bg-sky-100 text-sky-900 border-sky-300',
+        dmat: 'bg-orange-100 text-orange-900 border-orange-300',
+        ielts: 'bg-blue-100 text-blue-900 border-blue-300',
         dsa: 'bg-emerald-100 text-emerald-900 border-emerald-300',
         job: 'bg-teal-100 text-teal-900 border-teal-300',
         germany: 'bg-blue-100 text-blue-900 border-blue-300',
@@ -1465,7 +1477,10 @@
             ${b.links.map(l => {
               const isExt = l.startsWith('http');
               const label = l.includes('machine_learning_roadmap') ? (l.includes('#videos') ? 'ML Videos ↗' : l.includes('#github') ? 'ML GitHub ↗' : l.includes('#projects') ? 'ML Projects ↗' : 'ML Roadmap ↗')
-                          : l.includes('ai-103') ? 'AI-103 App ↗'
+                          : l.includes('ai-103') ? 'AI-103 course ↗'
+                          : l.includes('ielts') ? 'IELTS practice ↗'
+                          : l.includes('dmat.html') ? 'dMAT study ↗'
+                          : l.includes('d-mat.de') ? 'dMAT India ↗'
                           : l.includes('youtube.com') ? 'YouTube Lecture ↗'
                           : l.includes('github.com') ? 'GitHub Repo ↗'
                           : l.includes('mml-book') ? 'MML Book ↗'
@@ -1683,6 +1698,10 @@
     // WEB NOTIFICATIONS API & 30-SECOND CHECK LOOP
     // =========================================================================
     function enableNotifications() {
+      if (window.CockpitAlerts) {
+        window.CockpitAlerts.enable();
+        return;
+      }
       if (!('Notification' in window)) {
         showToast('Notifications are not supported by this browser.');
         return;
@@ -1706,6 +1725,10 @@
     }
 
     function updateNotificationButtonState(permission) {
+      if (window.CockpitAlerts) {
+        window.CockpitAlerts.sync();
+        return;
+      }
       const btn = document.getElementById('btnToggleNotifications');
       const icon = document.getElementById('notifIcon');
       const label = document.getElementById('notifBtnLabel');
@@ -2280,25 +2303,22 @@
 
     function playDailyAudioBrief(btn) {
       const title = "Daily Cockpit Briefing";
-      let text = "Good morning Lakshay. Here is your daily cockpit agenda. ";
-      
-      if (window.currentDailyPlan && window.currentDailyPlan.blocks && window.currentDailyPlan.blocks.length > 0) {
-        text += `For ${window.currentDailyPlan.dayOfWeek || 'today'}, your theme is ${window.currentDailyPlan.theme || 'Focused Execution'}. `;
-        text += `You have ${window.currentDailyPlan.blocks.length} structured focus blocks scheduled: `;
-        window.currentDailyPlan.blocks.forEach((b, idx) => {
-          text += `Block ${idx + 1}: ${b.time}, ${b.title}, concentrating on ${b.stream.toUpperCase()}. `;
+      let text = "Good morning Lakshay. ";
+      if (currentDailyPlan && currentDailyPlan.blocks && currentDailyPlan.blocks.length > 0) {
+        text += currentDailyPlan.summary + " ";
+        currentDailyPlan.blocks.forEach((b, idx) => {
+          text += `Block ${idx + 1}, ${b.start} to ${b.end}: ${b.title}. `;
         });
-        text += "Execute each block with full intensity and log your progress. Have an unstoppable day.";
+        text += "Application dates stay on the calendar.";
       } else {
-        text += "Your daily schedule focuses on four core pillars: start with your morning verbal ability and reading comprehension drill on Career Launcher MyZone. Transition into your afternoon quantitative aptitude sprint tackling arithmetic and algebra. Dedicate your evening to solving two full DILR arrangement sets. And close out your night with algorithmic problem solving and system development. Stay disciplined and conquer each block.";
+        text += "Through 31 January 2027 the day is a dMAT booklet set, the IELTS paper, a dMAT review, and one AI-103 module.";
       }
-
       playAudioSummary(btn, title, text, "daily_brief");
     }
 
     function playMasterTodosAudioBrief(btn) {
       const title = "Master To-Dos Briefing";
-      const text = "Here is your master operational briefing, Lakshay. Across your six core pillars, you have twenty-three actionable targets. First, your non-negotiable daily rhythm: complete your morning VARC article and CL reading comprehension drill, followed by afternoon arithmetic or algebra problem sets, evening DILR caselets, and night DSA practice. Second, for CAT 2026, keep your Sunday mock test sacrosanct, maintain your mistake notebook, and master high-yield arithmetic and algebra. Third, for your German Master's applications, your critical path is submitting your APS India dossier, requesting official transcripts from MDU Rohtak, securing two academic recommendation letters, and preparing for IELTS band 7.5. Fourth, maintain momentum on your 247 DSA roadmap across arrays, binary search, trees, and dynamic programming. Fifth, advance your TypeScript production deep-dive and distributed microservices architecture. And sixth, keep your dual resumes ATS-optimized and deploy your weekly outbound outreach. Execute step-by-step with relentless consistency.";
+      const text = "Through 31 January 2027 the day has four blocks. Morning, ninety minutes on a dMAT booklet set: equations, Latin squares, figure sequences, or a passage cluster. Late morning, ninety minutes of IELTS, using the paper already scheduled for that day. Afternoon, sixty minutes reviewing the morning misses. Evening, ninety minutes on one module of the existing AI-103 course. No single dMAT exam day is published. The IELTS sitting window is 19 to 25 January 2027. Application dates stay on the calendar.";
       playAudioSummary(btn, title, text, "master_todos");
     }
 
@@ -2313,6 +2333,6 @@
     });
   </script>
   <script src="assets/js/day-calendar.js"></script>
-  <script src="assets/js/shell.js"></script>
+  <script src="assets/js/shell.js?v=20261217-study"></script>
 </body>
 </html>

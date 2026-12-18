@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Equations | dMAT</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/shell.css">
+  <link rel="stylesheet" href="assets/css/dmat.css">
+</head>
+<body>
+  <div id="app-shell"></div>
+  <div class="shell-content-wrapper lg:pl-64">
+    <main class="max-w-5xl w-full mx-auto px-4 sm:px-6 py-8 space-y-4">
+      <header>
+        <p class="dmat-kicker">Lesson 2 of 9 · Core · confirmed task</p>
+        <h1 class="text-2xl font-semibold text-stone-900 mt-1">Mathematical equations</h1>
+        <p class="text-sm text-stone-600 mt-2">Each letter stands for a whole number from 1 to 20. One set of values makes every line true. You submit the whole set, not one letter. Twenty systems take 25 minutes, about 75 seconds each. No calculator and no paper. The lines stay on the screen. Use them as your memory.</p>
+        <p class="dmat-links"><a href="dmat-figures.html">Previous: figures</a><a href="dmat.html">Course home</a><a href="dmat-latin.html">Next: Latin squares</a></p>
+      </header>
+
+      <section id="rules" class="dmat-card">
+        <h2>The rules that people add by mistake</h2>
+        <p>Different letters may share a value unless the task says they must be different. Do not import a Sudoku habit. Official examples use sums, differences, products, divisions, and one letter written in terms of another.</p>
+        <p>A middle step can be larger than 20. Only the letter’s own value has to sit between 1 and 20. If a line says 2C = 30, then C = 15, which is allowed. The 30 is only a step.</p>
+        <p>Read every line before you calculate. Pick a starting place: a line with one letter, a letter that repeats, or a product that only a few numbers can make. Keep one phrase in your head, such as “B is twice A.”</p>
+      </section>
+
+      <section id="undo" class="dmat-card">
+        <h2>Undo one step, then replace the letter everywhere</h2>
+        <div class="dmat-example">
+          <p><strong>One letter.</strong> <span class="dmat-math">B − 4 = 9</span>. Add 4. B = 13. Put 13 back into the same line: 13 − 4 = 9. If you see B in another line, write 13 there in your head and do not keep the letter.</p>
+        </div>
+        <div class="dmat-example">
+          <p><strong>One letter hiding inside another.</strong> <span class="dmat-math">B = 3A</span> and <span class="dmat-math">A + B = 16</span>. Replace B. Then A + 3A = 16, so 4A = 16 and A = 4. B = 12. Check both original lines: 3 × 4 = 12, and 4 + 12 = 16.</p>
+        </div>
+        <div class="dmat-example">
+          <p><strong>A chain.</strong> <span class="dmat-math">B = A + 1</span> and <span class="dmat-math">C = 2B</span> and <span class="dmat-math">A + B + C = 20</span>. Say the chain from A. B is one more than A. C is twice that. So the sum is A + (A + 1) + 2(A + 1) = 20. That is 4A + 3 = 20, so 4A = 17. A is not a whole number. This chain has no answer in the rules, which is how you know a made-up system is bad. On the real test the system does have one answer. If your arithmetic produces a fraction, you misread a sign or a letter.</p>
+        </div>
+        <details>
+          <summary>A chain that does work</summary>
+          <p><span class="dmat-math">B = 2A</span>, <span class="dmat-math">C = B + 3</span>, <span class="dmat-math">A + C = 15</span>, <span class="dmat-math">D = 20 − B</span>. C is “twice A, plus 3.” Then A + (2A + 3) = 15, so 3A + 3 = 15, 3A = 12, A = 4. B = 8, C = 11, D = 12. Check the line you used as the target: 4 + 11 = 15. In letter order the answer is 4, 8, 11, 12. All four sit between 1 and 20.</p>
+        </details>
+      </section>
+
+      <section id="two" class="dmat-card">
+        <h2>Two lines that share the same letters</h2>
+        <p>If you add <span class="dmat-math">A + B = 17</span> and <span class="dmat-math">A − B = 5</span>, the B terms cancel. You get 2A = 22, so A = 11. Then 11 + B = 17, so B = 6. The second line checks it: 11 − 6 = 5.</p>
+        <p>Adding is the right move when one line has +B and the other has −B. Subtracting is the right move when both lines have +B and you want B to disappear. Do not expand a bracket if the whole group is already what you need. If you know A + B = 10, then 2(A + B) is 20. You do not need A and B separately.</p>
+        <details>
+          <summary>Try the cancel</summary>
+          <p><span class="dmat-math">A + B = 12</span> and <span class="dmat-math">A − B = 2</span>. Add them: 2A = 14, A = 7, B = 5. Check: 7 + 5 = 12 and 7 − 5 = 2.</p>
+        </details>
+      </section>
+
+      <section id="signs" class="dmat-card">
+        <h2>The sign in front of a bracket</h2>
+        <p><span class="dmat-math">C − (8 − C)</span> is not 8. The minus in front of the bracket flips both parts inside: C − 8 + C, which is 2C − 8. If that equals 6, then 2C = 14 and C = 7. The check is 7 − (8 − 7) = 7 − 1 = 6.</p>
+        <p>The usual miss is flipping only the first number inside the bracket. Read the sign twice, once before you start and once before you submit.</p>
+      </section>
+
+      <section id="bounds" class="dmat-card">
+        <h2>Use 1 to 20 as a filter, then check the quiet line</h2>
+        <p><span class="dmat-math">C = 7A</span>. A and C are whole numbers from 1 to 20, so A can only be 1 or 2. C would be 7 or 14. A = 3 would make C = 21, which is too big. If another line says A + C = 15, test the two survivors. A = 1 gives 1 + 7 = 8, not 15. A = 2 gives 2 + 14 = 16, not 15. So those two lines together have no solution. Again, on the test they will. A failed check means look back, not guess a third value.</p>
+        <p>If B divided by 3 is itself a letter, B is 3, 6, 9, 12, 15, or 18. That is six tries, not twenty.</p>
+        <p>When you have values, test the line you hardly used. It is a cleaner check than repeating the last sum you already believe. Then match letters to boxes on the screen. A right number on the wrong letter is a wrong answer, because the task wants the full assignment.</p>
+        <p>Pace: if swapping letters is getting longer at about 35 to 40 seconds, try adding two lines or use a bound. Near 70 seconds, enter a complete set only if every value is in range and one check passed. An empty guess at all four letters is unlikely to be the unique solution. There is no negative mark, but the time is better spent on the next system.</p>
+        <p>Half-block checkpoint: about item 15 when roughly 18¾ minutes have passed, if you are on pace. Being behind usually means you are expanding lines you could have left grouped.</p>
+        <label class="dmat-check" data-lesson="equations"><input type="checkbox"> I can rebuild a full set and check the unused line</label>
+        <p class="dmat-links"><a href="dmat-figures.html">Previous: figures</a><a href="dmat.html">Course home</a><a href="dmat-latin.html">Next: Latin squares</a></p>
+      </section>
+    </main>
+  </div>
+  <script src="assets/js/dmat-course.js"></script>
+  <script src="assets/js/shell.js"></script>
+</body>
+</html>

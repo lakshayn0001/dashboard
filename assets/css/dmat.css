@@ -1,0 +1,146 @@
+.dmat-card {
+  border: 1px solid #e7e5e4;
+  border-radius: 16px;
+  background: #fff;
+  padding: 16px;
+}
+.dmat-card h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: #1c1917;
+}
+.dmat-card h3 {
+  margin: 18px 0 0;
+  font-size: 1rem;
+  color: #1c1917;
+}
+.dmat-card p,
+.dmat-card li {
+  color: #44403c;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.dmat-card p { margin: 8px 0 0; }
+.dmat-card ul,
+.dmat-card ol { margin: 8px 0 0; padding-left: 1.2rem; }
+.dmat-card li + li { margin-top: 4px; }
+.dmat-kicker {
+  margin: 0 0 4px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #78716c;
+}
+.dmat-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.dmat-tag {
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 700;
+}
+.dmat-tag-confirmed { background: #ecfdf5; color: #065f46; }
+.dmat-tag-example { background: #eff6ff; color: #1e3a8a; }
+.dmat-tag-practice { background: #fff7ed; color: #9a3412; }
+.dmat-scroll {
+  overflow-x: auto;
+  margin-top: 12px;
+  -webkit-overflow-scrolling: touch;
+}
+.dmat-scroll table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.dmat-scroll th,
+.dmat-scroll td {
+  border: 1px solid #e7e5e4;
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+.dmat-scroll th {
+  background: #fafaf9;
+  color: #1c1917;
+  font-weight: 700;
+}
+.dmat-scroll td { color: #44403c; }
+.dmat-math {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.95em;
+}
+.dmat-links { display: flex; flex-wrap: wrap; gap: 10px 14px; margin-top: 10px; }
+.dmat-links a { color: #1d4ed8; text-decoration: underline; font-size: 14px; }
+.dmat-card details {
+  margin-top: 10px;
+  border: 1px solid #e7e5e4;
+  border-radius: 12px;
+  padding: 8px 12px;
+  background: #fafaf9;
+}
+.dmat-card summary { cursor: pointer; font-weight: 700; color: #1c1917; }
+.dmat-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.dmat-jump a {
+  border: 1px solid #e7e5e4;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #1c1917;
+  background: #fff;
+  text-decoration: none;
+}
+.dmat-lessons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+.dmat-lesson {
+  display: block;
+  border: 1px solid #e7e5e4;
+  border-radius: 14px;
+  padding: 12px;
+  background: #fff;
+  text-decoration: none;
+  color: inherit;
+}
+.dmat-lesson strong { display: block; color: #1c1917; }
+.dmat-lesson span { display: block; margin-top: 4px; color: #57534e; font-size: 13px; line-height: 1.45; }
+.dmat-lesson[data-done="true"] { background: #f0fdf4; border-color: #86efac; }
+.dmat-example {
+  margin-top: 12px;
+  border-left: 3px solid #0f766e;
+  background: #f0fdfa;
+  border-radius: 0 12px 12px 0;
+  padding: 10px 12px;
+}
+.dmat-example p:first-child { margin-top: 0; }
+.dmat-define {
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: #fafaf9;
+}
+.dmat-board {
+  display: grid;
+  grid-template-columns: repeat(4, 2.6rem);
+  gap: 4px;
+  margin-top: 8px;
+}
+.dmat-board b {
+  display: grid;
+  place-items: center;
+  height: 2.6rem;
+  border: 1px solid #d6d3d1;
+  border-radius: 6px;
+  background: #fff;
+  font-weight: 700;
+}
+.dmat-check { display: flex; gap: 8px; align-items: flex-start; margin-top: 8px; font-size: 14px; }
+@media (max-width: 720px) {
+  .dmat-lessons { grid-template-columns: 1fr; }
+  .dmat-scroll table { min-width: 560px; }
+}

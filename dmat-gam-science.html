@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GAM science | dMAT</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/shell.css">
+  <link rel="stylesheet" href="assets/css/dmat.css">
+</head>
+<body>
+  <div id="app-shell"></div>
+  <div class="shell-content-wrapper lg:pl-64">
+    <main class="max-w-5xl w-full mx-auto px-4 sm:px-6 py-8 space-y-4">
+      <header>
+        <p class="dmat-kicker">Lesson 5 of 9 · General Academic Module</p>
+        <h1 class="text-2xl font-semibold text-stone-900 mt-1">Science and engineering</h1>
+        <p class="text-sm text-stone-600 mt-2">Hydrostatics is the engineering-style passage in the September 2026 booklet. Use it to practise one habit: name what stays fixed before you calculate what changes. Rearranging a formula is the easy part for a computer-science graduate. The marks are lost when gauge pressure is confused with absolute pressure, or centimetres are treated as metres.</p>
+        <p class="dmat-links"><a href="dmat-gam-maths.html">Previous: numbers</a><a href="dmat.html">Course home</a><a href="dmat-gam-business.html">Next: business</a></p>
+      </header>
+
+      <section id="pressure" class="dmat-card">
+        <h2>Pressure in a still liquid</h2>
+        <p class="dmat-define"><strong>Pressure.</strong> Force spread over area. A 20 newton force on 2 square metres is 10 pascals. The force and the pressure are not the same quantity. Pascals are newtons per square metre. 1 kilopascal is 1,000 pascals.</p>
+        <p>In a still liquid of one density, pressure depends on how far you are below the free surface. The free surface is the top of the liquid, where it meets the air. The working formula is <span class="dmat-math">p = p₀ + ρ g h</span>. Here p₀ is the pressure already sitting on that surface, ρ is the density, g is gravity, and h is the depth under the surface. Two points at the same depth in the same still liquid have the same pressure, even if the tank is wide in one place and narrow in another. The shape of the tank does not appear in the formula.</p>
+        <div class="dmat-example">
+          <p><strong>Numbers you can do without a calculator.</strong> Use ρ = 1000 kg per cubic metre, g = 10, and h = 2 metres, if the passage allows g = 10. The extra pressure from the liquid is 1000 × 10 × 2 = 20,000 pascals, which is 20 kilopascals. That extra part is the gauge pressure. If the surface already has about 101 kilopascals of air pressure, the absolute pressure is 101 + 20 = 121 kilopascals. Absolute pressure includes the air. Gauge pressure does not.</p>
+          <p>Double the depth to 4 metres. The gauge pressure doubles, from 20 to 40 kilopascals. The absolute pressure does not double. It becomes 101 + 40 = 141, not 242. Any option that doubles the absolute pressure has mixed up the two names.</p>
+        </div>
+        <p>If the passage uses g = 9.81, keep 9.81. Do not silently replace it with 10. The point of the mental version is the structure, not a new official constant.</p>
+      </section>
+
+      <section id="float" class="dmat-card">
+        <h2>Why something floats</h2>
+        <p>A liquid pushes up on an object with a force equal to the weight of the liquid the object pushes aside. The formula is <span class="dmat-math">F = ρ × g × V</span>, where V is the volume actually under the surface, not the whole object, unless the object is fully under.</p>
+        <div class="dmat-example">
+          <p>The object’s own volume is 0.002 cubic metres. It floats half under the water. The displaced volume is 0.001, not 0.002. With ρ = 1000 and g = 10, the upward force is 1000 × 10 × 0.001 = 10 newtons. If it is floating still, its weight is also 10 newtons. Those two forces balance. Using the full 0.002 would describe a fully submerged object, which this one is not.</p>
+        </div>
+        <p>Density of the object compared with the liquid tells you the direction of the story. An object less dense than the liquid can float with only part of itself under the surface. The passage has to give you the densities or the volumes. Do not import a density from memory.</p>
+      </section>
+
+      <section id="motion" class="dmat-card">
+        <h2>Force, motion, and what a graph is actually drawing</h2>
+        <p>Mass is how much matter. Weight is the downward force, mass times g. They are not interchangeable. Acceleration is how fast the velocity changes, not the velocity itself. If the forces on an object cancel, the acceleration is zero. It can still be moving at a steady speed. Zero acceleration does not mean “stopped.”</p>
+        <p>On a distance-against-time graph, the height at a moment is the distance. The slope is the speed. A steep line is fast. A flat line is not moving. On a speed-against-time graph, the height is the speed and the slope is the acceleration. Read the axis title before you call a slope a speed.</p>
+        <p>Work and energy appear only under the assumptions the passage states. If it ignores friction, do not add a friction term because you remember one from class.</p>
+      </section>
+
+      <section id="units" class="dmat-card">
+        <h2>Units, before the arithmetic</h2>
+        <p>1 metre is 100 centimetres. 1 square metre is 100 × 100 = 10,000 square centimetres. 1 cubic metre is 100 × 100 × 100 = 1,000,000 cubic centimetres. A length conversion is not an area conversion. This is a common way to get a right method and a wrong number.</p>
+        <p>Direct proportion: double the depth, double the gauge pressure, when density and g stay fixed. Inverse proportion: double the area, and the same force gives half the pressure, because pressure is force divided by area. A square law is different again. If a passage says a quantity depends on the square of a distance, doubling the distance multiplies that quantity by 4, not by 2. Read the power before you scale.</p>
+        <details>
+          <summary>A unit check</summary>
+          <p>A tank depth is given as 50 centimetres. In the pressure formula the depth has to be in metres if ρ is in kilograms per cubic metre and you want pascals. 50 centimetres is 0.5 metres, not 50. Using 50 makes the pressure 100 times too large.</p>
+        </details>
+      </section>
+
+      <section id="lab" class="dmat-card">
+        <h2>What the experiment measured</h2>
+        <p>The independent variable is the one the experimenter changes on purpose. The dependent variable is the one they measure in response. A control is what they hold still so it cannot explain the change. If two tanks differ in both depth and liquid, you cannot blame the depth alone.</p>
+        <p>A straight line through measured points has a slope and an intercept. The intercept is the value when the horizontal axis is zero. It is not the slope. Error bars show uncertainty. A small difference that sits inside the bars is not a clear difference.</p>
+        <p>Interpolation is a claim between measured points. Extrapolation is a claim outside the measured range. If the experiment ran from 0 to 10 metres, a sentence about 30 metres is outside the evidence even when the line looks straight. Cross out that sentence.</p>
+        <p>Before any numbers: name the quantity and its unit, name the reference level, and say what is being held constant. Predict whether the answer should rise or fall. Then drop options with the wrong unit, the wrong direction, or a claim past the measured range.</p>
+        <label class="dmat-check" data-lesson="science"><input type="checkbox"> I can separate gauge pressure from absolute pressure</label>
+        <p class="dmat-links"><a href="dmat-gam-maths.html">Previous: numbers</a><a href="dmat.html">Course home</a><a href="dmat-gam-business.html">Next: business</a></p>
+      </section>
+    </main>
+  </div>
+  <script src="assets/js/dmat-course.js"></script>
+  <script src="assets/js/shell.js"></script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>dMAT course | Lakshay Nagpal</title>
+  <meta name="description" content="A plain-language dMAT course for the Core Module and the General Academic Module.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/shell.css?v=20261217-study">
+  <link rel="stylesheet" href="assets/css/dmat.css">
+</head>
+<body>
+  <div id="app-shell"></div>
+  <div class="shell-content-wrapper lg:pl-64">
+    <main class="max-w-5xl w-full mx-auto px-4 sm:px-6 py-8 space-y-4">
+      <header>
+        <p class="dmat-kicker">dMAT course</p>
+        <h1 class="text-2xl font-semibold text-stone-900 mt-1">Learn the test in plain language</h1>
+        <p class="text-sm text-stone-600 mt-2">Start with the Core Module, then the General Academic Module. Those are the two parts for an affected APS India applicant with a B.Tech in Computer Science. An M.Sc. in AI/ML and an M.Sc. in AI and Robotics use the same APS paper. Open the computer-science lesson only when a university tells you that module is the one for your course and your intake.</p>
+        <p class="text-sm text-stone-600 mt-2">The lessons use original numbers so you can see each step. They are practice, not a copy of the official booklet, and they do not predict the topics on your sitting. An official example only shows that a skill is worth learning.</p>
+        <p class="dmat-tags">
+          <span class="dmat-tag dmat-tag-confirmed">Confirmed: a published rule</span>
+          <span class="dmat-tag dmat-tag-example">Official example: shown by g.a.s.t.</span>
+          <span class="dmat-tag dmat-tag-practice">Practice: a drill made for this course</span>
+        </p>
+      </header>
+
+      <section class="dmat-card" id="dmat-practice">
+        <h2>Five full-length practice exams <span class="dmat-tag dmat-tag-practice">Extreme</span></h2>
+        <p>Each paper has 60 Core tasks and 60 General Academic questions. Choose 165 minutes of timed work or practise at your own pace. Review the reasoning after each section.</p>
+        <div class="dmat-links"><a href="dmat-exams.html">Open practice exams →</a></div>
+      </section>
+
+      <section id="dmat-lessons" class="dmat-card">
+        <h2 id="dmat-core">The lessons</h2>
+        <p>Tick a lesson when you can do its last drill with the answer closed. The tick stays in this browser.</p>
+        <div class="dmat-lessons">
+          <article class="dmat-lesson" data-lesson="figures">
+            <label class="dmat-check"><input type="checkbox"> Done</label>
+            <a href="dmat-figures.html"><strong>1. Figure sequences</strong><span>Movement, turns, colour, growing steps, walls, and two objects at once. You choose both missing pictures.</span></a>
+          </article>
+          <article class="dmat-lesson" data-lesson="equations">
+            <label class="dmat-check"><input type="checkbox"> Done</label>
+            <a href="dmat-equations.html"><strong>2. Mathematical equations</strong><span>Whole numbers from 1 to 20. Undo a line, swap a letter, add two lines, and check every letter.</span></a>
+          </article>
+          <article class="dmat-lesson" data-lesson="latin">
+            <label class="dmat-check"><input type="checkbox"> Done</label>
+            <a href="dmat-latin.html"><strong>3. Latin squares</strong><span>A 5×5 grid of A to E. Find the one marked cell. No boxes like Sudoku.</span></a>
+          </article>
+          <article class="dmat-lesson" data-lesson="maths" id="dmat-gam">
+            <label class="dmat-check"><input type="checkbox"> Done</label>
+            <a href="dmat-gam-maths.html"><strong>4. GAM · numbers and rules</strong><span>Vectors, functions, logic, a short program trace, and chance. The vector set is an official example area.</span></a>
+          </article>
+          <article class="dmat-lesson" data-lesson="science">
+            <label class="dmat-check"><input type="checkbox"> Done</label>
+            <a href="dmat-gam-science.html"><strong>5. GAM · science and engineering</strong><span>Pressure, floating, motion graphs, units, and what an experiment can actually show. Hydrostatics is an official example.</span></a>
+          </article>
+          <article class="dmat-lesson" data-lesson="business">
+            <label class="dmat-check"><input type="checkbox"> Done</label>
+            <a href="dmat-gam-business.html"><strong>6. GAM · business</strong><span>What is being optimised, order size, costs, break-even, and how to read a money table. Order quantity is an official example.</span></a>
+          </article>
+          <article class="dmat-lesson" data-lesson="research">
+            <label class="dmat-check"><input type="checkbox"> Done</label>
+            <a href="dmat-gam-research.html"><strong>7. GAM · studies and arguments</strong><span>What a study can claim, cause versus a link, and whose sentence you are reading. Research strategies are an official example.</span></a>
+          </article>
+          <article class="dmat-lesson" data-lesson="cs" id="dmat-cs">
+            <label class="dmat-check"><input type="checkbox"> Done</label>
+            <a href="dmat-cs.html"><strong>8. Computer science, only if assigned</strong><span>Memory, circuits, matrices, PCA and LDA, and four security goals. Skip this for an APS-only paper.</span></a>
+          </article>
+          <article class="dmat-lesson" data-lesson="sit">
+            <label class="dmat-check"><input type="checkbox"> Done</label>
+            <a href="dmat-sit.html"><strong>9. How to sit the paper</strong><span>Pace, when a guess helps, the six-week plan, and the official booklets.</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section id="dmat-architecture" class="dmat-card">
+        <h2>What the appointment is</h2>
+        <p>You sit at a computer in a test centre. The language is English. You get no rough paper, no written notes, and no calculator. Train that way.</p>
+        <div class="dmat-scroll">
+          <table>
+            <thead>
+              <tr><th>Part</th><th>Time</th><th>How many</th><th>Your job</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Figures</td><td>25 min</td><td>20</td><td>Four pictures are shown. You decide picture 5 and picture 6.</td></tr>
+              <tr><td>Equations</td><td>25 min</td><td>20</td><td>Every letter gets a whole number so every line is true.</td></tr>
+              <tr><td>Latin squares</td><td>25 min</td><td>20</td><td>Name the letter in the marked cell.</td></tr>
+              <tr><td>Break</td><td>About 30 min</td><td>—</td><td>Rest. The next part is different work.</td></tr>
+              <tr><td>General Academic Module</td><td>90 min</td><td>About 60 questions on average</td><td>Read a shared text, table, or diagram. Pick one of four answers.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The timed work adds up to 165 minutes. g.a.s.t. describes the whole appointment as about 3½ hours. The India FAQ calls the test single-choice. Still practise the Core answers as they actually work: two frame choices, and a full set of equation values. Use the official demo to see which buttons you press.</p>
+        <p>There is no negative marking. A thoughtful guess on a four-option question can score. Guessing a whole equation system with no reason almost never works.</p>
+        <div class="dmat-links">
+          <a href="https://www.d-mat.de/en/faq-graduate-students-india/" target="_blank" rel="noopener noreferrer">India FAQ</a>
+          <a href="https://www.d-mat.de/en/preparation-for-the-exam/" target="_blank" rel="noopener noreferrer">Preparation page</a>
+          <a href="https://www.d-mat.de/en/dmat-in-india/" target="_blank" rel="noopener noreferrer">dMAT in India</a>
+          <a href="dmat-sit.html">Pace and six-week plan</a>
+        </div>
+      </section>
+
+      <section id="dmat-score" class="dmat-card">
+        <h2>What a score means</h2>
+        <p>Each module is placed on a scale from 0 to 200. The middle of that scale is 100. A module score of 100 does not mean you got half the questions right. The scale is not a raw mark out of 20 or out of 60.</p>
+        <p>A percentile is a different number. Percentile 80 means about 80 percent of the comparison group scored at your level or lower. It does not mean you got 80 percent correct.</p>
+        <p>The overall score adds the Core score and the subject-module score. Core 124 plus GAM 111 is 235 out of 400. That addition is the published idea of the total. This course cannot turn your practice raw score into that scale, because g.a.s.t. does not publish the conversion table.</p>
+        <p>In practice, write two numbers after every drill: how many you finished, and how many were right. Keep them separate.</p>
+      </section>
+
+      <section id="dmat-admissions" class="dmat-card">
+        <h2>Before you book, and before you count hours</h2>
+        <p>Check whether you even need this test. As of 8 December 2026, APS India includes all B.Tech specializations for summer semester 2027 and later intakes. People who registered online with APS before 29 June 2026, or who sent a complete document set before that date, are exempt for that procedure. A certificate already issued stays valid for the procedure it finished. Two more cases to check are a pass in both JEE Main and JEE Advanced, and a place on an officially confirmed exchange, double degree, or university partnership. This page can see the degree type. It cannot see whether you have an exemption.</p>
+        <p>No sitting date is printed here. Notes from 27 October 2026 said registration was not open. The planned India sittings then were mid-January and mid-March 2027. Look at the India page before you pay.</p>
+        <p>There is no single German rule that says “dMAT is worth this percent of the decision.” APS checks documents. The university decides if it uses the score. A strong dMAT score does not fill a missing credit rule.</p>
+        <div class="dmat-scroll">
+          <table>
+            <thead>
+              <tr><th>Example program</th><th>What the page publishes</th><th>What you do</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Tübingen, M.Sc. Machine Learning</td>
+                <td>A German-equivalent grade of 2.0 or better. At least 27 ECTS-equivalent in mathematics, covering analysis, linear algebra, and numerics or stochastics. At least 18 ECTS-equivalent in computer science, including 6 in algorithms and data structures.</td>
+                <td>Open the syllabus of Engineering Mathematics I–III. A course name does not prove how much analysis or probability it contained. This table does not say whether your transcript meets the rule.</td>
+              </tr>
+              <tr>
+                <td>Nuremberg (UTN), M.Sc. AI and Robotics</td>
+                <td>At least 24 ECTS-equivalent in named computer-science areas, 18 ECTS-equivalent in analysis and linear algebra, programming skill, and the program’s own aptitude check. Indian degrees need an APS certificate.</td>
+                <td>The aptitude check, the credit list, and APS are three separate jobs. The page does not give a dMAT percent to add to a GPA.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>For each university you still want, write one line: the subject they ask for, your course code, the topics in that syllabus, the credits or hours, and the document that proves it. Keep the Indian credit numbers visible. Use that university’s own conversion note before you write an ECTS total.</p>
+        <div class="dmat-links">
+          <a href="https://aps-india.de/dmat/" target="_blank" rel="noopener noreferrer">APS India on dMAT</a>
+          <a href="https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/machine-learning-master/" target="_blank" rel="noopener noreferrer">Tübingen Machine Learning</a>
+          <a href="https://www.utn.de/en/study/ai-robotics-en/" target="_blank" rel="noopener noreferrer">UTN AI and Robotics</a>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="assets/js/dmat-course.js"></script>
+  <script src="assets/js/shell.js?v=20261217-study"></script>
+</body>
+</html>

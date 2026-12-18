@@ -8,7 +8,7 @@
   const USER_KEY = 'dashboard_user_tasks_v1';
   const DONE_KEY = 'dashboard_task_done_v1';
   const WEEKDAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
-  const STREAMS = ['cat', 'ml', 'dsa', 'job', 'germany', 'health', 'ai-103', 'upsc', 'mba', 'other'];
+  const STREAMS = ['cat', 'ml', 'dsa', 'job', 'germany', 'health', 'ai-103', 'upsc', 'mba', 'ielts', 'dmat', 'other'];
 
   const state = {
     today: '',
@@ -111,6 +111,19 @@
     return taskList(state.fileTasks[date]).length > 0 || taskList(state.userTasks[date]).length > 0;
   }
 
+  function monthBefore(date) {
+    const parts = parseISO(date);
+    if (!parts) return '';
+    let month = parts.month - 1;
+    let year = parts.year;
+    if (month < 1) {
+      month = 12;
+      year -= 1;
+    }
+    const day = Math.min(parts.day, daysInMonth(year, month));
+    return iso(year, month, day);
+  }
+
   function deadlineInstant(date) {
     const parts = parseISO(date);
     if (!parts) return 0;
@@ -140,7 +153,12 @@
       if (!parseISO(date)) return;
       taskList(tasks).forEach(function (task) {
         if (!isApplyTask(task)) return;
-        rows.push({ date: date, title: task.title, id: task.id || task.title });
+        rows.push({
+          date: date,
+          title: task.title,
+          id: task.id || task.title,
+          stream: task.stream || 'other'
+        });
       });
     }
     Object.keys(state.fileTasks).forEach(function (date) { take(date, state.fileTasks[date]); });
@@ -150,6 +168,27 @@
       return a.title.localeCompare(b.title);
     });
     return rows;
+  }
+
+  function pendingApplies() {
+    const today = state.today || todayIST();
+    return applyDeadlines().filter(function (row) {
+      if (state.done[doneKey(row.date, row.id)]) return false;
+      const notice = monthBefore(row.date);
+      return notice && notice <= today;
+    });
+  }
+
+  function postPending() {
+    const bridge = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.cockpit;
+    if (!bridge) return;
+    bridge.postMessage({
+      type: 'schedule-pending',
+      pending: pendingApplies().map(function (row) {
+        return { id: row.id, title: row.title, date: row.date };
+      }),
+      done: Object.keys(state.done)
+    });
   }
 
   function formatLeft(ms) {
@@ -175,9 +214,10 @@
     const list = document.querySelector('#day-calendar .day-cal-timer-list');
     if (!list) return;
     const scroll = list.scrollTop;
-    const open = applyDeadlines().filter(function (row) { return deadlineInstant(row.date) > Date.now(); });
+    const open = pendingApplies();
     if (!open.length) {
-      list.innerHTML = '<p class="day-cal-empty">No open application date is on the calendar.</p>';
+      list.innerHTML = '<p class="day-cal-empty">No application is pending. The calendar shows the next one a month before its deadline.</p>';
+      postPending();
       return;
     }
     list.innerHTML = open.map(function (row) {
@@ -189,20 +229,31 @@
         return [parts.year, parts.month - 1, parts.day];
       })())));
       const name = shortApplyTitle(row.title);
-      return '<button type="button" class="day-cal-timer" data-date="' + esc(row.date) + '" data-soon="' + soonState(left) + '" title="' + esc(row.title) + '">' +
-        '<span class="day-cal-timer-left" data-deadline="' + esc(row.date) + '">' + esc(formatLeft(left)) + '</span>' +
+      const leftText = left > 0 ? formatLeft(left) : 'Still open';
+      const soon = left > 0 ? soonState(left) : 'open';
+      return '<div class="day-cal-timer" data-soon="' + soon + '" title="' + esc(row.title) + '">' +
+        '<input type="checkbox" data-pending-date="' + esc(row.date) + '" data-pending-id="' + esc(row.id) + '" aria-label="Mark ' + esc(name) + ' done">' +
+        '<button type="button" data-date="' + esc(row.date) + '">' +
+        '<span class="day-cal-timer-left" data-deadline="' + esc(row.date) + '">' + esc(leftText) + '</span>' +
         '<span class="day-cal-timer-name">' + esc(name) + '</span>' +
-        '<span class="day-cal-timer-when">' + esc(when) + '</span></button>';
+        '<span class="day-cal-timer-when">' + esc(when) + '</span></button></div>';
     }).join('');
     list.scrollTop = scroll;
+    postPending();
   }
 
   function tickTimers() {
     const nodes = document.querySelectorAll('#day-calendar [data-deadline]');
     nodes.forEach(function (node) {
       const left = deadlineInstant(node.getAttribute('data-deadline')) - Date.now();
-      node.textContent = formatLeft(left);
       const card = node.closest('.day-cal-timer');
+      const stays = card && card.querySelector('[data-pending-id]');
+      if (stays && left <= 0) {
+        node.textContent = 'Still open';
+        card.setAttribute('data-soon', 'open');
+        return;
+      }
+      node.textContent = formatLeft(left);
       if (card) card.setAttribute('data-soon', soonState(left));
     });
   }
@@ -294,6 +345,22 @@
         });
       });
     }
+    applyDeadlines().forEach(function (row) {
+      if (monthBefore(row.date) !== date) return;
+      if (state.done[doneKey(row.date, row.id)]) return;
+      items.push({
+        id: row.id,
+        doneDate: row.date,
+        source: 'notice',
+        kind: 'One month before',
+        title: 'One month left: ' + row.title,
+        details: 'The deadline is ' + row.date + '. This day is one month before that, so it shows here instead of waiting for the last day.',
+        start: '',
+        end: '',
+        stream: row.stream || 'other',
+        links: [{ href: 'deadlines_calendar.html?date=' + row.date, label: 'Open the deadline' }]
+      });
+    });
     taskList(state.fileTasks[date]).forEach(function (task, index) {
       items.push({
         id: task.id || ('file-' + index),
@@ -354,6 +421,9 @@
       if (state.planDates.has(date)) dots.push('<i data-kind="plan" title="Saved plan"></i>');
       if (taskList(state.alerts[date]).length) dots.push('<i data-kind="due" title="Deadline"></i>');
       if (hasOwnWork(date)) dots.push('<i data-kind="mine" title="Your task"></i>');
+      if (applyDeadlines().some(function (row) {
+        return monthBefore(row.date) === date && !state.done[doneKey(row.date, row.id)];
+      })) dots.push('<i data-kind="notice" title="One month before a deadline"></i>');
       cells.push(
         '<button type="button" class="day-cal-cell" data-date="' + date + '" data-today="' + (date === state.today) + '" aria-pressed="' + (date === state.selected) + '">' +
           '<span class="day-cal-num">' + day + '</span>' +
@@ -373,7 +443,8 @@
       : '<p class="day-cal-status">Saved plans did not load. Open this site from the local server or GitHub Pages. Tasks you add here still stay in this browser.</p>';
     const list = items.length
       ? '<ul class="day-cal-list">' + items.map(function (item) {
-        const done = !!state.done[doneKey(state.selected, item.id)];
+        const doneOn = item.doneDate || state.selected;
+        const done = !!state.done[doneKey(doneOn, item.id)];
         const time = item.start ? esc(item.start + (item.end ? '–' + item.end : '')) : 'Any time';
         const links = (item.links || []).map(function (link) {
           const href = typeof link === 'string' ? link : link.href;
@@ -384,7 +455,7 @@
           return '<a href="' + esc(href) + '"' + (external ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + esc(label) + '</a>';
         }).join(' ');
         return '<li class="day-cal-task" data-done="' + done + '">' +
-          '<input type="checkbox" data-done-id="' + esc(item.id) + '"' + (done ? ' checked' : '') + ' aria-label="Mark ' + esc(item.title) + ' done">' +
+          '<input type="checkbox" data-done-id="' + esc(item.id) + '"' + (item.doneDate ? ' data-done-date="' + esc(item.doneDate) + '"' : '') + (done ? ' checked' : '') + ' aria-label="Mark ' + esc(item.title) + ' done">' +
           '<div><p class="day-cal-task-title">' + esc(item.title) + '</p>' +
           '<div class="day-cal-meta"><span>' + time + '</span><span>' + esc(item.stream || item.kind) + '</span>' +
           (item.cost ? '<span>' + esc(item.cost) + '</span>' : '') +
@@ -414,20 +485,28 @@
     showSelected();
   }
 
+  function viewMode() {
+    const root = rootEl();
+    return (root && root.dataset.mode) || 'full';
+  }
+
   function shell() {
     const streamOptions = STREAMS.map(function (stream) {
       return '<option value="' + stream + '">' + stream + '</option>';
     }).join('');
-    return '<div class="day-cal">' +
+    const kind = viewMode();
+    const head = kind === 'timing' ? '' :
       '<div class="day-cal-head"><div><p class="day-cal-kicker">Calendar</p><h2>What to do on this date</h2>' +
-      '<p class="day-cal-note">Click a date. Green means a saved daily plan. Red means a deadline falls on that day. Amber means a task you wrote. The list is the work for that day: the time, the task, and what it asks you to do.</p></div>' +
+      '<p class="day-cal-note">Green is a saved plan. Red is a deadline. Amber is a task you added. Blue is one month before an application deadline.</p></div>' +
       '<div class="day-cal-nav"><button type="button" data-month="-1" aria-label="Previous month">←</button>' +
       '<strong class="day-cal-month"></strong>' +
       '<button type="button" data-month="1" aria-label="Next month">→</button>' +
-      '<button type="button" class="day-cal-today" data-today-jump>Today</button></div></div>' +
+      '<button type="button" class="day-cal-today" data-today-jump>Today</button></div></div>';
+    const timers = kind === 'calendar' ? '' :
       '<div class="day-cal-timers"><p class="day-cal-kicker">Time left to apply</p>' +
-      '<p class="day-cal-note">Each row counts down to the end of that deadline day, India time. Click a row to open the fee, the link, and the documents.</p>' +
-      '<div class="day-cal-timer-list" aria-live="polite"><p class="day-cal-empty">Loading application dates.</p></div></div>' +
+      '<p class="day-cal-note">These stay here until you mark them done. The calendar shows each one a month before the deadline.</p>' +
+      '<div class="day-cal-timer-list" aria-live="polite"><p class="day-cal-empty">Loading application dates.</p></div></div>';
+    const board = kind === 'timing' ? '' :
       '<div class="day-cal-layout"><div><div class="day-cal-weekdays">' + WEEKDAYS.map(function (day) { return '<span>' + day + '</span>'; }).join('') + '</div>' +
       '<div class="day-cal-grid"></div></div>' +
       '<div class="day-cal-panel"><div class="day-cal-panel-body"></div>' +
@@ -437,7 +516,8 @@
       '<label>What to do<textarea name="details" rows="3" maxlength="600" placeholder="The actual work, not only the title"></textarea></label>' +
       '<label>Track<select name="stream">' + streamOptions + '</select></label>' +
       '<button class="day-cal-save" type="submit">Save on this date</button>' +
-      '<p class="day-cal-status">Saved in this browser. To keep it with the project, copy the same date into data/my_tasks.json.</p></form></div></div></div>';
+      '<p class="day-cal-status">Saved in this browser. To keep it with the project, copy the same date into data/my_tasks.json.</p></form></div></div>';
+    return '<div class="day-cal' + (kind === 'timing' ? ' is-timing' : '') + '">' + head + timers + board + '</div>';
   }
 
   function bind(root) {
@@ -456,6 +536,10 @@
       }
       const cell = event.target.closest('[data-date]');
       if (cell) {
+        if (viewMode() === 'timing') {
+          window.location.href = 'deadlines_calendar.html?date=' + cell.dataset.date;
+          return;
+        }
         select(cell.dataset.date);
         return;
       }
@@ -473,14 +557,27 @@
     root.addEventListener('change', function (event) {
       const box = event.target.closest('[data-done-id]');
       if (!box) return;
-      const key = doneKey(state.selected, box.dataset.doneId);
+      const key = doneKey(box.dataset.doneDate || state.selected, box.dataset.doneId);
       if (box.checked) state.done[key] = true;
       else delete state.done[key];
       writeStore(DONE_KEY, state.done);
       const card = box.closest('.day-cal-task');
       if (card) card.dataset.done = String(box.checked);
+      paintTimers();
+      paintGrid();
     });
-    root.querySelector('.day-cal-form').addEventListener('submit', function (event) {
+    root.addEventListener('change', function (event) {
+      const box = event.target.closest('[data-pending-id]');
+      if (!box) return;
+      const key = doneKey(box.dataset.pendingDate, box.dataset.pendingId);
+      if (box.checked) state.done[key] = true;
+      else delete state.done[key];
+      writeStore(DONE_KEY, state.done);
+      paintTimers();
+      paintGrid();
+    });
+    const formEl = root.querySelector('.day-cal-form');
+    if (formEl) formEl.addEventListener('submit', function (event) {
       event.preventDefault();
       const form = event.currentTarget;
       const field = function (name) { return (form.querySelector('[name="' + name + '"]') || {}).value || ''; };
@@ -511,6 +608,12 @@
     state.year = start.year;
     state.month = start.month;
     state.selected = state.today;
+    const asked = parseISO(new URLSearchParams(window.location.search).get('date'));
+    if (asked && viewMode() !== 'timing') {
+      state.selected = new URLSearchParams(window.location.search).get('date');
+      state.year = asked.year;
+      state.month = asked.month;
+    }
     state.userTasks = readStore(USER_KEY);
     state.done = readStore(DONE_KEY);
     root.innerHTML = shell();

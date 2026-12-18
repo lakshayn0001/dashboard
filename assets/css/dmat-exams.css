@@ -1,0 +1,105 @@
+* {box-sizing:border-box}
+body {margin:0;background:#f6f6f3;color:#1b2925;font:15px/1.52 system-ui,sans-serif}
+.hidden,[hidden]{display:none!important}
+a {text-decoration:none;color:inherit}
+button,input {font:inherit;color:inherit}
+button {cursor:pointer;background:white;border:1px solid #d9dfdc;border-radius:9px;padding:9px 15px;font-size:14px;font-weight:600}
+button:hover:enabled {border-color:#007857;background:#effaf6;color:#005f43}
+button:disabled {cursor:default}
+:focus-visible {outline:3px solid #3177cd;outline-offset:2px}
+h1:focus {outline:none}
+#exam {width:min(1050px,100%);margin:auto;padding:22px clamp(14px,3vw,36px) 60px}
+#exam h1,#exam h2,#exam h3,#exam p {margin:0}
+#exam h1 {font-size:clamp(22px,3vw,32px);letter-spacing:-.04em;line-height:1.2}
+#exam h2 {font-size:18px;line-height:1.4;letter-spacing:-.02em}
+#exam h3 {font-size:14px;margin:14px 0 6px}
+#exam p {margin-top:9px;color:#4a5853}
+#exam .bar,.controls,.hero,.heading,.row,.mode,.inputs {display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar,.muted,.note,details {font-size:13px;color:#596962}
+.bar {margin-bottom:22px}
+.bar a,.link {color:#00674a;font-weight:650}
+.link {border:none;background:none;padding:6px 0}
+.hero {flex-wrap:wrap;margin:15px 0 22px}
+.hero p {max-width:530px}
+#exam .hero h1 {font-size:clamp(30px,4vw,43px)}
+.eyebrow {text-transform:uppercase;letter-spacing:.1em;font-size:11px;font-weight:750;color:#996022;margin-bottom:6px}
+.mode {border:1px solid #d8deda;border-radius:11px;padding:4px;gap:2px;background:#e9eeeb}
+.mode button {background:transparent;border:none;padding:8px 17px}
+.mode [aria-pressed=true] {background:white;color:#006348;box-shadow:0 1px 4px #10261d1c}
+.schedule {display:grid;grid-template-columns:repeat(4,1fr);border-radius:15px;background:#163f36;color:white;padding:20px 4px;gap:12px 0}
+.schedule div {padding:0 16px;border-left:1px solid #ffffff38}
+.schedule div:first-child {border:none}
+.schedule span {display:block;font-size:12px;color:#d4e7e0}
+.schedule b {font-size:19px}
+.list {display:grid;gap:10px;margin:21px 0}
+.row,.card {background:#fff;border:1px solid #dde3df;border-radius:15px;padding:clamp(14px,2vw,23px);min-width:0}
+.row {padding:15px 20px;gap:18px;flex-wrap:wrap}
+.grow {flex:1}
+.number {background:#edf4f0;color:#286654;font-weight:700;font-size:18px;padding:10px 13px;border-radius:11px}
+small {font-size:12px;font-weight:500;color:#58665f;margin-left:5px}
+.ticks {display:flex;gap:4px;margin-right:12px}
+.ticks i {width:24px;height:5px;border-radius:5px;background:#e4e9e6}
+.ticks .filled {background:#08815f}
+.primary {background:#047553;color:white;border-color:#047553;min-width:108px}
+.heading {margin-bottom:18px}
+#timer {font-variant-numeric:tabular-nums;color:#00674a;font-size:18px}
+#timer.urgent,#exam #storage {color:#b63720}
+.layout {display:grid;grid-template-columns:minmax(0,1fr) 247px;gap:16px;align-items:start}
+.controls {font-size:14px;color:#58665f;margin-bottom:12px}
+.controls.bottom {padding-top:16px;border-top:1px solid #e6ebe8;margin:22px 0 0}
+.bottom button:disabled {opacity:.45}
+.grid {display:grid;gap:6px;grid-template-columns:repeat(5,1fr);margin:15px 0}
+.grid button {padding:0;min-height:34px;position:relative;font-size:13px;border-radius:7px}
+.grid [aria-current] {outline:2px solid #1c473b;outline-offset:1px}
+.grid .flagged:after {content:"";position:absolute;right:-3px;top:-3px;background:#ed820e;width:9px;height:9px;border-radius:50%;border:1px solid white}
+#map {padding:16px}
+#map>button {width:100%;margin-top:14px}
+#exam .chosen,#exam .right {background:#e2f6ec;color:#005f43;border-color:#078761}
+#exam .wrong {background:#fff1ed;color:#a52f19;border-color:#dc9184}
+.frames,.pictures {display:grid;gap:8px;text-align:center}
+.frames {grid-template-columns:repeat(4,1fr);max-width:470px;margin:18px auto;color:#596962;font-size:12px}
+.frames svg,.pictures svg {display:block;background:white;border:1px solid #a7b3ae;width:100%;max-width:110px;margin:auto}
+.options {display:grid;gap:9px;margin-top:14px}
+.options button {display:flex;align-items:center;text-align:left;gap:14px;font-weight:500;min-height:44px}
+.options b {font-size:13px}
+.options.pictures {grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:0}
+.pictures button {flex-direction:column-reverse;padding:5px;gap:3px;min-width:0}
+#exam .options .chosen {box-shadow:inset 0 0 0 1px #078761}
+details {margin-top:10px}
+summary {cursor:pointer;color:#00674a}
+.math {margin:25px auto;font:600 clamp(19px,2.6vw,25px)/2 ui-monospace,monospace;width:fit-content}
+.inputs,.alphabet {max-width:360px;margin:auto}
+.inputs label {text-align:center;font-weight:700}
+.inputs input {width:100%;text-align:center;border:1px solid #a8b5ae;border-radius:8px;padding:10px 0;display:block;margin-top:5px}
+.latin {max-width:290px;margin:24px auto;display:grid;grid-template-columns:repeat(5,1fr);border:1px solid #a4b5ad}
+.latin span {display:grid;place-items:center;aspect-ratio:1;font-size:22px;font-weight:600;border:1px solid #d9dfdc}
+.target {background:#ffe9be;color:#873600}
+.alphabet {grid-template-columns:repeat(5,1fr)}
+.alphabet button {justify-content:center;padding:7px}
+.alphabet b {font-size:18px}
+.passage,.solution {background:#f4f6f4;border-radius:10px;padding:16px;margin-bottom:18px;font-size:15px}
+.data {overflow:auto}
+table {width:100%;border-collapse:collapse;margin-top:12px;font-size:13px;text-align:left}
+th,td {border:1px solid #cfd9d3;padding:7px}
+th {background:#e5ebe7}
+.solution {margin:22px 0 0;background:#eff7f3}
+.solution ol {padding-left:21px;margin-bottom:0}
+.solution li+li {margin-top:7px}
+@media(max-width:1160px) and (min-width:1024px),(max-width:840px) {
+  .layout {grid-template-columns:1fr}
+  .grid {grid-template-columns:repeat(10,1fr)}
+  .schedule {grid-template-columns:repeat(2,1fr)}
+  .schedule div:nth-child(3){border:none}
+}
+@media(max-width:600px) {
+  .number,.ticks,#shell-topbar .shell-topbar-btn {display:none}
+  .row {padding:14px;gap:10px}
+  .bar {font-size:12px;gap:6px}
+  .grid {grid-template-columns:repeat(5,1fr)}
+  .options.pictures {grid-template-columns:repeat(3,1fr)}
+  .controls {gap:6px}
+  .controls button {padding:8px;font-size:13px;min-width:0}
+  .schedule div {padding:0 10px}
+  .passage {padding:12px}
+  .heading {flex-wrap:wrap}
+}

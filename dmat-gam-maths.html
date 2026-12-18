@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GAM numbers and rules | dMAT</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/shell.css">
+  <link rel="stylesheet" href="assets/css/dmat.css">
+</head>
+<body>
+  <div id="app-shell"></div>
+  <div class="shell-content-wrapper lg:pl-64">
+    <main class="max-w-5xl w-full mx-auto px-4 sm:px-6 py-8 space-y-4">
+      <header>
+        <p class="dmat-kicker">Lesson 4 of 9 · General Academic Module</p>
+        <h1 class="text-2xl font-semibold text-stone-900 mt-1">Numbers, vectors, and rules</h1>
+        <p class="text-sm text-stone-600 mt-2">The September 2026 booklet uses a vector passage as an official example. It asks you to use both the formula and the picture: an angle, an area, or a volume. The other topics here are the skills that sit next to that example. A passage on your day may be none of these. The method stays the same: name what the question wants, take the definition from the text, predict a cheap fact, then cross out answers.</p>
+        <p class="dmat-links"><a href="dmat-latin.html">Previous: Latin squares</a><a href="dmat.html">Course home</a><a href="dmat-gam-science.html">Next: science</a></p>
+      </header>
+
+      <section id="vectors" class="dmat-card">
+        <h2>Vectors: a list of sizes with a direction</h2>
+        <p class="dmat-define"><strong>Vector.</strong> An arrow written as numbers. (3, 0) means 3 steps along the first axis and 0 along the second. Adding (3, 0) and (0, 4) gives (3, 4). You add each place separately.</p>
+        <p class="dmat-define"><strong>Length.</strong> For (3, 4), the length is the straight-line distance √(3² + 4²) = √25 = 5. Scaling by 2 makes (6, 8), and the length doubles.</p>
+        <p class="dmat-define"><strong>Dot product.</strong> Multiply matching places and add. (2, 3) · (4, −1) = 8 + (−3) = 5. The result is one number, not an arrow. If the dot product is 0, the arrows are perpendicular, even when both have a length. (3, 0) · (0, 4) = 0. If the dot product is positive, the angle between them is under a right angle. If it is negative, the angle is wider than a right angle.</p>
+        <p class="dmat-define"><strong>Cross product, as an area.</strong> In two dimensions the size is |ax by − ay bx|. For (3, 0) and (0, 4) that is |3×4 − 0×0| = 12. That 12 is the area of the parallelogram the two arrows form. Here it is a 3 by 4 rectangle. If one arrow is a stretch of the other, the area is 0. (2, 4) and (1, 2): |2×2 − 4×1| = 0. They point the same way. Parallel arrows do not make a patch of area.</p>
+        <p class="dmat-define"><strong>Scalar triple product, as a volume.</strong> Take a = (1, 0, 0), b = (0, 1, 0), c = (0, 0, 1). First b × c = (1, 0, 0). Then a · (1, 0, 0) = 1. The signed volume of the box is 1. Now replace c with a itself, so c = (1, 0, 0). Then b × c = (0, 0, −1), and a · that vector is 0. The volume is 0 because two edges lie on the same line. The box is flat. A zero triple product means the three arrows do not enclose space.</p>
+        <p>The passage will print the component formula it wants. Use that formula. Do not switch to a memorised version that uses a different order of coordinates. Before you multiply, say whether the answer should be a single number or an arrow. A dot product and a triple product are single numbers. A cross product is an arrow, and its length is the area.</p>
+        <details>
+          <summary>Try three quick checks</summary>
+          <p>(1, 2) · (2, −1) = 2 − 2 = 0, so those arrows are perpendicular. The 2D area size of (1, 0) and (0, 1) is 1. Three arrows that include two copies of the same arrow have volume 0.</p>
+        </details>
+      </section>
+
+      <section id="functions" class="dmat-card">
+        <h2>Functions: what goes in, what comes out, and in which order</h2>
+        <p>A function is a rule from an input to an output. If f(x) = 2x + 1, then f(3) = 7. The domain is the set of inputs the passage allows. If a formula divides by x − 2, then x = 2 is not allowed, because you would divide by zero. A graph or a table is showing the same rule. Read the axes before you read a point.</p>
+        <p>Composition means one rule, then another. Let g(x) = x². f(g(2)) means square first: g(2) = 4, then f(4) = 9. g(f(2)) means f first: f(2) = 5, then g(5) = 25. The order is the whole question. “f of g” is not “g of f.”</p>
+        <p>An inverse undoes the rule. f sends 3 to 7, so the inverse sends 7 to 3. g(x) = x² has no single inverse on all numbers, because 4 comes from both 2 and −2. If a passage asks for the inverse, check that each output comes from only one input in the domain they gave you.</p>
+        <p>A function is increasing on an interval when a bigger input gives a bigger output. On a graph that means the line rises as you look from left to right. A piecewise rule changes formula at a boundary. At the boundary, use the piece the passage assigns to that exact point. Do not average the two pieces.</p>
+      </section>
+
+      <section id="logic" class="dmat-card">
+        <h2>And, or, not, and “all”</h2>
+        <p>AND is true only when both parts are true. OR is true when at least one part is true. NOT flips true and false. Write a tiny table when the sentence is tangled. Use 1 for true and 0 for false.</p>
+        <div class="dmat-scroll">
+          <table>
+            <thead>
+              <tr><th>A</th><th>B</th><th>A AND B</th><th>A OR B</th><th>NOT A</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+              <tr><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td></tr>
+              <tr><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+              <tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>“If A, then B” is false only in one case: A is true and B is false. “If it rains, the path is wet” is not the same sentence as “if the path is wet, it rained.” The second sentence is the converse. A sprinkler makes the path wet with no rain, so the converse fails. A necessary condition is something you cannot do without. A sufficient condition is something that is enough on its own. Rain may be sufficient for a wet path in that story. It is not necessary if the sprinkler exists.</p>
+        <p>“All of these sensors failed” dies from one sensor that worked. That one case is a counterexample. “Some of these sensors failed” is already true if one failed. It does not say that all failed, and one success does not kill it.</p>
+      </section>
+
+      <section id="trace" class="dmat-card">
+        <h2>Follow a short program in order</h2>
+        <p>Write only the variables the next line uses. Update them in the order the lines are written. A later line sees the new value.</p>
+        <div class="dmat-example">
+          <p><strong>Worked trace.</strong> Start with total = 0 and count = 1. While count is less than 4, add count into total, then add 1 to count.</p>
+          <p>count is 1, total becomes 1, count becomes 2. count is 2, total becomes 3, count becomes 3. count is 3, total becomes 6, count becomes 4. count is no longer less than 4, so the loop stops. total is 6. The check happens before the body in this wording. If the passage adds 1 before it adds into the total, the total is different. Do not reorder lines to make them look nicer.</p>
+        </div>
+        <p>A stopping condition is the test that ends the loop. A boundary input is the smallest or largest value the passage bothers to mention, such as count starting at 1 rather than 0. Off-by-one errors live there. If the test is “less than 4,” the value 4 itself is not added.</p>
+        <details>
+          <summary>One branch</summary>
+          <p>x starts at 3. Then x becomes x + 2, so x is 5. If x is greater than 4, replace x with x × 2. The test passes, so x becomes 10. If the test had been “greater than 5,” x would have stayed 5.</p>
+        </details>
+      </section>
+
+      <section id="chance" class="dmat-card">
+        <h2>Chance: the denominator is the whole question</h2>
+        <p>Three red tokens and one blue token. The chance of red is 3/4. You have named the denominator: 4 tokens.</p>
+        <p>Draw a red token and do not put it back. Two red and one blue remain. The chance the next one is red is 2/3, not 2/4. The condition “the first was red and it left the bag” changed the denominator. That is a conditional probability. If you had replaced the token, the second draw would still be 3/4, and the draws would be independent. Independent means the first result does not change the second denominator.</p>
+        <p>A weighted mean uses the group sizes. Two groups score 10 and 40. If they are the same size, the mean is 25. If the first group has 9 people and the second has 1, the mean is (9×10 + 1×40) / 10 = 13. Using 25 ignores the base rate, the fact that almost everyone is in the low group.</p>
+        <p>The median is the middle value once the list is sorted, not the average. Spread is how far the values sit from each other. Two classes can share an average and have very different spreads.</p>
+        <p>Percentage change and percentage points are different. A share moves from 20 out of 100 to 25 out of 100. It rose by 5 percentage points. The relative change is 5/20 = 25 percent. An option that says “rose by 5 percent” is the wrong comparison. An option that says “rose by 5 percentage points” matches the subtraction of the two rates.</p>
+        <p>On a four-option item, do this before any long calculation. Decide if the answer is a number, an arrow, a true-or-false, or a program state. Predict the sign, the unit, or the denominator. Cross out choices that have the wrong kind of object. Only then do the smallest product that separates the remaining choices.</p>
+        <label class="dmat-check" data-lesson="maths"><input type="checkbox"> I can say what kind of answer the question wants before I calculate</label>
+        <p class="dmat-links"><a href="dmat-latin.html">Previous: Latin squares</a><a href="dmat.html">Course home</a><a href="dmat-gam-science.html">Next: science</a></p>
+      </section>
+    </main>
+  </div>
+  <script src="assets/js/dmat-course.js"></script>
+  <script src="assets/js/shell.js"></script>
+</body>
+</html>
