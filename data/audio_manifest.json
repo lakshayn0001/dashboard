@@ -10,14 +10,14 @@
       "title": "Daily Cockpit Briefing",
       "page": "index",
       "path": "assets/audio/index/daily_brief.mp3",
-      "sha256": "13e0f349eac4e701eadd65786be912ebb416b240b15c9e4f4b0271005eb332cd",
-      "words": 86,
-      "duration_sec": 35.67,
-      "size_bytes": 572204,
+      "sha256": "6d11852cf72922a5b55f3e7a8454fe962723f5fd5c06ffd81c2ab1fb49ffb7ad",
+      "words": 89,
+      "duration_sec": 35.81,
+      "size_bytes": 574124,
       "voice": "en-US-AvaMultilingualNeural",
       "style": "velvet",
       "provider": "edge_tts",
-      "updated_at": "2026-12-18T07:55:55Z"
+      "updated_at": "2026-12-19T07:39:33Z"
     },
     "index/master_todos": {
       "title": "Master To-Dos Briefing",
@@ -1957,6 +1957,6 @@
       "updated_at": "2026-09-23T12:03:44Z"
     }
   },
-  "updated_at": "2026-12-18T07:55:55Z",
+  "updated_at": "2026-12-19T07:39:33Z",
   "voice_label": "Close · Ava"
 }
