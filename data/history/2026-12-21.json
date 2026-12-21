@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-21",
+  "timezone": "Asia/Kolkata",
+  "generated_at": "2026-12-21T01:52:42.485Z",
+  "summary": "Prep through 31 January 2027 for 2026-12-21: dMAT 150m, IELTS 90m, AI-103 90m. Morning is dMAT Mathematical Equations.",
+  "urgent_alerts": [],
+  "blocks": [
+    {
+      "id": "block-dmat",
+      "start": "07:30",
+      "end": "09:00",
+      "title": "dMAT Mathematical Equations",
+      "stream": "dmat",
+      "details": "Booklet task: Mathematical Equations, 20 items in 25 minutes, no notes and no calculator. About 75 seconds each. Mark any item that runs long. dMAT has no negative marking. Blind guesses on equations rarely help.",
+      "links": [
+        "dmat.html",
+        "https://www.d-mat.de/en/dmat-in-india/"
+      ],
+      "priority": 1,
+      "notify_before_min": 10,
+      "verify": false
+    },
+    {
+      "id": "block-ielts",
+      "start": "10:00",
+      "end": "11:30",
+      "title": "IELTS: IELTS Speaking practice 1",
+      "stream": "ielts",
+      "details": "Sit IELTS Speaking practice 1 on the IELTS tab (14 minutes), then review every miss inside this block. Listening and Academic Reading band 9 is 39–40 on the usual 40-question table. Writing and Speaking scores here are checklist estimates, not an official examiner score. This is the paper already scheduled for this date.",
+      "links": [
+        "ielts.html#ielts-practice"
+      ],
+      "priority": 1,
+      "notify_before_min": 10,
+      "verify": false
+    },
+    {
+      "id": "block-dmat-review",
+      "start": "14:30",
+      "end": "15:30",
+      "title": "dMAT review: Mathematical Equations",
+      "stream": "dmat",
+      "details": "Review every miss from this morning, then one short timed cluster of the same task. Open the dMAT India page only to see whether registration has opened. Notes from 27 October 2026 said it was not open, and no single exam day is published. Planned sittings were mid-January and mid-March 2027.",
+      "links": [
+        "dmat.html#dmat-core",
+        "https://www.d-mat.de/en/dmat-in-india/"
+      ],
+      "priority": 2,
+      "notify_before_min": 10,
+      "verify": true
+    },
+    {
+      "id": "block-ai103",
+      "start": "16:30",
+      "end": "18:00",
+      "title": "AI-103 module 5: Generative AI App Development — Responses API, Structured Outputs & Model Optimization",
+      "stream": "ai-103",
+      "details": "Work this module in the existing course. Use the teach notes and the lab already on that page. Do not add exam objectives that are not in the course, and do not treat any date on this plan as an AI-103 exam day.",
+      "links": [
+        "ai-103/index.html"
+      ],
+      "priority": 1,
+      "notify_before_min": 10,
+      "verify": false
+    }
+  ],
+  "totals_by_stream_min": {
+    "dmat": 150,
+    "ielts": 90,
+    "ai-103": 90
+  }
+}
